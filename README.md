@@ -4,7 +4,13 @@
 
 > Create chunks worth embedding
 
-<a href="https://www.npmjs.com/package/chunkdown" alt="chunkdown"><img src="https://img.shields.io/npm/dt/chunkdown?label=chunkdown"></a> <a href="https://github.com/zirkelc/chunkdown/actions/workflows/ci.yml" alt="CI"><img src="https://img.shields.io/github/actions/workflow/status/zirkelc/chunkdown/ci.yml?branch=main"></a>
+<a href="https://www.npmjs.com/package/chunkdown"><img src="https://img.shields.io/npm/dw/chunkdown?label=downloads&logo=npm&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="chunkdown weekly downloads"></a> <a href="https://github.com/zirkelc/chunkdown"><img src="https://img.shields.io/github/stars/zirkelc/chunkdown?label=stars&logo=github&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="GitHub stars"></a> <a href="https://x.com/zirkelc"><img src="https://img.shields.io/badge/follow-@zirkelc-30363D?logo=x&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="Follow @zirkelc on X"></a>
+
+<p align="center">
+  <a href="https://chunks.zirkelc.dev">Try it in the Chunk Visualizer</a>
+</p>
+
+<p align="center"><sub>More for AI apps: <a href="https://github.com/zirkelc/ai-retry">ai-retry</a> · <a href="https://github.com/zirkelc/ai-tool-set">ai-tool-set</a> · <a href="https://github.com/zirkelc/ai-stream-utils">ai-stream-utils</a> · <a href="https://github.com/zirkelc/ai-resumable-stream">ai-resumable-stream</a></sub></p>
 
 </div>
 
