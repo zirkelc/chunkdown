@@ -277,9 +277,9 @@ Short content C.`;
 
       const chunks = splitter.splitText(text);
 
-      // Parent gets split due to size, siblings show selective merging behavior
+      // Parent gets split due to size (its heading stays with the first part), siblings show selective merging behavior
       // Small siblings A+B merge together, large sibling separate, small sibling C separate
-      expect(chunks.length).toBe(7);
+      expect(chunks.length).toBe(5);
 
       // Key behavior to test: Small siblings A+B merged, but sibling C separate
       // Find the chunk containing small siblings A and B (merged together)
@@ -304,9 +304,10 @@ Short content C.`;
       expect(siblingCChunk).not.toContain('## Small Sibling B');
       expect(siblingCChunk).not.toContain('## Large Sibling Section');
 
-      // Verify size constraints
+      // Verify size constraints: a heading stays with the first part of its content, which can exceed the limit by the heading's size
+      const headingSize = getContentSize('Parent Section');
       chunks.forEach((chunk) => {
-        expect(getContentSize(chunk)).toBeLessThanOrEqual(195);
+        expect(getContentSize(chunk)).toBeLessThanOrEqual(195 + headingSize);
       });
     });
 
@@ -383,11 +384,11 @@ Content under heading.`;
     });
 
     it('should return ancestor breadcrumbs for nested sections', () => {
+      // Arrange
       const splitter = new TreeSplitter({
         chunkSize: 50,
         maxOverflowRatio: 1.0,
       });
-
       const text = `# Level 1
 
 ## Level 2
@@ -398,40 +399,24 @@ Content under level 2.
 
 Content under level 3.`;
 
-      const root = fromMarkdown(text);
-      const chunks = splitter.splitNode(root);
+      // Act
+      const chunks = splitter.splitNode(fromMarkdown(text));
 
-      // Output:
-      // Chunk 0: "# Level 1", breadcrumbs=[]
-      // Chunk 1: "## Level 2\n\nContent under level 2.", breadcrumbs=[depth:1]
-      // Chunk 2: "### Level 3\n\nContent under level 3.", breadcrumbs=[depth:1, depth:2]
-
-      expect(chunks.length).toBe(3);
-
-      // Chunk 0: H1 heading only → empty breadcrumbs
-      expect(toMarkdown(chunks[0]).trim()).toBe('# Level 1');
-      expect(chunks[0].data?.breadcrumbs).toEqual([]);
-
-      // Chunk 1: H2 with content → breadcrumbs = [H1]
-      expect(toMarkdown(chunks[1])).toContain('## Level 2');
-      expect(toMarkdown(chunks[1])).toContain('Content under level 2');
-      expect(chunks[1].data?.breadcrumbs?.length).toBe(1);
-      expect(chunks[1].data?.breadcrumbs?.[0].depth).toBe(1);
-
-      // Chunk 2: H3 with content → breadcrumbs = [H1, H2]
-      expect(toMarkdown(chunks[2])).toContain('### Level 3');
-      expect(toMarkdown(chunks[2])).toContain('Content under level 3');
-      expect(chunks[2].data?.breadcrumbs?.length).toBe(2);
-      expect(chunks[2].data?.breadcrumbs?.[0].depth).toBe(1);
-      expect(chunks[2].data?.breadcrumbs?.[1].depth).toBe(2);
+      // Assert
+      // The empty H1 stays with the H2 section; the H3 section has H1 and H2 as ancestors
+      expect(chunks.map((chunk) => toMarkdown(chunk).trim())).toEqual([
+        '# Level 1\n\n## Level 2\n\nContent under level 2.',
+        '### Level 3\n\nContent under level 3.',
+      ]);
+      expect(chunks.map((chunk) => chunk.data?.breadcrumbs?.map((heading) => heading.depth))).toEqual([[], [1, 2]]);
     });
 
     it('should include section heading in breadcrumbs for content-only chunks', () => {
+      // Arrange
       const splitter = new TreeSplitter({
         chunkSize: 50,
         maxOverflowRatio: 1.0,
       });
-
       const text = `# Main Section
 
 ## Sub Section
@@ -442,33 +427,16 @@ Second paragraph content.
 
 Third paragraph content.`;
 
-      const root = fromMarkdown(text);
-      const chunks = splitter.splitNode(root);
+      // Act
+      const chunks = splitter.splitNode(fromMarkdown(text));
 
-      // Output:
-      // Chunk 0: "# Main Section", breadcrumbs=[]
-      // Chunk 1: "## Sub Section\n\nFirst paragraph content.", breadcrumbs=[depth:1]
-      // Chunk 2: "Second paragraph content.\n\nThird paragraph content.", breadcrumbs=[depth:1, depth:2]
-
-      expect(chunks.length).toBe(3);
-
-      // Chunk 0: H1 heading only → empty breadcrumbs
-      expect(toMarkdown(chunks[0]).trim()).toBe('# Main Section');
-      expect(chunks[0].data?.breadcrumbs).toEqual([]);
-
-      // Chunk 1: H2 with first paragraph → breadcrumbs = [H1]
-      expect(toMarkdown(chunks[1])).toContain('## Sub Section');
-      expect(toMarkdown(chunks[1])).toContain('First paragraph content');
-      expect(chunks[1].data?.breadcrumbs?.length).toBe(1);
-      expect(chunks[1].data?.breadcrumbs?.[0].depth).toBe(1);
-
-      // Chunk 2: content-only (split from H2) → breadcrumbs = [H1, H2]
-      expect(toMarkdown(chunks[2])).toContain('Second paragraph content');
-      expect(toMarkdown(chunks[2])).toContain('Third paragraph content');
-      expect(toMarkdown(chunks[2])).not.toContain('##');
-      expect(chunks[2].data?.breadcrumbs?.length).toBe(2);
-      expect(chunks[2].data?.breadcrumbs?.[0].depth).toBe(1);
-      expect(chunks[2].data?.breadcrumbs?.[1].depth).toBe(2);
+      // Assert
+      // Both headings stay with the first paragraph; the rest is content-only with both headings as ancestors
+      expect(chunks.map((chunk) => toMarkdown(chunk).trim())).toEqual([
+        '# Main Section\n\n## Sub Section\n\nFirst paragraph content.',
+        'Second paragraph content.\n\nThird paragraph content.',
+      ]);
+      expect(chunks.map((chunk) => chunk.data?.breadcrumbs?.map((heading) => heading.depth))).toEqual([[], [1, 2]]);
     });
 
     it('should reset breadcrumbs for sibling sections', () => {
@@ -500,11 +468,11 @@ Content B.`;
     });
 
     it('should include full ancestor chain when content is deeply split from heading', () => {
+      // Arrange
       const splitter = new TreeSplitter({
-        chunkSize: 20, // Very small to force heading to split from content
+        chunkSize: 20, // Very small to force the content to split
         maxOverflowRatio: 1.0,
       });
-
       const text = `# Level 1
 
 ## Level 2
@@ -513,39 +481,16 @@ Content B.`;
 
 Content under level 3.`;
 
-      const root = fromMarkdown(text);
-      const chunks = splitter.splitNode(root);
+      // Act
+      const chunks = splitter.splitNode(fromMarkdown(text));
 
-      // Output:
-      // Chunk 0: "# Level 1", breadcrumbs=[]
-      // Chunk 1: "## Level 2", breadcrumbs=[depth:1]
-      // Chunk 2: "### Level 3", breadcrumbs=[depth:1, depth:2]
-      // Chunk 3: "Content under", breadcrumbs=[depth:1, depth:2, depth:3]
-      // Chunk 4: "level 3.", breadcrumbs=[depth:1, depth:2, depth:3]
-
-      expect(chunks.length).toBeGreaterThanOrEqual(5);
-
-      // Chunk 0: H1 only → empty breadcrumbs
-      expect(toMarkdown(chunks[0]).trim()).toBe('# Level 1');
-      expect(chunks[0].data?.breadcrumbs).toEqual([]);
-
-      // Chunk 1: H2 only → breadcrumbs = [H1]
-      expect(toMarkdown(chunks[1]).trim()).toBe('## Level 2');
-      expect(chunks[1].data?.breadcrumbs?.length).toBe(1);
-      expect(chunks[1].data?.breadcrumbs?.[0].depth).toBe(1);
-
-      // Chunk 2: H3 only → breadcrumbs = [H1, H2]
-      expect(toMarkdown(chunks[2]).trim()).toBe('### Level 3');
-      expect(chunks[2].data?.breadcrumbs?.length).toBe(2);
-      expect(chunks[2].data?.breadcrumbs?.[0].depth).toBe(1);
-      expect(chunks[2].data?.breadcrumbs?.[1].depth).toBe(2);
-
-      // Chunk 3+: content split from H3 → breadcrumbs = [H1, H2, H3]
-      expect(toMarkdown(chunks[3])).toContain('Content');
-      expect(chunks[3].data?.breadcrumbs?.length).toBe(3);
-      expect(chunks[3].data?.breadcrumbs?.[0].depth).toBe(1);
-      expect(chunks[3].data?.breadcrumbs?.[1].depth).toBe(2);
-      expect(chunks[3].data?.breadcrumbs?.[2].depth).toBe(3);
+      // Assert
+      // The empty headings stay with the first part of the content; later parts get all three as ancestors
+      expect(chunks.map((chunk) => toMarkdown(chunk).trim())).toEqual([
+        '# Level 1\n\n## Level 2\n\n### Level 3\n\nContent',
+        'under level 3.',
+      ]);
+      expect(chunks.map((chunk) => chunk.data?.breadcrumbs?.map((heading) => heading.depth))).toEqual([[], [1, 2, 3]]);
     });
 
     it('should handle the example from issue: H1 > H2 hierarchy', () => {

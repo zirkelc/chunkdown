@@ -50,15 +50,10 @@ describe('chunk positions', () => {
     // Assert
     expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual([
       '# Title\n\nIntro text for the title.',
-      '## Section',
-      'Body text of the section.',
+      '## Section\n\nBody text of the section.',
     ]);
-    expect(chunks.map((chunk) => chunk.breadcrumbs.map((breadcrumb) => breadcrumb.text))).toEqual([
-      [],
-      ['Title'],
-      ['Title', 'Section'],
-    ]);
-    expect(chunks.map((chunk) => chunk.source?.position.start.line)).toEqual([1, 5, 7]);
+    expect(chunks.map((chunk) => chunk.breadcrumbs.map((breadcrumb) => breadcrumb.text))).toEqual([[], ['Title']]);
+    expect(chunks.map((chunk) => chunk.source?.position.start.line)).toEqual([1, 5]);
   });
 
   it('should give the source region of the parts of a split list', () => {
