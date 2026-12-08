@@ -206,6 +206,19 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
     }
 
     /**
+     * A heading without content of its own goes into the first chunk of its
+     * child sections, so that it does not make a chunk alone.
+     */
+    if (parentSection && immediateContent.length === 0 && section.heading) {
+      yield* this.withLeadingHeading(
+        section.heading,
+        breadcrumbs,
+        this.mergeSiblingSections(nestedSections, currentBreadcrumbs),
+      );
+      return;
+    }
+
+    /**
      * Parent couldn't be merged with children - process separately
      * Pass ancestors only (breadcrumbs); splitSection handles adding section heading for content-only chunks
      */
@@ -276,9 +289,32 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
       const itemSize = getContentSize(item);
       const potentialSize = currentItemsSize + itemSize;
 
-      if (potentialSize <= this.maxAllowedSize) {
+      /**
+       * A heading never makes a chunk alone: a chunk of only a heading has no
+       * content to find, and the heading is in the breadcrumbs of the content
+       * anyway. It stays with the first content that follows, which can make
+       * that chunk larger than the limit by the size of the heading.
+       */
+      const isHeadingOnly = currentItems.length === 1 && currentItems[0] === section.heading;
+
+      if (potentialSize <= this.maxAllowedSize || (isHeadingOnly && itemSize <= this.maxAllowedSize)) {
         currentItems.push(item);
         currentItemsSize = potentialSize;
+      } else if (isHeadingOnly && section.heading) {
+        /**
+         * The content is too large and is split: the heading goes into the
+         * first part, the other parts get it in their breadcrumbs.
+         */
+        const [first, ...rest] = this.splitSubNode(item, contentBreadcrumbs);
+        if (first) {
+          const firstChildren = first.type === 'root' ? first.children : [first as RootContent];
+          const tree = createTree([section.heading, ...firstChildren]);
+          tree.data = { ...tree.data, breadcrumbs };
+          yield tree;
+        }
+        yield* rest;
+        currentItems = [];
+        currentItemsSize = 0;
       } else {
         /**
          * Item doesn't fit - yield current group and handle this item
@@ -346,6 +382,33 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
           yield chunk;
         }
       }
+    }
+  }
+
+  /**
+   * Puts the heading in front of the first chunk of `chunks`. That chunk then
+   * contains the heading, so its breadcrumbs are the heading's ancestors.
+   */
+  private *withLeadingHeading(
+    heading: Heading,
+    breadcrumbs: Heading[],
+    chunks: Generator<HierarchicalNodes>,
+  ): Generator<HierarchicalNodes> {
+    let isFirst = true;
+    for (const chunk of chunks) {
+      if (!isFirst) {
+        yield chunk;
+        continue;
+      }
+      isFirst = false;
+      const content = isSection(chunk)
+        ? flattenHierarchicalAST({ type: 'root', children: [chunk] }).children
+        : chunk.type === 'root'
+          ? chunk.children
+          : [chunk as RootContent];
+      const tree = createTree([heading, ...content]);
+      tree.data = { ...tree.data, breadcrumbs };
+      yield tree;
     }
   }
 

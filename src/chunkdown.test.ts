@@ -128,12 +128,12 @@ Content under heading.`;
       expect(chunks[1].breadcrumbs).toEqual([]);
     });
 
-    it('should return ancestor breadcrumbs when heading is in chunk (nested)', () => {
+    it('should keep empty headings with the content of their sub-section (nested)', () => {
+      // Arrange
       const splitter = chunkdown({
         chunkSize: 20,
         maxOverflowRatio: 1.0,
       });
-
       const text = `# Level 1
 
 ## Level 2
@@ -142,22 +142,15 @@ Content under heading.`;
 
 Deep content here.`;
 
+      // Act
       const { chunks } = splitter.split(text);
 
-      // Find chunk with Level 3 heading
-      const level3Chunk = chunks.find((c) => c.text.includes('### Level 3'));
-
-      expect(level3Chunk).toBeDefined();
-      // Heading is in chunk → breadcrumbs are ancestors only: Level 1, Level 2
-      expect(level3Chunk?.breadcrumbs.length).toBe(2);
-      expect(level3Chunk?.breadcrumbs[0]).toEqual({
-        text: 'Level 1',
-        depth: 1,
-      });
-      expect(level3Chunk?.breadcrumbs[1]).toEqual({
-        text: 'Level 2',
-        depth: 2,
-      });
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([
+        '# Level 1\n\n## Level 2\n\n### Level 3\n\nDeep content here.',
+      ]);
+      // All headings are in the chunk → no ancestors
+      expect(chunks[0].breadcrumbs).toEqual([]);
     });
 
     it('should include section heading in breadcrumbs when content is split from heading', () => {
@@ -174,10 +167,10 @@ Second paragraph that also exceeds the limit.`;
 
       const { chunks } = splitter.split(text);
 
-      expect(chunks.length).toBe(3);
+      expect(chunks.length).toBe(2);
 
-      // First chunk has heading only → empty breadcrumbs
-      expect(chunks[0].text).toBe('# Section');
+      // First chunk has the heading with the first paragraph → empty breadcrumbs
+      expect(chunks[0].text).toBe('# Section\n\nFirst paragraph that exceeds the chunk size limit.');
       expect(chunks[0].breadcrumbs.length).toBe(0);
 
       // Remaining chunks are content-only → include section heading in breadcrumbs
@@ -662,16 +655,18 @@ Please check out the [AI SDK Core API Reference](/docs/reference/ai-sdk-core) fo
 
           expect(chunks.map((c) => c.text)).toMatchInlineSnapshot(`
             [
-              "# AI SDK Core",
-              "Large Language Models (LLMs) are advanced programs that can understand, create, and engage with human language on a large scale.",
+              "# AI SDK Core
+
+            Large Language Models (LLMs) are advanced programs that can understand, create, and engage with human language on a large scale.",
               "They are trained on vast amounts of written material to recognize patterns in language and predict what might come next in a given piece of text.",
               "AI SDK Core **simplifies working with LLMs by offering a standardized way of integrating them into your app** -",
               "so you can focus on building great AI applications for your users, not waste time on technical details.",
               "For example, here's how you can generate text with various models using the AI SDK:
 
             <PreviewSwitchProviders />",
-              "## AI SDK Core Functions",
-              "AI SDK Core has various functions designed for [text generation](./generating-text), [structured data generation](./generating-structured-data), and [tool usage](./tools-and-tool-calling).",
+              "## AI SDK Core Functions
+
+            AI SDK Core has various functions designed for [text generation](./generating-text), [structured data generation](./generating-structured-data), and [tool usage](./tools-and-tool-calling).",
               "These functions take a standardized approach to setting up [prompts](./prompts) and [settings](./settings), making it easier to work with different models.",
               "* [\`generateText\`](/docs/ai-sdk-core/generating-text): Generates text and [tool calls](./tools-and-tool-calling).",
               "This function is ideal for non-interactive use cases such as automation tasks where you need to write text (e.g. drafting email or summarizing web pages) and for agents that use tools.",
@@ -1021,8 +1016,9 @@ Here's a sentence with a footnote[^1].
 
             ~~Strikethrough text~~",
               "\`Inline code\` with backticks",
-              "## Lists",
-              "### Unordered Lists (3 variants)
+              "## Lists
+
+            ### Unordered Lists (3 variants)
 
             * Item 1 with dash
             * Item 2 with dash
@@ -1156,8 +1152,9 @@ Here's a sentence with a footnote[^1].
               "## Mixed Complex Examples
 
             This paragraph contains **bold**, *italic*, ~~strikethrough~~, and \`inline code\`. It also has a [link](https://example.com) and an ![image](https://via.placeholder.com/16).",
-              "### Complex List Example",
-              "1. First item with **bold text**
+              "### Complex List Example
+
+            1. First item with **bold text**
                * Nested unordered item with *italic*
                * Another nested item with \`code\`
                * [ ] Task item in nested list
@@ -1517,6 +1514,39 @@ Llamas are social animals and live with others as a [herd](https://en.wikipedia
           });
         });
       });
+    });
+  });
+
+  describe('Headings', () => {
+    it('should keep headings with the first part of content that is split', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 60 });
+      const text = `# Guide\n\n## Install\n\nRun the installer first. Then open the app. Then sign in with your account. Then pick a folder.`;
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([
+        '# Guide\n\n## Install\n\nRun the installer first. Then open the app.',
+        'Then sign in with your account. Then pick a folder.',
+      ]);
+      expect(chunks.map((chunk) => chunk.breadcrumbs.map((crumb) => crumb.text))).toEqual([[], ['Guide', 'Install']]);
+    });
+
+    it('should keep a heading with the following content that fits alone', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 40 });
+      const text = `## Install\n\nRun the installer and open the app.\n\nSign in.`;
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([
+        '## Install\n\nRun the installer and open the app.',
+        'Sign in.',
+      ]);
     });
   });
 });

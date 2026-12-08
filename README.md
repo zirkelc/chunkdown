@@ -510,6 +510,8 @@ The maximum overflow ratio for preserving semantic units:
 - `1.0`: strict chunk size, no overflow allowed (default)
 - `>1.0`: allow overflow of up to `chunkSize * maxOverflowRatio`
 
+A heading never makes a chunk alone: it stays with the first content that follows it. That chunk can be larger than the limit by the size of the heading.
+
 ##### `rules?: Partial<NodeRules>` (optional)
 
 Configure splitting behavior for specific markdown node types. Rules allow fine-grained control over when and how different markdown elements can be split during chunking.
