@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.6.3](https://github.com/zirkelc/chunkdown/compare/v3.6.2...v3.6.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* install dependency benchmark variants with pnpm 10 ([525ee5c](https://github.com/zirkelc/chunkdown/commit/525ee5cb9add7e8ffef6c8e3e0180db5c1fa4de3))
+* parse YAML frontmatter instead of reading it as a setext heading ([#44](https://github.com/zirkelc/chunkdown/issues/44)) ([1b32a9c](https://github.com/zirkelc/chunkdown/commit/1b32a9cfc713cbe62aafec7e1970fdb028a58c9c))
+
 ## [3.6.2](https://github.com/zirkelc/chunkdown/compare/v3.6.1...v3.6.2) (2026-11-15)
 
 
