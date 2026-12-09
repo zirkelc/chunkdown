@@ -2,57 +2,57 @@
 
 exports[`cs100-r1.0 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "2c91942a293525e0",
-  "chunks": 32,
-  "text": "21064a71970bb389",
+  "breadcrumbs": "1a2e7a3408c4cd9a",
+  "chunks": 29,
+  "text": "88b29017ae481add",
 }
 `;
 
 exports[`cs100-r1.0 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "4beb6de0e6c0499a",
-  "chunks": 218,
-  "text": "64cf0c7dff67fe4a",
+  "breadcrumbs": "350c46b460a8fdcd",
+  "chunks": 215,
+  "text": "aeb3494e395b17ca",
 }
 `;
 
 exports[`cs100-r1.0 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "739ca9d4db06ea32",
-  "chunks": 733,
-  "text": "3a62ca65837fd32a",
+  "breadcrumbs": "f503cc2ffab6b607",
+  "chunks": 728,
+  "text": "740c0e05632ad812",
 }
 `;
 
 exports[`cs100-r1.0 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "eb543e8c4acf5120",
-  "chunks": 784,
-  "text": "c787321065f71b01",
+  "breadcrumbs": "c695e42cd9a0b4bc",
+  "chunks": 782,
+  "text": "6c11f6169e0bdca1",
 }
 `;
 
 exports[`cs100-r1.0 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "9cec03c9e5f859db",
-  "chunks": 181,
-  "text": "180adf0d847b10c8",
+  "breadcrumbs": "68f31d7e2146e41a",
+  "chunks": 179,
+  "text": "3a805192229eb918",
 }
 `;
 
 exports[`cs100-r1.0 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "829eea159c72a002",
-  "chunks": 409,
-  "text": "6790b50813113157",
+  "breadcrumbs": "ab010f419b4484e2",
+  "chunks": 407,
+  "text": "285b5745bf9e23b1",
 }
 `;
 
 exports[`cs100-r1.0 > spec-commonmark 1`] = `
 {
-  "breadcrumbs": "b2bfbb3d43491fb7",
-  "chunks": 2273,
-  "text": "b7a667c2d935407a",
+  "breadcrumbs": "a14a3c922de5cc12",
+  "chunks": 2271,
+  "text": "4136cfc6149d2b11",
 }
 `;
 
@@ -60,87 +60,87 @@ exports[`cs100-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "2827d932c0486136",
   "chunks": 2419,
-  "text": "cb1c4f61d678e330",
+  "text": "99a7de60f6fcc33c",
 }
 `;
 
 exports[`cs100-r1.0 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "d4c65d0241dbff61",
-  "chunks": 1388,
-  "text": "be2190b195f8bf0a",
+  "breadcrumbs": "9a7bd31b3f8c1b4f",
+  "chunks": 1387,
+  "text": "4c48af5139962b51",
 }
 `;
 
 exports[`cs100-r1.0 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "96395e9d3ab8fb40",
-  "chunks": 152,
-  "text": "098318874871608e",
+  "breadcrumbs": "31bd2df0a08010d7",
+  "chunks": 151,
+  "text": "d1c5b555da4380cf",
 }
 `;
 
 exports[`cs100-r1.0 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "3d9bfbb45ae15874",
-  "chunks": 709,
-  "text": "08fd5292a911cc26",
+  "breadcrumbs": "c56db5bad98b17ce",
+  "chunks": 707,
+  "text": "a5e983b40a301f1f",
 }
 `;
 
 exports[`cs100-r1.0 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "3cd117ce7b5cd559",
-  "chunks": 843,
-  "text": "32de6c106dfe7303",
+  "breadcrumbs": "966ee6bca21e9351",
+  "chunks": 841,
+  "text": "d1a36c01901b3b10",
 }
 `;
 
 exports[`cs100-r1.5 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "6bd11c5480b66ba3",
-  "chunks": 22,
-  "text": "89253c10ea9fc579",
+  "breadcrumbs": "f4a6d89d018ea944",
+  "chunks": 20,
+  "text": "fac897734e34ea4f",
 }
 `;
 
 exports[`cs100-r1.5 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "532ef18ec144da33",
-  "chunks": 150,
-  "text": "f001a9bb7ce0a761",
+  "breadcrumbs": "1ac1f61a6222e4a5",
+  "chunks": 148,
+  "text": "6896a27e223ad272",
 }
 `;
 
 exports[`cs100-r1.5 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "e5e54eb4e4cd393d",
-  "chunks": 513,
-  "text": "a02f61f885e8b337",
+  "breadcrumbs": "8d27f2c07dea07a8",
+  "chunks": 511,
+  "text": "f937587b1be0a967",
 }
 `;
 
 exports[`cs100-r1.5 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "c6d3a10b6133e5ee",
-  "chunks": 511,
-  "text": "3cb4e36037a49399",
+  "breadcrumbs": "fe7caa88780710e8",
+  "chunks": 510,
+  "text": "3044fe9de1f83495",
 }
 `;
 
 exports[`cs100-r1.5 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "8058eea1237b50be",
-  "chunks": 124,
-  "text": "2c6b82f71335692a",
+  "breadcrumbs": "d8129de4286dc4fd",
+  "chunks": 122,
+  "text": "15c72a73fbcdde8a",
 }
 `;
 
 exports[`cs100-r1.5 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "a07ba6621ee8aa42",
-  "chunks": 276,
-  "text": "ca96c2141ac27803",
+  "breadcrumbs": "4dd836bfdefbeea3",
+  "chunks": 275,
+  "text": "a9dd4439ac3fbe4a",
 }
 `;
 
@@ -148,7 +148,7 @@ exports[`cs100-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "5e94042b3e876e2b",
   "chunks": 1475,
-  "text": "36511bed8fee1288",
+  "text": "b25e65b2243bc4b0",
 }
 `;
 
@@ -156,87 +156,87 @@ exports[`cs100-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "1207ad83f2ab01b1",
   "chunks": 1588,
-  "text": "14419fa834ab7dce",
+  "text": "d7cc8a506e2dfbd5",
 }
 `;
 
 exports[`cs100-r1.5 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "79135453c3658438",
-  "chunks": 1010,
-  "text": "47e6c631c37a1120",
+  "breadcrumbs": "87ff30e43e547909",
+  "chunks": 1009,
+  "text": "85984a54faa92c86",
 }
 `;
 
 exports[`cs100-r1.5 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "52a48a9d2098d886",
-  "chunks": 109,
-  "text": "ecae847b847c9a97",
+  "breadcrumbs": "07824d660e9b3e6f",
+  "chunks": 108,
+  "text": "9926a5eb21f18397",
 }
 `;
 
 exports[`cs100-r1.5 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "f3cee6035af4fd8b",
-  "chunks": 462,
-  "text": "e0cd6423edff3ae3",
+  "breadcrumbs": "40f758aaf6990c21",
+  "chunks": 461,
+  "text": "9a93595934ef9a3c",
 }
 `;
 
 exports[`cs100-r1.5 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "7b518dcddd163848",
-  "chunks": 559,
-  "text": "0d7338233d1383bc",
+  "breadcrumbs": "be516c968b15dd80",
+  "chunks": 558,
+  "text": "268e544e6c2f02cb",
 }
 `;
 
 exports[`cs250-r1.0 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "6076cc0ec7d78622",
-  "chunks": 14,
-  "text": "e5046dca9ea027d7",
+  "breadcrumbs": "c052af383d3bda18",
+  "chunks": 13,
+  "text": "7e3d91c4901c8f95",
 }
 `;
 
 exports[`cs250-r1.0 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "8eea0ae709e16459",
-  "chunks": 96,
-  "text": "56486b98ba236038",
+  "breadcrumbs": "357536b3a656703c",
+  "chunks": 95,
+  "text": "d6370866d1d91f94",
 }
 `;
 
 exports[`cs250-r1.0 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "18b7f97442522de1",
-  "chunks": 319,
-  "text": "4ab48032960162f8",
+  "breadcrumbs": "b6523266182ec2c9",
+  "chunks": 318,
+  "text": "d8869204c32a726c",
 }
 `;
 
 exports[`cs250-r1.0 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "7207c7c7a77594b3",
-  "chunks": 307,
-  "text": "0da49628ecc9524a",
+  "breadcrumbs": "c25637e3fff1c6cb",
+  "chunks": 306,
+  "text": "649ae922452991e8",
 }
 `;
 
 exports[`cs250-r1.0 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "3fd0510c098d87cb",
-  "chunks": 72,
-  "text": "219110760e0697b7",
+  "breadcrumbs": "82fcfd5215175da9",
+  "chunks": 71,
+  "text": "74d8887f09e5c7a9",
 }
 `;
 
 exports[`cs250-r1.0 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "99976145faf23e17",
-  "chunks": 169,
-  "text": "5a14f32f74ff98ad",
+  "breadcrumbs": "34fb633bdd88b39d",
+  "chunks": 168,
+  "text": "b014099ac3317d9c",
 }
 `;
 
@@ -244,7 +244,7 @@ exports[`cs250-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "bc1c1158faf8a894",
   "chunks": 863,
-  "text": "ce3dc329de514adf",
+  "text": "013c1294ae2b1ff6",
 }
 `;
 
@@ -252,87 +252,87 @@ exports[`cs250-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "aeb944e01b214a2e",
   "chunks": 911,
-  "text": "8bd427e38b6b43c1",
+  "text": "a24c45c59da59b46",
 }
 `;
 
 exports[`cs250-r1.0 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "3cb2d15701251d16",
-  "chunks": 515,
-  "text": "467717e7d7a3b6f7",
+  "breadcrumbs": "35819352526f4721",
+  "chunks": 514,
+  "text": "f15d33c6954c1824",
 }
 `;
 
 exports[`cs250-r1.0 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "f810f9a06fa544da",
-  "chunks": 56,
-  "text": "4f6b0528697e9a40",
+  "breadcrumbs": "72dd6980c4ab2546",
+  "chunks": 55,
+  "text": "61f955b7f9598cb2",
 }
 `;
 
 exports[`cs250-r1.0 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "6c9673f642d01ce9",
-  "chunks": 280,
-  "text": "1d61f914e1280f57",
+  "breadcrumbs": "33a9770a3ad7a203",
+  "chunks": 279,
+  "text": "9f262db82e06196b",
 }
 `;
 
 exports[`cs250-r1.0 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "394b56b4b27cb42d",
-  "chunks": 342,
-  "text": "276b6ee961b88768",
+  "breadcrumbs": "2c9f2042a2988dae",
+  "chunks": 341,
+  "text": "7d1a50a2493fb9aa",
 }
 `;
 
 exports[`cs250-r1.5 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "92795dbcd46f97e0",
-  "chunks": 8,
-  "text": "03b578ba0cdc93c6",
+  "breadcrumbs": "2e9f1ec851a9bc6b",
+  "chunks": 7,
+  "text": "f44fdf2539c52a77",
 }
 `;
 
 exports[`cs250-r1.5 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "4168d07e4bd0414d",
-  "chunks": 74,
-  "text": "5d0301cb8681165e",
+  "breadcrumbs": "6ca192a4542802c0",
+  "chunks": 73,
+  "text": "06e67b13557beea8",
 }
 `;
 
 exports[`cs250-r1.5 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "c1df180f62f863b5",
-  "chunks": 211,
-  "text": "755120139d46f678",
+  "breadcrumbs": "395f8cb1597113ab",
+  "chunks": 210,
+  "text": "3b91294f4ef40cbb",
 }
 `;
 
 exports[`cs250-r1.5 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "6221930bcd5339d0",
-  "chunks": 196,
-  "text": "a767bed7f0cf52d4",
+  "breadcrumbs": "5c08fc84db4979cd",
+  "chunks": 195,
+  "text": "019725b5a7ea479d",
 }
 `;
 
 exports[`cs250-r1.5 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "db97f1d45c047ae9",
-  "chunks": 46,
-  "text": "af979f465dfe98cb",
+  "breadcrumbs": "85759b3811ff7dc4",
+  "chunks": 45,
+  "text": "70ce4beda2907997",
 }
 `;
 
 exports[`cs250-r1.5 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "d2b709e23989fa71",
-  "chunks": 106,
-  "text": "978e64fe8812ddac",
+  "breadcrumbs": "9e2425cb58ab45a1",
+  "chunks": 105,
+  "text": "1a38995e187290cc",
 }
 `;
 
@@ -340,7 +340,7 @@ exports[`cs250-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "acddfccc6d1e1d4a",
   "chunks": 554,
-  "text": "11da1b03b652aa7e",
+  "text": "9e6ace1367b33204",
 }
 `;
 
@@ -348,87 +348,87 @@ exports[`cs250-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "7539bfcd3be81759",
   "chunks": 579,
-  "text": "7accf40f229b3568",
+  "text": "351f03992b17a709",
 }
 `;
 
 exports[`cs250-r1.5 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "9e52cf7e92e7316f",
-  "chunks": 346,
-  "text": "8165c6e6467628b0",
+  "breadcrumbs": "2e7a6d0403dacb54",
+  "chunks": 345,
+  "text": "33fcbbfb335ae68c",
 }
 `;
 
 exports[`cs250-r1.5 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "75a18fa1aaf5d171",
-  "chunks": 40,
-  "text": "701bc28d4c0a27de",
+  "breadcrumbs": "4d4625781c828f83",
+  "chunks": 39,
+  "text": "5e90a9eb685883ad",
 }
 `;
 
 exports[`cs250-r1.5 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "0081f5eeedd4dbe8",
-  "chunks": 186,
-  "text": "19f0a1dee291cdb0",
+  "breadcrumbs": "4fd67ed9e9626ea8",
+  "chunks": 185,
+  "text": "c964a363485d7add",
 }
 `;
 
 exports[`cs250-r1.5 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "c56096f268535cd5",
-  "chunks": 220,
-  "text": "a02d6b5a26099822",
+  "breadcrumbs": "31de28efcf159e8c",
+  "chunks": 219,
+  "text": "d1580198d3ace47e",
 }
 `;
 
 exports[`cs500-r1.0 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "92795dbcd46f97e0",
-  "chunks": 8,
-  "text": "745e0d969ca3eed5",
+  "breadcrumbs": "2e9f1ec851a9bc6b",
+  "chunks": 7,
+  "text": "bfb0f3860e40c855",
 }
 `;
 
 exports[`cs500-r1.0 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "e9c026b783e71478",
-  "chunks": 51,
-  "text": "5dac952f4295738a",
+  "breadcrumbs": "eaac273a8416c5eb",
+  "chunks": 50,
+  "text": "83ecd92ecb91d128",
 }
 `;
 
 exports[`cs500-r1.0 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "8bdb41c69e840d6b",
-  "chunks": 164,
-  "text": "b736d21681574464",
+  "breadcrumbs": "fd3027b8426471d2",
+  "chunks": 163,
+  "text": "e42a339cb4981463",
 }
 `;
 
 exports[`cs500-r1.0 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "50593d6531b6cbd7",
-  "chunks": 148,
-  "text": "b7166224c4d98eb5",
+  "breadcrumbs": "56002d2b987d93ad",
+  "chunks": 147,
+  "text": "f55c386f8f752aa4",
 }
 `;
 
 exports[`cs500-r1.0 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "0f5db00a3cf72436",
-  "chunks": 37,
-  "text": "9db5ed2d2afac318",
+  "breadcrumbs": "0d5535e13cc9708d",
+  "chunks": 36,
+  "text": "1067e5332d236c89",
 }
 `;
 
 exports[`cs500-r1.0 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "c4612022e02368ee",
-  "chunks": 80,
-  "text": "8148765a7dbe53d6",
+  "breadcrumbs": "d9609a63070d98de",
+  "chunks": 79,
+  "text": "4c443997ca4257ff",
 }
 `;
 
@@ -436,7 +436,7 @@ exports[`cs500-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "9a1b58bfb026f86a",
   "chunks": 403,
-  "text": "ccd195727a5da045",
+  "text": "09751329ff6faf08",
 }
 `;
 
@@ -444,87 +444,87 @@ exports[`cs500-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "9fe2749d25a4a7d9",
   "chunks": 430,
-  "text": "c562c3b224ed4b63",
+  "text": "6061b3989d221e14",
 }
 `;
 
 exports[`cs500-r1.0 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "2d91e69322eb66de",
-  "chunks": 262,
-  "text": "6322a3bcd6288d6c",
+  "breadcrumbs": "64cba78edbf3abec",
+  "chunks": 261,
+  "text": "72db95ed927ee5a2",
 }
 `;
 
 exports[`cs500-r1.0 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "11a44a3671651cf2",
-  "chunks": 31,
-  "text": "c0eafc1d4e8801f0",
+  "breadcrumbs": "23f7c9daec90a68e",
+  "chunks": 30,
+  "text": "479302cb20591980",
 }
 `;
 
 exports[`cs500-r1.0 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "f2a10a359d5ac43d",
-  "chunks": 139,
-  "text": "3888e82716d6003b",
+  "breadcrumbs": "22b9d3d17069baaf",
+  "chunks": 138,
+  "text": "32a6dce3b1ac1beb",
 }
 `;
 
 exports[`cs500-r1.0 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "d82272a0ab6d2ca8",
-  "chunks": 167,
-  "text": "85b8091f70b720da",
+  "breadcrumbs": "314c601378e8c174",
+  "chunks": 166,
+  "text": "35274bf52a94a0a2",
 }
 `;
 
 exports[`cs500-r1.5 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "3860c587bed02e57",
-  "chunks": 6,
-  "text": "c5507e52511a53f1",
+  "breadcrumbs": "19a48553b1ac7c89",
+  "chunks": 5,
+  "text": "24f9b87f12682297",
 }
 `;
 
 exports[`cs500-r1.5 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "f83003727f134625",
-  "chunks": 34,
-  "text": "c27976721d94d49e",
+  "breadcrumbs": "b4cb5ffe41776ae5",
+  "chunks": 33,
+  "text": "87c1838c700a0e22",
 }
 `;
 
 exports[`cs500-r1.5 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "f42c01dea0a5bf16",
-  "chunks": 111,
-  "text": "5e29cb99390ae3e9",
+  "breadcrumbs": "b9922a1309075927",
+  "chunks": 110,
+  "text": "3bbce75e81f11a0c",
 }
 `;
 
 exports[`cs500-r1.5 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "2a00ca0ca4d5dbcb",
-  "chunks": 104,
-  "text": "bb2dcad3c24ae2f0",
+  "breadcrumbs": "c419a92c7dce5225",
+  "chunks": 103,
+  "text": "dc79dd06d750f155",
 }
 `;
 
 exports[`cs500-r1.5 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "cf47aef17fea2918",
-  "chunks": 25,
-  "text": "76362ce2059aedd8",
+  "breadcrumbs": "015275e61fa0d075",
+  "chunks": 24,
+  "text": "cc579ec2bfbc10eb",
 }
 `;
 
 exports[`cs500-r1.5 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "449e0e811004fbc4",
-  "chunks": 54,
-  "text": "54439e32bbbe949f",
+  "breadcrumbs": "fe639cfd1d93be19",
+  "chunks": 53,
+  "text": "bce9fea6405d0fb9",
 }
 `;
 
@@ -532,7 +532,7 @@ exports[`cs500-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "49bb90cc06cd3968",
   "chunks": 263,
-  "text": "8460a0d3dfd3352a",
+  "text": "cd6be4c7569a9813",
 }
 `;
 
@@ -540,87 +540,87 @@ exports[`cs500-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "b495b9ae0e5660d0",
   "chunks": 274,
-  "text": "fbfaa6db0472f9e7",
+  "text": "de75d10f0dd623f1",
 }
 `;
 
 exports[`cs500-r1.5 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "92ed5b039f63f2ec",
-  "chunks": 171,
-  "text": "c7b9f39855391dea",
+  "breadcrumbs": "ae59aa2fdee88ec9",
+  "chunks": 170,
+  "text": "223827b57c929524",
 }
 `;
 
 exports[`cs500-r1.5 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "da985f9e9d4432b3",
-  "chunks": 20,
-  "text": "f9a3b818536a2a84",
+  "breadcrumbs": "893e953c2f395c90",
+  "chunks": 19,
+  "text": "6124a7f25302db4a",
 }
 `;
 
 exports[`cs500-r1.5 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "ecf93203f6f58c6a",
-  "chunks": 94,
-  "text": "a154adb4e070971e",
+  "breadcrumbs": "eb8786d755ed0525",
+  "chunks": 93,
+  "text": "ab686c7fe73eaff9",
 }
 `;
 
 exports[`cs500-r1.5 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "9c897ec375edae70",
-  "chunks": 112,
-  "text": "72ba85bec46eea0f",
+  "breadcrumbs": "a2cdee48edefa51f",
+  "chunks": 111,
+  "text": "db0ab3e291f2ec10",
 }
 `;
 
 exports[`cs1000-r1.0 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "7438d84c18938d33",
-  "chunks": 5,
-  "text": "773326ef69673a29",
+  "breadcrumbs": "48f9d32c8659da8c",
+  "chunks": 4,
+  "text": "d34a6fc61573b73a",
 }
 `;
 
 exports[`cs1000-r1.0 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "e20323b2a9286103",
-  "chunks": 29,
-  "text": "2c8b76115fcc7046",
+  "breadcrumbs": "13e146c9f8d86668",
+  "chunks": 28,
+  "text": "62c77f45d50794e7",
 }
 `;
 
 exports[`cs1000-r1.0 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "6e101b628b81fb14",
-  "chunks": 80,
-  "text": "8d3f92ad35483bf2",
+  "breadcrumbs": "c7aa6c8a17e60536",
+  "chunks": 79,
+  "text": "b531f28369b4c1f1",
 }
 `;
 
 exports[`cs1000-r1.0 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "a05877d674cc21b7",
-  "chunks": 67,
-  "text": "cf499ab268a12d95",
+  "breadcrumbs": "98ce42deef51d402",
+  "chunks": 66,
+  "text": "b07b8664bcacd041",
 }
 `;
 
 exports[`cs1000-r1.0 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "1f489eb719aac0a7",
-  "chunks": 18,
-  "text": "2c3aeee6f83a402b",
+  "breadcrumbs": "374708fff7719dd5",
+  "chunks": 17,
+  "text": "87ada3afc2239dae",
 }
 `;
 
 exports[`cs1000-r1.0 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "2539b69a2e002409",
-  "chunks": 40,
-  "text": "e5bf0ccd0dcf00f5",
+  "breadcrumbs": "d7360a3a7868a828",
+  "chunks": 39,
+  "text": "719f514c0ac840ce",
 }
 `;
 
@@ -628,7 +628,7 @@ exports[`cs1000-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "7f96f3f6aacee5dc",
   "chunks": 192,
-  "text": "aa5c89fdaa7412ef",
+  "text": "13a2f38b8747fa61",
 }
 `;
 
@@ -636,87 +636,87 @@ exports[`cs1000-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "a98fb35a0ad03588",
   "chunks": 202,
-  "text": "c47f980efe1b4876",
+  "text": "64d79305e27cf530",
 }
 `;
 
 exports[`cs1000-r1.0 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "96195b27fe2d55f3",
-  "chunks": 129,
-  "text": "c69cb118f70c7665",
+  "breadcrumbs": "2a9cfa550aca6dda",
+  "chunks": 128,
+  "text": "0f67873ec07fb151",
 }
 `;
 
 exports[`cs1000-r1.0 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "63fdacfb382a5bb4",
-  "chunks": 16,
-  "text": "b89ad0480eefed83",
+  "breadcrumbs": "5f2bdf18749826c0",
+  "chunks": 15,
+  "text": "5ba860418c555062",
 }
 `;
 
 exports[`cs1000-r1.0 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "9b90749812f6eaec",
-  "chunks": 65,
-  "text": "111dea7b0974f655",
+  "breadcrumbs": "ea81bf7fdfec521c",
+  "chunks": 64,
+  "text": "fac816a7d259cbc2",
 }
 `;
 
 exports[`cs1000-r1.0 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "625fcc430528a776",
-  "chunks": 82,
-  "text": "dd6bd7bbcb71ed0f",
+  "breadcrumbs": "9654a103958b4365",
+  "chunks": 81,
+  "text": "a8525a0f4483b4b3",
 }
 `;
 
 exports[`cs1000-r1.5 > ai-sdk-overview 1`] = `
 {
-  "breadcrumbs": "aac58df467cc8192",
-  "chunks": 4,
-  "text": "d83f109edf1a3427",
+  "breadcrumbs": "854cf35e598ae999",
+  "chunks": 3,
+  "text": "12ee2e44d1b2a597",
 }
 `;
 
 exports[`cs1000-r1.5 > ai-sdk-prompts 1`] = `
 {
-  "breadcrumbs": "9f81b83d333eed88",
-  "chunks": 20,
-  "text": "04369ddf861ecb85",
+  "breadcrumbs": "a9df8ea628e21971",
+  "chunks": 19,
+  "text": "5405ec8f602908b4",
 }
 `;
 
 exports[`cs1000-r1.5 > ai-sdk-tools 1`] = `
 {
-  "breadcrumbs": "84f25c95045222db",
-  "chunks": 52,
-  "text": "889192b35d940fce",
+  "breadcrumbs": "cd6ba40dfe505676",
+  "chunks": 51,
+  "text": "a0b5b6aae11efb06",
 }
 `;
 
 exports[`cs1000-r1.5 > flat-photosynthesis 1`] = `
 {
-  "breadcrumbs": "110a6b34e6ec7998",
-  "chunks": 48,
-  "text": "1dbd86f83258e9ea",
+  "breadcrumbs": "878f32f76b159494",
+  "chunks": 47,
+  "text": "5e8fbcbfc5987391",
 }
 `;
 
 exports[`cs1000-r1.5 > flat-photosynthesis-small 1`] = `
 {
-  "breadcrumbs": "517d73fadace09fe",
-  "chunks": 11,
-  "text": "6663558fd046c74c",
+  "breadcrumbs": "3e7077fd2f66d689",
+  "chunks": 10,
+  "text": "71e1893d84e574a4",
 }
 `;
 
 exports[`cs1000-r1.5 > rust-book-ownership 1`] = `
 {
-  "breadcrumbs": "f5dd7aa6a0d28b31",
-  "chunks": 27,
-  "text": "57d70526c0bb78a5",
+  "breadcrumbs": "71bb4767e2d1cfa2",
+  "chunks": 26,
+  "text": "28a9ba21293bef6e",
 }
 `;
 
@@ -724,7 +724,7 @@ exports[`cs1000-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "4ab8dcd262972caa",
   "chunks": 132,
-  "text": "820da2b9982c934a",
+  "text": "8859015e9385cdc1",
 }
 `;
 
@@ -732,38 +732,38 @@ exports[`cs1000-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "a73c7584ced749e4",
   "chunks": 140,
-  "text": "bf59177ab2538db8",
+  "text": "d481a27ab3c1e494",
 }
 `;
 
 exports[`cs1000-r1.5 > wikipedia-berlin 1`] = `
 {
-  "breadcrumbs": "c2f6233da1e5a84f",
-  "chunks": 80,
-  "text": "86c950f666c85306",
+  "breadcrumbs": "dbe3ba4d063c06ff",
+  "chunks": 79,
+  "text": "624c3ddbd108dc98",
 }
 `;
 
 exports[`cs1000-r1.5 > wikipedia-markdown 1`] = `
 {
-  "breadcrumbs": "cc9a04a9f5aa6382",
-  "chunks": 12,
-  "text": "eda2d86c0c3c4014",
+  "breadcrumbs": "159e2c48fdf5fda3",
+  "chunks": 11,
+  "text": "c37895a55a5d8161",
 }
 `;
 
 exports[`cs1000-r1.5 > wikipedia-python 1`] = `
 {
-  "breadcrumbs": "af997dc821bad638",
-  "chunks": 46,
-  "text": "7407db092e812f5d",
+  "breadcrumbs": "ed6ba3a4d36a9719",
+  "chunks": 45,
+  "text": "fb8f117851d78b34",
 }
 `;
 
 exports[`cs1000-r1.5 > wikipedia-transformer 1`] = `
 {
-  "breadcrumbs": "e2da611811cc1670",
-  "chunks": 57,
-  "text": "601f78fcc5d2afc6",
+  "breadcrumbs": "3fe5dbcffbaa39ae",
+  "chunks": 56,
+  "text": "85150780cf2e51d1",
 }
 `;

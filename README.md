@@ -716,6 +716,24 @@ It is guaranteed that no chunk will exceed this limit, even if it means splittin
 
 Each part gets the [`source`](#source-position) region of its own text. A part that contains only text that chunkdown writes (for example the repeated header row of a split table) has no `source`.
 
+## Why No Overlap?
+
+Many text splitters have a `chunkOverlap` option that repeats the end of one chunk at the start of the next. chunkdown has no such option, on purpose.
+
+Overlap repairs chunks that are cut in the middle of a thought: the repeated text gives the embedding the context that the cut removed. chunkdown cuts at the boundaries of the Markdown structure (sections, paragraphs, list items, sentences), keeps whole units together with [`maxOverflowRatio`](#maxoverflowratio-number-optional), and gives every chunk its [breadcrumbs](#breadcrumbs) as context. So there is much less to repair, and overlap mostly adds its costs: a larger index, near-duplicate chunks that fill the top results, and lower precision.
+
+Studies of chunking strategies support this:
+
+- [Chroma Research, _Evaluating Chunking Strategies for Retrieval_](https://www.trychroma.com/research/evaluating-chunking) (Smith and Troynikov, 2024) measured recall, precision and IoU on the token level. With 5 retrieved chunks of 400 tokens, chunks without overlap had equal or better precision and IoU than chunks with 200 tokens of overlap, and overlap did not increase recall. When only the few chunks that hold the answer were retrieved, overlap increased recall but lowered precision. The authors conclude that less overlap improves IoU, because the metric penalizes repeated text.
+- [_Chunk Twice, Embed Once_](https://arxiv.org/abs/2506.17277) tested 0 to 80 percent overlap and found non-overlapping recursive chunking the best default. Overlap above 20 percent lowered precision with little or no gain in recall.
+- [NVIDIA's chunking study](https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/) found 15 percent the best of its overlap values, but page-level chunking without overlap was better than all of them on average.
+- [CRUD-RAG](https://arxiv.org/abs/2401.17043) found that overlap helped text continuation but had almost no effect on question answering.
+- [Anthropic's Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval) adds context to each chunk (a short summary of where it is in the document) instead of overlap. Breadcrumbs are a structural form of the same idea.
+
+Other structure-aware splitters make the same choice: [Docling](https://docling-project.github.io/docling/concepts/chunking/) has no overlap, and [Unstructured](https://docs.unstructured.io/open-source/core-functionality/chunking) sets `overlap` to `0` by default.
+
+Overlap can still help when a document has no structure (no headings, long walls of text), when chunks are very small, or when a search must find everything that is related (recall) more than the exact passage (precision).
+
 ## Visualization
 
 The chunk visualizer hosted at [chunks.zirkelc.dev](https://chunks.zirkelc.dev/) provides an interactive way to see how text is split into chunks:
