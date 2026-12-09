@@ -83,5 +83,21 @@ function example() {
       expect(chunks.filter((chunk) => !chunk.startsWith('```javascript\n')).length).toBe(0);
       expect(chunks.filter((chunk) => !chunk.endsWith('\n```')).length).toBe(0);
     });
+
+    it('should keep every fenced part within the max raw size', () => {
+      // Arrange
+      const maxRawSize = 40;
+      const splitter = new CodeSplitter({ chunkSize: 30, maxRawSize });
+      const lines = Array.from({ length: 10 }, (_, i) => `const value${i} = compute(${i});`);
+      const text = `\`\`\`typescript\n${lines.join('\n')}\n\`\`\``;
+
+      // Act
+      const chunks = splitter.splitText(text);
+
+      // Assert
+      expect(chunks.length > 1).toBe(true);
+      expect(chunks.filter((chunk) => chunk.length > maxRawSize)).toEqual([]);
+      expect(chunks.filter((chunk) => !chunk.startsWith('```typescript\n') || !chunk.endsWith('\n```'))).toEqual([]);
+    });
   });
 });

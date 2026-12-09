@@ -39,8 +39,21 @@ export class CodeSplitter extends AbstractNodeSplitter<Code> {
     /**
      * Delegate to text splitter for splitting code content
      */
-    const parts = this.textSplitter.splitNode(code);
-    if (parts.length <= 1) return parts;
+    const markdown = toMarkdown(code).trimEnd();
+    const open = markdown.slice(0, markdown.indexOf('\n'));
+    const close = markdown.slice(markdown.lastIndexOf('\n') + 1);
+
+    /**
+     * The size of a part counts only the code, but the max raw size counts
+     * the fence lines too. With a max raw size, the code of a part gets only
+     * the space that the fence lines leave, so that the part with its fences
+     * is not cut again. When the fence lines alone do not fit, the parts stay
+     * without the missing fences.
+     */
+    const fencesSize = open.length + close.length + 2;
+    const codeSize = this.maxRawSize === undefined ? Infinity : this.maxRawSize - fencesSize;
+    const parts = this.textSplitterFor(codeSize).splitNode(code);
+    if (parts.length <= 1 || codeSize < 1) return parts;
 
     /**
      * The text splitter cuts the written-out code block, fences included, so
@@ -49,9 +62,6 @@ export class CodeSplitter extends AbstractNodeSplitter<Code> {
      * each one is a complete code block with its language. The source
      * position of a part stays the region of its own text.
      */
-    const markdown = toMarkdown(code).trimEnd();
-    const open = markdown.slice(0, markdown.indexOf('\n'));
-    const close = markdown.slice(markdown.lastIndexOf('\n') + 1);
     for (const part of parts) {
       for (const node of (part as Parent).children ?? []) {
         if (node.type !== 'html') continue;
@@ -60,5 +70,15 @@ export class CodeSplitter extends AbstractNodeSplitter<Code> {
       }
     }
     return parts;
+  }
+
+  /**
+   * The text splitter for parts with at most `codeSize` characters of code.
+   * It is the shared one when the allowed size of a part already fits.
+   */
+  private textSplitterFor(codeSize: number): TextSplitter {
+    if (codeSize < 1 || this.maxAllowedSize <= codeSize) return this.textSplitter;
+    const chunkSize = Math.min(this.chunkSize, codeSize);
+    return new TextSplitter({ ...this.options, chunkSize, maxOverflowRatio: codeSize / chunkSize });
   }
 }
