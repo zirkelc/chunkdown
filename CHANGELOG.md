@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.4](https://github.com/zirkelc/chunkdown/compare/v3.6.3...v3.6.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* limit the depth of nested containers to prevent a stack overflow ([#45](https://github.com/zirkelc/chunkdown/issues/45)) ([6ccf6e9](https://github.com/zirkelc/chunkdown/commit/6ccf6e9b6922bd60309a0968ebc6222ee5b667b9))
+
 ## [3.6.3](https://github.com/zirkelc/chunkdown/compare/v3.6.2...v3.6.3) (2026-12-09)
 
 
