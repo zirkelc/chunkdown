@@ -1519,4 +1519,18 @@ Llamas are social animals and live with others as a [herd](https://en.wikipedia
       });
     });
   });
+
+  describe('Nesting Depth', () => {
+    it('should split deeply nested block quotes', { timeout: 5_000 }, () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 500 });
+      const text = `${'>'.repeat(10_000)} x`;
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([`${'> '.repeat(100)}x`]);
+    });
+  });
 });
