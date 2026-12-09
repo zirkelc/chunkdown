@@ -1520,6 +1520,41 @@ Llamas are social animals and live with others as a [herd](https://en.wikipedia
     });
   });
 
+  describe('Frontmatter', () => {
+    it('should keep YAML frontmatter as its own chunk and not as a heading', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 25 });
+      const text = `---\ntitle: Guide\nsource: web\n---\n\nFirst paragraph here.\n\nSecond paragraph here.`;
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([
+        '---\ntitle: Guide\nsource: web\n---',
+        'First paragraph here.',
+        'Second paragraph here.',
+      ]);
+      expect(chunks.map((chunk) => chunk.breadcrumbs.length)).toEqual([0, 0, 0]);
+    });
+
+    it('should end frontmatter at a closing dots line and keep its source position', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 100 });
+      const frontmatter = `---\ntitle: Spec\nversion: '1.0'\n...`;
+      const text = `${frontmatter}\n\n# Introduction\n\nSome text.\n\n---\n\nMore text.`;
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks[0].text).toBe(`---\ntitle: Spec\nversion: '1.0'\n---`);
+      expect(chunks[0].source?.position.start.offset).toBe(0);
+      expect(chunks[0].source?.position.end.offset).toBe(frontmatter.length);
+      expect(chunks[1].text.startsWith('# Introduction')).toBe(true);
+    });
+  });
+
   describe('Nesting Depth', () => {
     it('should split deeply nested block quotes', { timeout: 5_000 }, () => {
       // Arrange

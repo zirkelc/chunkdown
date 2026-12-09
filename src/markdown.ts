@@ -4,6 +4,7 @@ import { gfmFromMarkdown, gfmToMarkdown } from 'mdast-util-gfm';
 import { toMarkdown as mdastToMarkdown } from 'mdast-util-to-markdown';
 import { gfm } from 'micromark-extension-gfm';
 import { visit } from 'unist-util-visit';
+import { frontmatter } from './frontmatter';
 import type { NodeRules, NodeTransform, SplitterOptions, TransformContext } from './types';
 
 export { toString } from 'mdast-util-to-string';
@@ -54,6 +55,7 @@ const toMarkdownOptions = {
   // Always use resource links [text](url) instead of autolinks <url>
   resourceLink: true,
   extensions: [
+    frontmatter.toMarkdown,
     // https://github.com/syntax-tree/mdast-util-gfm-table
     gfmToMarkdown({
       // Disable delimiter alignment in tables to save useless characters
@@ -102,7 +104,9 @@ const limitContainerDepth = (root: Root): Root => {
 };
 
 export const fromMarkdown = (value: Value): Root => {
-  return limitContainerDepth(mdastFromMarkdown(value, fromMarkdownOptions));
+  const parse = (text: Value) => limitContainerDepth(mdastFromMarkdown(text, fromMarkdownOptions));
+  if (typeof value !== 'string') return parse(value);
+  return frontmatter.parse({ value, parse });
 };
 
 export const toMarkdown = (tree: Nodes): string => {
