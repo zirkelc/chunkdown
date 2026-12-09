@@ -1,4 +1,4 @@
-import type { Code, Nodes, Parent } from 'mdast';
+import type { Code, Nodes, Root } from 'mdast';
 import { fromMarkdown, toMarkdown } from '../markdown';
 import type { SplitterOptions } from '../types';
 import { AbstractNodeSplitter } from './base';
@@ -39,46 +39,34 @@ export class CodeSplitter extends AbstractNodeSplitter<Code> {
     /**
      * Delegate to text splitter for splitting code content
      */
+    const parts = this.textSplitter.splitNode(code);
+    if (parts.length <= 1) return parts;
+
+    /**
+     * The text splitter cuts the written-out code block, so only the first
+     * part has the opening fence and only the last part has the closing
+     * fence. Each part becomes a code block of its own with the language and
+     * the meta of the original, like the parts of a split table repeat its
+     * header row. The source position of a part is the region of its code.
+     * A part stays wrapped in a root, as the other parts of the text splitter.
+     */
     const markdown = toMarkdown(code).trimEnd();
     const open = markdown.slice(0, markdown.indexOf('\n'));
     const close = markdown.slice(markdown.lastIndexOf('\n') + 1);
-
-    /**
-     * The size of a part counts only the code, but the max raw size counts
-     * the fence lines too. With a max raw size, the code of a part gets only
-     * the space that the fence lines leave, so that the part with its fences
-     * is not cut again. When the fence lines alone do not fit, the parts stay
-     * without the missing fences.
-     */
-    const fencesSize = open.length + close.length + 2;
-    const codeSize = this.maxRawSize === undefined ? Infinity : this.maxRawSize - fencesSize;
-    const parts = this.textSplitterFor(codeSize).splitNode(code);
-    if (parts.length <= 1 || codeSize < 1) return parts;
-
-    /**
-     * The text splitter cuts the written-out code block, fences included, so
-     * only the first part has the opening fence and only the last part has
-     * the closing fence. Every part gets the missing fence lines, so that
-     * each one is a complete code block with its language. The source
-     * position of a part stays the region of its own text.
-     */
+    const blocks: Array<Root> = [];
     for (const part of parts) {
-      for (const node of (part as Parent).children ?? []) {
+      for (const node of (part as Root).children) {
         if (node.type !== 'html') continue;
-        if (!node.value.startsWith(`${open}\n`)) node.value = `${open}\n${node.value}`;
-        if (!node.value.endsWith(`\n${close}`)) node.value = `${node.value}\n${close}`;
+        let value = node.value;
+        if (value === open) value = '';
+        else if (value.startsWith(`${open}\n`)) value = value.slice(open.length + 1);
+        if (value === close) value = '';
+        else if (value.endsWith(`\n${close}`)) value = value.slice(0, -(close.length + 1));
+        if (value.length === 0) continue;
+        const block: Code = { type: 'code', lang: code.lang, meta: code.meta, value, position: node.position };
+        blocks.push({ type: 'root', children: [block] });
       }
     }
-    return parts;
-  }
-
-  /**
-   * The text splitter for parts with at most `codeSize` characters of code.
-   * It is the shared one when the allowed size of a part already fits.
-   */
-  private textSplitterFor(codeSize: number): TextSplitter {
-    if (codeSize < 1 || this.maxAllowedSize <= codeSize) return this.textSplitter;
-    const chunkSize = Math.min(this.chunkSize, codeSize);
-    return new TextSplitter({ ...this.options, chunkSize, maxOverflowRatio: codeSize / chunkSize });
+    return blocks;
   }
 }

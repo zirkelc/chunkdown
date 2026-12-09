@@ -52,7 +52,7 @@ exports[`cs100-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "a14a3c922de5cc12",
   "chunks": 2271,
-  "text": "4136cfc6149d2b11",
+  "text": "7ee546034925d048",
 }
 `;
 
@@ -60,7 +60,7 @@ exports[`cs100-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "2827d932c0486136",
   "chunks": 2419,
-  "text": "99a7de60f6fcc33c",
+  "text": "55fefb271a458d81",
 }
 `;
 
@@ -148,7 +148,7 @@ exports[`cs100-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "5e94042b3e876e2b",
   "chunks": 1475,
-  "text": "b25e65b2243bc4b0",
+  "text": "abdef176cb427b77",
 }
 `;
 
@@ -156,7 +156,7 @@ exports[`cs100-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "1207ad83f2ab01b1",
   "chunks": 1588,
-  "text": "d7cc8a506e2dfbd5",
+  "text": "a4c6adce50ac75e5",
 }
 `;
 
