@@ -12,7 +12,7 @@ exports[`cs100-r1.0 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "4beb6de0e6c0499a",
   "chunks": 218,
-  "text": "e84bd48a6d241135",
+  "text": "64cf0c7dff67fe4a",
 }
 `;
 
@@ -20,7 +20,7 @@ exports[`cs100-r1.0 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "739ca9d4db06ea32",
   "chunks": 733,
-  "text": "9c634c8ee9b2434c",
+  "text": "3a62ca65837fd32a",
 }
 `;
 
@@ -44,7 +44,7 @@ exports[`cs100-r1.0 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "829eea159c72a002",
   "chunks": 409,
-  "text": "3836e51163716b7e",
+  "text": "6790b50813113157",
 }
 `;
 
@@ -52,7 +52,7 @@ exports[`cs100-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "b2bfbb3d43491fb7",
   "chunks": 2273,
-  "text": "8fcb5c35ff4b8042",
+  "text": "b7a667c2d935407a",
 }
 `;
 
@@ -60,7 +60,7 @@ exports[`cs100-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "2827d932c0486136",
   "chunks": 2419,
-  "text": "27d594047325afed",
+  "text": "cb1c4f61d678e330",
 }
 `;
 
@@ -92,7 +92,7 @@ exports[`cs100-r1.0 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "3cd117ce7b5cd559",
   "chunks": 843,
-  "text": "47677799f7412039",
+  "text": "32de6c106dfe7303",
 }
 `;
 
@@ -108,7 +108,7 @@ exports[`cs100-r1.5 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "532ef18ec144da33",
   "chunks": 150,
-  "text": "2a7fb264cbc086e1",
+  "text": "f001a9bb7ce0a761",
 }
 `;
 
@@ -116,7 +116,7 @@ exports[`cs100-r1.5 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "e5e54eb4e4cd393d",
   "chunks": 513,
-  "text": "2765cc9ad2f3de68",
+  "text": "a02f61f885e8b337",
 }
 `;
 
@@ -140,7 +140,7 @@ exports[`cs100-r1.5 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "a07ba6621ee8aa42",
   "chunks": 276,
-  "text": "1b91bdef2c52e20b",
+  "text": "ca96c2141ac27803",
 }
 `;
 
@@ -148,7 +148,7 @@ exports[`cs100-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "5e94042b3e876e2b",
   "chunks": 1475,
-  "text": "27e0e5287cbddb0d",
+  "text": "36511bed8fee1288",
 }
 `;
 
@@ -156,7 +156,7 @@ exports[`cs100-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "1207ad83f2ab01b1",
   "chunks": 1588,
-  "text": "2ac0214b15473aad",
+  "text": "14419fa834ab7dce",
 }
 `;
 
@@ -188,7 +188,7 @@ exports[`cs100-r1.5 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "7b518dcddd163848",
   "chunks": 559,
-  "text": "192abbc899a97fba",
+  "text": "0d7338233d1383bc",
 }
 `;
 
@@ -204,7 +204,7 @@ exports[`cs250-r1.0 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "8eea0ae709e16459",
   "chunks": 96,
-  "text": "1c1c780408ae3fd2",
+  "text": "56486b98ba236038",
 }
 `;
 
@@ -212,7 +212,7 @@ exports[`cs250-r1.0 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "18b7f97442522de1",
   "chunks": 319,
-  "text": "53da0f31c58b695d",
+  "text": "4ab48032960162f8",
 }
 `;
 
@@ -236,7 +236,7 @@ exports[`cs250-r1.0 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "99976145faf23e17",
   "chunks": 169,
-  "text": "3f576bf94d0b7914",
+  "text": "5a14f32f74ff98ad",
 }
 `;
 
@@ -244,7 +244,7 @@ exports[`cs250-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "bc1c1158faf8a894",
   "chunks": 863,
-  "text": "7bd4b20152bc6a34",
+  "text": "ce3dc329de514adf",
 }
 `;
 
@@ -252,7 +252,7 @@ exports[`cs250-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "aeb944e01b214a2e",
   "chunks": 911,
-  "text": "23908549a46eacb4",
+  "text": "8bd427e38b6b43c1",
 }
 `;
 
@@ -284,7 +284,7 @@ exports[`cs250-r1.0 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "394b56b4b27cb42d",
   "chunks": 342,
-  "text": "7646798636d59545",
+  "text": "276b6ee961b88768",
 }
 `;
 
@@ -300,7 +300,7 @@ exports[`cs250-r1.5 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "4168d07e4bd0414d",
   "chunks": 74,
-  "text": "6f564a783a119ddd",
+  "text": "5d0301cb8681165e",
 }
 `;
 
@@ -308,7 +308,7 @@ exports[`cs250-r1.5 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "c1df180f62f863b5",
   "chunks": 211,
-  "text": "fe6eb4e43f5457bc",
+  "text": "755120139d46f678",
 }
 `;
 
@@ -332,7 +332,7 @@ exports[`cs250-r1.5 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "d2b709e23989fa71",
   "chunks": 106,
-  "text": "710df23cd436cec9",
+  "text": "978e64fe8812ddac",
 }
 `;
 
@@ -340,7 +340,7 @@ exports[`cs250-r1.5 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "acddfccc6d1e1d4a",
   "chunks": 554,
-  "text": "14f73dbbe484bea2",
+  "text": "11da1b03b652aa7e",
 }
 `;
 
@@ -348,7 +348,7 @@ exports[`cs250-r1.5 > spec-gfm 1`] = `
 {
   "breadcrumbs": "7539bfcd3be81759",
   "chunks": 579,
-  "text": "d9e647adaed281fd",
+  "text": "7accf40f229b3568",
 }
 `;
 
@@ -380,7 +380,7 @@ exports[`cs250-r1.5 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "c56096f268535cd5",
   "chunks": 220,
-  "text": "b03eafe483e4b2f0",
+  "text": "a02d6b5a26099822",
 }
 `;
 
@@ -396,7 +396,7 @@ exports[`cs500-r1.0 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "e9c026b783e71478",
   "chunks": 51,
-  "text": "a85cbcc293d306d9",
+  "text": "5dac952f4295738a",
 }
 `;
 
@@ -404,7 +404,7 @@ exports[`cs500-r1.0 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "8bdb41c69e840d6b",
   "chunks": 164,
-  "text": "2823d6551bcd92a2",
+  "text": "b736d21681574464",
 }
 `;
 
@@ -428,7 +428,7 @@ exports[`cs500-r1.0 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "c4612022e02368ee",
   "chunks": 80,
-  "text": "43f77ce68e84a00d",
+  "text": "8148765a7dbe53d6",
 }
 `;
 
@@ -436,7 +436,7 @@ exports[`cs500-r1.0 > spec-commonmark 1`] = `
 {
   "breadcrumbs": "9a1b58bfb026f86a",
   "chunks": 403,
-  "text": "f36d16140d857b04",
+  "text": "ccd195727a5da045",
 }
 `;
 
@@ -444,7 +444,7 @@ exports[`cs500-r1.0 > spec-gfm 1`] = `
 {
   "breadcrumbs": "9fe2749d25a4a7d9",
   "chunks": 430,
-  "text": "14a539b444bbef28",
+  "text": "c562c3b224ed4b63",
 }
 `;
 
@@ -476,7 +476,7 @@ exports[`cs500-r1.0 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "d82272a0ab6d2ca8",
   "chunks": 167,
-  "text": "137436d342e59bed",
+  "text": "85b8091f70b720da",
 }
 `;
 
@@ -492,7 +492,7 @@ exports[`cs500-r1.5 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "f83003727f134625",
   "chunks": 34,
-  "text": "394770bad380327a",
+  "text": "c27976721d94d49e",
 }
 `;
 
@@ -500,7 +500,7 @@ exports[`cs500-r1.5 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "f42c01dea0a5bf16",
   "chunks": 111,
-  "text": "93dde82d7faf7d4c",
+  "text": "5e29cb99390ae3e9",
 }
 `;
 
@@ -524,7 +524,7 @@ exports[`cs500-r1.5 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "449e0e811004fbc4",
   "chunks": 54,
-  "text": "af50b4c07b53ed9b",
+  "text": "54439e32bbbe949f",
 }
 `;
 
@@ -572,7 +572,7 @@ exports[`cs500-r1.5 > wikipedia-transformer 1`] = `
 {
   "breadcrumbs": "9c897ec375edae70",
   "chunks": 112,
-  "text": "45d2a0895290465c",
+  "text": "72ba85bec46eea0f",
 }
 `;
 
@@ -588,7 +588,7 @@ exports[`cs1000-r1.0 > ai-sdk-prompts 1`] = `
 {
   "breadcrumbs": "e20323b2a9286103",
   "chunks": 29,
-  "text": "15587fd8822e8a34",
+  "text": "2c8b76115fcc7046",
 }
 `;
 
@@ -596,7 +596,7 @@ exports[`cs1000-r1.0 > ai-sdk-tools 1`] = `
 {
   "breadcrumbs": "6e101b628b81fb14",
   "chunks": 80,
-  "text": "4659ba0e48f1c92d",
+  "text": "8d3f92ad35483bf2",
 }
 `;
 
@@ -620,7 +620,7 @@ exports[`cs1000-r1.0 > rust-book-ownership 1`] = `
 {
   "breadcrumbs": "2539b69a2e002409",
   "chunks": 40,
-  "text": "0b598b8c4981e142",
+  "text": "e5bf0ccd0dcf00f5",
 }
 `;
 

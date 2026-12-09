@@ -1,4 +1,4 @@
-import type { Code, Nodes } from 'mdast';
+import type { Code, Nodes, Parent } from 'mdast';
 import { fromMarkdown, toMarkdown } from '../markdown';
 import type { SplitterOptions } from '../types';
 import { AbstractNodeSplitter } from './base';
@@ -39,6 +39,26 @@ export class CodeSplitter extends AbstractNodeSplitter<Code> {
     /**
      * Delegate to text splitter for splitting code content
      */
-    return this.textSplitter.splitNode(code);
+    const parts = this.textSplitter.splitNode(code);
+    if (parts.length <= 1) return parts;
+
+    /**
+     * The text splitter cuts the written-out code block, fences included, so
+     * only the first part has the opening fence and only the last part has
+     * the closing fence. Every part gets the missing fence lines, so that
+     * each one is a complete code block with its language. The source
+     * position of a part stays the region of its own text.
+     */
+    const markdown = toMarkdown(code).trimEnd();
+    const open = markdown.slice(0, markdown.indexOf('\n'));
+    const close = markdown.slice(markdown.lastIndexOf('\n') + 1);
+    for (const part of parts) {
+      for (const node of (part as Parent).children ?? []) {
+        if (node.type !== 'html') continue;
+        if (!node.value.startsWith(`${open}\n`)) node.value = `${open}\n${node.value}`;
+        if (!node.value.endsWith(`\n${close}`)) node.value = `${node.value}\n${close}`;
+      }
+    }
+    return parts;
   }
 }

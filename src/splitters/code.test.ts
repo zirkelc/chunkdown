@@ -62,4 +62,26 @@ function example() {
       expect(chunks.length).toBe(1);
     });
   });
+
+  describe('Fences', () => {
+    it('should open and close the fence in every part of a split code block', () => {
+      // Arrange
+      const splitter = new CodeSplitter({ chunkSize: 30, maxOverflowRatio: 1.0 });
+      const text = `\`\`\`javascript
+function example() {
+  const message = "This is a long code block with multiple lines";
+  console.log(message);
+  return message;
+}
+\`\`\``;
+
+      // Act
+      const chunks = splitter.splitText(text);
+
+      // Assert
+      expect(chunks.length > 1).toBe(true);
+      expect(chunks.filter((chunk) => !chunk.startsWith('```javascript\n')).length).toBe(0);
+      expect(chunks.filter((chunk) => !chunk.endsWith('\n```')).length).toBe(0);
+    });
+  });
 });

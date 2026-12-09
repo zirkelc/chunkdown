@@ -323,7 +323,11 @@ describe('chunk positions', () => {
     const { chunks } = splitter.split(text);
 
     // Assert
-    expect(chunks.map((chunk) => chunk.text)).toEqual(['```r\n> mean(x)', '> sd(x)', '>\n> median(x)\n```']);
+    expect(chunks.map((chunk) => chunk.text)).toEqual([
+      '```r\n> mean(x)\n```',
+      '```r\n> sd(x)\n```',
+      '```r\n>\n> median(x)\n```',
+    ]);
     expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual(['```r\n> mean(x)', '> sd(x)', '>\n> median(x)\n```']);
   });
 
@@ -387,9 +391,9 @@ describe('chunk positions', () => {
     // Assert
     expect(chunks.map((chunk) => chunk.text)).toEqual([
       '* Example:',
-      '```js\nconst alpha = 1;',
-      'const beta = 2;',
-      'const gamma = 3;\n```',
+      '```js\nconst alpha = 1;\n```',
+      '```js\nconst beta = 2;\n```',
+      '```js\nconst gamma = 3;\n```',
     ]);
     expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual([
       '- Example:',
@@ -410,10 +414,10 @@ describe('chunk positions', () => {
     // Assert
     expect(chunks.map((chunk) => chunk.text)).toEqual([
       'Run this:',
-      '```\npython',
-      'test/spec_tests.py',
-      '--spec spec.txt',
-      '--program PROGRAM\n```',
+      '```\npython\n```',
+      '```\ntest/spec_tests.py\n```',
+      '```\n--spec spec.txt\n```',
+      '```\n--program PROGRAM\n```',
     ]);
     expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual([
       'Run this:',
@@ -651,6 +655,10 @@ describe('chunk positions', () => {
     const wordsOf = (text: string): Array<string> =>
       text.replace(/^(\s*\d+[.)]\s)+/, '').match(/[\p{L}\p{N}]+/gu) ?? [];
 
+    // The parts of a split code block repeat the fence lines, which are not in the region of every part.
+    const withoutFences = (text: string): string =>
+      text.replace(/^(`{3,}|~{3,}).*\n/, '').replace(/\n(`{3,}|~{3,})$/, '');
+
     for (const fixture of fixtures) {
       for (const option of options) {
         it(`should give ordered positions that cover their chunk for ${fixture.name} with ${JSON.stringify(option)}`, () => {
@@ -681,7 +689,7 @@ describe('chunk positions', () => {
             if (end.line !== lines[end.offset]) violations.push(`${label}: wrong end line`);
 
             // The region covers the chunk: it has the first and the last word of the chunk
-            const words = wordsOf(chunk.text);
+            const words = wordsOf(withoutFences(chunk.text));
             const regionWords = new Set(wordsOf(fixture.text.slice(start.offset, end.offset)));
             if (words.length > 0 && !isTable) {
               if (!regionWords.has(words[0])) violations.push(`${label}: region misses "${words[0]}"`);
