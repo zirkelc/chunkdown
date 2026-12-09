@@ -1,0 +1,1927 @@
+[
+ {
+  "id": "qasper-1702.03856-8acab64b",
+  "fixture": "1702.03856",
+  "question": "what is the domain of the corpus?",
+  "excerpts": [
+   {
+    "start": 3053,
+    "end": 4022,
+    "text": "Our simple system (§ SECREF2 ) builds on unsupervised speech processing BIBREF5 , BIBREF6 , BIBREF7 , and in particular on unsupervised term discovery (UTD), which creates hard clusters of repeated word-like units in raw speech BIBREF8 , BIBREF9 . The clusters do not account for all of the audio, but we can use them to simulate a partial, noisy transcription, or pseudotext, which we pair with translations to learn a bag-of-words translation model. We test our system on the CALLHOME Spanish-English speech translation corpus BIBREF10 , a noisy multi-speaker corpus of telephone calls in a variety of Spanish dialects (§ SECREF3 ). Using the Spanish speech as the source and English text translations as the target, we identify several challenges in the use of UTD, including low coverage of audio and difficulty in cross-speaker clustering (§ SECREF4 ). Despite these difficulties, we demonstrate that the system learns to translate some content words (§ SECREF5 )."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1702.03856-72755c2d",
+  "fixture": "1702.03856",
+  "question": "what is the size of the speech corpus?",
+  "excerpts": [
+   {
+    "start": 5920,
+    "end": 6624,
+    "text": "Although we did not have access to a low-resource dataset, there is a corpus of noisy multi-speaker speech that simulates many of the conditions we expect to find in our motivating applications: the CALLHOME Spanish–English speech translation dataset (LDC2014T23; Post el al., 2013). We ran UTD over all 104 telephone calls, which pair 11 hours of audio with Spanish transcripts and their crowdsourced English translations. The transcripts contain 168,195 Spanish word tokens (10,674 types), and the translations contain 159,777 English word tokens (6,723 types). Though our system does not require Spanish transcripts, we use them to evaluate UTD and to simulate a perfect UTD system, called the oracle."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1910.10781-12c50dea",
+  "fixture": "1910.10781",
+  "question": "What datasets did they use for evaluation?",
+  "excerpts": [
+   {
+    "start": 9747,
+    "end": 9795,
+    "text": "We evaluated our models on 3 different datasets:"
+   },
+   {
+    "start": 9797,
+    "end": 9884,
+    "text": "CSAT dataset for CSAT prediction, consisting of spoken transcripts (automatic via ASR)."
+   },
+   {
+    "start": 9886,
+    "end": 9958,
+    "text": "20 newsgroups for topic identification task, consisting of written text;"
+   },
+   {
+    "start": 9960,
+    "end": 10055,
+    "text": "Fisher Phase 1 corpus for topic identification task, consisting of spoken transcripts (manual);"
+   }
+  ]
+ },
+ {
+  "id": "qasper-1910.10781-0810b434",
+  "fixture": "1910.10781",
+  "question": "On top of BERT does the RNN layer work better or the transformer layer?",
+  "excerpts": [
+   {
+    "start": 2922,
+    "end": 3609,
+    "text": "In this paper, we propose a method that builds upon BERT's architecture. We split the input text sequence into shorter segments in order to obtain a representation for each of them using BERT. Then, we use either a recurrent LSTM BIBREF10 network, or another Transformer, to perform the actual classification. We call these techniques Recurrence over BERT (RoBERT) and Transformer over BERT (ToBERT). Given that these models introduce a hierarchy of representations (segment-wise and document-wise), we refer to them as Hierarchical Transformers. To the best of our knowledge, no attempt has been done before to use the Transformer architecture for classification of such long sequences."
+   },
+   {
+    "start": 17046,
+    "end": 18333,
+    "text": "In this paper, we presented two methods for long documents using BERT model: RoBERT and ToBERT. We evaluated our experiments on two classification tasks - customer satisfaction prediction and topic identification - using 3 datasets: CSAT, 20newsgroups and Fisher. We observed that ToBERT outperforms RoBERT on pre-trained BERT features and fine-tuned BERT features for all our tasks. Also, we noticed that fine-tuned BERT performs better than pre-trained BERT. We have shown that both RoBERT and ToBERT improved the simple baselines of taking an average (or the most frequent) of segment-wise predictions for long documents to obtain final prediction. Position embeddings did not significantly affect our models performance, but slightly improved the accuracy on the CSAT task. We obtained the best results on Fisher dataset and good improvements for CSAT task compared to the CNN baseline. It is interesting to note that the longer the average input in a given task, the bigger improvement we observe w.r.t. the baseline for that task. Our results confirm that both RoBERT and ToBERT can be used for long sequences with competitive performance and quick fine-tuning procedure. For future work, we shall focus on training models on long documents directly (i.e. in an end-to-end manner)."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1912.06262-9a8b9ea3",
+  "fixture": "1912.06262",
+  "question": "what were their performance results?",
+  "excerpts": [
+   {
+    "start": 18312,
+    "end": 18586,
+    "text": "With the above hyperparameter setting, the hybrid NER model achieved a F1 score of $0.995$ on synthesized queries and $0.948$ on clinical notes while the i2b2 NER model achieved a F1 score of $0.441$ on synthesized queries and $0.927$ on clinical notes (See Table TABREF23)."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1912.06262-4477bb51",
+  "fixture": "1912.06262",
+  "question": "where did they obtain the annotated clinical notes from?",
+  "excerpts": [
+   {
+    "start": 13994,
+    "end": 15379,
+    "text": "Despite the greater similarity between our task and the 2013 ShARe/CLEF Task 1, we use the clinical notes from the CE task in 2010 i2b2/VA on account of 1) the data from 2010 i2b2/VA being easier to access and parse, 2) 2013 ShARe/CLEF containing disjoint entities and hence requiring more complicated tagging schemes. The synthesized user queries are generated using the aforementioned dermatology glossary. Tagged sentences are extracted from the clinical notes. Sentences with no clinical entity present are ignored. 22,489 tagged sentences are extracted from the clinical notes. We will refer to these tagged sentences interchangeably as the i2b2 data. The sentences are shuffled and split into train/dev/test set with a ratio of 7:2:1. The synthesized user queries are composed by randomly selecting several clinical terms from the dermatology glossary and then combining them in no particular order. When combining the clinical terms, we attach the BIO tags to their constituent words. The synthesized user queries (13,697 in total) are then split into train/dev/test set with the same ratio. Next, each set in the i2b2 data and the corresponding set in the synthesized query data are combined to form a hybrid train/dev/test set, respectively. This way we ensure that in each hybrid train/dev/test set, the ratio between the i2b2 data and the synthesized query data is the same."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1605.07333-30eacb45",
+  "fixture": "1605.07333",
+  "question": "Which dataset do they train their models on?",
+  "excerpts": [
+   {
+    "start": 10471,
+    "end": 10922,
+    "text": "We used the relation classification dataset of the SemEval 2010 task 8 BIBREF8 . It consists of sentences which have been manually labeled with 19 relations (9 directed relations and one artificial class Other). 8,000 sentences have been distributed as training set and 2,717 sentences served as test set. For evaluation, we applied the official scoring script and report the macro F1 score which also served as the official result of the shared task."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1605.07333-0f7867f8",
+  "fixture": "1605.07333",
+  "question": "How does their simple voting scheme work?",
+  "excerpts": [
+   {
+    "start": 14471,
+    "end": 15145,
+    "text": "Finally, we combine our CNN and RNN models using a voting process. For each sentence in the test set, we apply several CNN and RNN models presented in Tables TABREF12 and TABREF14 and predict the class with the most votes. In case of a tie, we pick one of the most frequent classes randomly. The combination achieves an F1 score of 84.9 which is better than the performance of the two NN types alone. It, thus, confirms our assumption that the networks provide complementary information: while the RNN computes a weighted combination of all words in the sentence, the CNN extracts the most informative n-grams for the relation and only considers their resulting activations."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1605.07333-e2e977d7",
+  "fixture": "1605.07333",
+  "question": "Which variant of the recurrent neural network do they use?",
+  "excerpts": [
+   {
+    "start": 13146,
+    "end": 13348,
+    "text": "As a baseline for the RNN models, we apply a uni-directional RNN which predicts the relation after processing the whole sentence. With this model, we achieve an F1 score of 61.2 on the SemEval test set."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1605.07333-0cfe0e33",
+  "fixture": "1605.07333",
+  "question": "How do they obtain the new context represetation?",
+  "excerpts": [
+   {
+    "start": 1633,
+    "end": 1949,
+    "text": "(1) We propose extended middle context, a new context representation for CNNs for relation classification. The extended middle context uses all parts of the sentence (the relation arguments, left of the relation arguments, between the arguments, right of the arguments) and pays special attention to the middle part."
+   },
+   {
+    "start": 4367,
+    "end": 6109,
+    "text": "One of our contributions is a new input representation especially designed for relation classification. The contexts are split into three disjoint regions based on the two relation arguments: the left context, the middle context and the right context. Since in most cases the middle context contains the most relevant information for the relation, we want to focus on it but not ignore the other regions completely. Hence, we propose to use two contexts: (1) a combination of the left context, the left entity and the middle context; and (2) a combination of the middle context, the right entity and the right context. Due to the repetition of the middle context, we force the network to pay special attention to it. The two contexts are processed by two independent convolutional and max-pooling layers. After pooling, the results are concatenated to form the sentence representation. Figure FIGREF3 depicts this procedure. It shows an examplary sentence: “He had chest pain and <e1>headaches</e1> from <e2>mold</e2> in the bedroom.” If we only considered the middle context “from”, the network might be tempted to predict a relation like Entity-Origin(e1,e2). However, by also taking the left and right context into account, the model can detect the relation Cause-Effect(e2,e1). While this could also be achieved by integrating the whole context into the model, using the whole context can have disadvantages for longer sentences: The max pooling step can easily choose a value from a part of the sentence which is far away from the mention of the relation. With splitting the context into two parts, we reduce this danger. Repeating the middle context increases the chance for the max pooling step to pick a value from the middle context."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1912.13337-5bb3c276",
+  "fixture": "1912.13337",
+  "question": "Do they focus on Reading Comprehension or multiple choice question answering?",
+  "excerpts": [
+   {
+    "start": 1634,
+    "end": 2528,
+    "text": "Automatically answering questions, especially in the open-domain setting (i.e., where minimal or no contextual knowledge is explicitly provided), requires bringing to bear considerable amount of background knowledge and reasoning abilities. For example, knowing the answers to the two questions in Figure FIGREF1 requires identifying a specific ISA relation (i.e., that cooking is a type of learned behavior) as well as recalling the definition of a concept (i.e., that global warming is defined as a worldwide increase in temperature). In the multiple-choice setting, which is the variety of question-answering (QA) that we focus on in this paper, there is also pragmatic reasoning involved in selecting optimal answer choices (e.g., while greenhouse effect might in some other context be a reasonable answer to the second question in Figure FIGREF1, global warming is a preferable candidate)."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1912.13337-8de9f14c",
+  "fixture": "1912.13337",
+  "question": "After how many hops does accuracy decrease?",
+  "excerpts": [
+   {
+    "start": 6565,
+    "end": 7255,
+    "text": "Our comprehensive assessment reveals several interesting nuances to the overall positive trend. For example, the performance of even the best QA models degrades substantially on our hyponym probes (by 8-15%) when going from 1-hop links to 2-hops. Further, the accuracy of even our best models on the WordNetQA probe drops by 14-44% under our cluster-based analysis, which assesses whether a model knows several facts about each individual concept, rather than just being good at answering isolated questions. State-of-the-art QA models thus have much room to improve even in some fundamental building blocks, namely definitions and taxonomic hierarchies, of more complex forms of reasoning."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1912.13337-75ff6e42",
+  "fixture": "1912.13337",
+  "question": "Is WordNet useful for taxonomic reasoning for this task?",
+  "excerpts": [
+   {
+    "start": 4783,
+    "end": 5636,
+    "text": "While our methodology is amenable to any knowledge source and set of models/benchmark tasks, we focus on probing state-of-the-art transformer models BIBREF7, BIBREF9 in the domain of science MCQA. For sources of expert knowledge, we use WordNet, a comprehensive lexical ontology, and other publicly available dictionary resources. We devise probes that measure model competence in definition and taxonomic knowledge in different settings (including hypernymy, hyponymy, and synonymy detection, and word sense disambiguation). This choice is motivated by fact that the science domain is considered particularly challenging for QA BIBREF10, BIBREF11, BIBREF12, and existing science benchmarks are known to involve widespread use of such knowledge (see BIBREF1, BIBREF13 for analysis), which is also arguably fundamental to more complex forms of reasoning."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1704.04452-e9cfbfdf",
+  "fixture": "1704.04452",
+  "question": "How were crowd workers instructed to identify important elements in large document collections?",
+  "excerpts": [
+   {
+    "start": 9440,
+    "end": 10028,
+    "text": "We break down the task of importance annotation to the level of single propositions. The goal of our crowdsourcing scheme is to obtain a score for each proposition indicating its importance in a document cluster, such that a ranking according to the score would reveal what is most important and should be included in a summary. In contrast to other work, we do not show the documents to the workers at all, but provide only a description of the document cluster's topic along with the propositions. This ensures that tasks are small, simple and can be done quickly (see Figure FIGREF4 )."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1704.04452-d6191c46",
+  "fixture": "1704.04452",
+  "question": "Which collections of web documents are included in the corpus?",
+  "excerpts": [
+   {
+    "start": 15095,
+    "end": 15467,
+    "text": "As a starting point, we used the DIP corpus BIBREF37 , a collection of 49 clusters of 100 web pages on educational topics (e.g. bullying, homeschooling, drugs) with a short description of each topic. It was created from a large web crawl using state-of-the-art information retrieval. We selected 30 of the topics for which we created the necessary concept map annotations."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1704.04452-ffeb67a6",
+  "fixture": "1704.04452",
+  "question": "How do the authors define a concept map?",
+  "excerpts": [
+   {
+    "start": 1618,
+    "end": 2526,
+    "text": "A representation that is more in line with observed user behavior is a concept map BIBREF5 , a labeled graph showing concepts as nodes and relationships between them as edges (Figure FIGREF2 ). Introduced in 1972 as a teaching tool BIBREF6 , concept maps have found many applications in education BIBREF7 , BIBREF8 , for writing assistance BIBREF9 or to structure information repositories BIBREF10 , BIBREF11 . For summarization, concept maps make it possible to represent a summary concisely and clearly reveal relationships. Moreover, we see a second interesting use case that goes beyond the capabilities of textual summaries: When concepts and relations are linked to corresponding locations in the documents they have been extracted from, the graph can be used to navigate in a document collection, similar to a table of contents. An implementation of this idea has been recently described by BIBREF12 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1809.00530-5b7a4994",
+  "fixture": "1809.00530",
+  "question": "What are the baseline methods?",
+  "excerpts": [
+   {
+    "start": 23821,
+    "end": 23861,
+    "text": "We compare with the following baselines:"
+   },
+   {
+    "start": 23863,
+    "end": 23987,
+    "text": "(1) Naive: A non-domain-adaptive baseline with bag-of-words representations and SVM classifier trained on the source domain."
+   },
+   {
+    "start": 23989,
+    "end": 24216,
+    "text": "(2) mSDA BIBREF7 : This is the state-of-the-art method based on discrete input features. Top 1000 bag-of-words features are kept as pivot features. We set the number of stacked layers to 3 and the corruption probability to 0.5."
+   },
+   {
+    "start": 24218,
+    "end": 24387,
+    "text": "(3) NaiveNN: This is a non-domain-adaptive CNN trained on source domain, which is a variant of our model by setting INLINEFORM0 , INLINEFORM1 , and INLINEFORM2 to zeros."
+   },
+   {
+    "start": 24389,
+    "end": 24609,
+    "text": "(4) AuxNN BIBREF4 : This is a neural model that exploits auxiliary tasks, which has achieved state-of-the-art results on cross-domain sentiment classification. The sentence encoder used in this model is the same as ours."
+   },
+   {
+    "start": 24611,
+    "end": 24979,
+    "text": "(5) ADAN BIBREF16 : This method exploits adversarial training to reduce representation difference between domains. The original paper uses a simple feedforward network as encoder. For fair comparison, we replace it with our CNN-based encoder. We train 5 iterations on the discriminator per iteration on the encoder and sentiment classifier as suggested in their paper."
+   },
+   {
+    "start": 24981,
+    "end": 25620,
+    "text": "(6) MMD: MMD has been widely used for minimizing domain discrepancy on images. In those works BIBREF9 , BIBREF13 , variants of deep CNNs are used for encoding images and the MMDs of multiple layers are jointly minimized. In NLP, adding more layers of CNNs may not be very helpful and thus those models from image-related tasks can not be directly applied to our problem. To compare with MMD-based method, we train a model that jointly minimize the classification loss INLINEFORM0 on the source domain and MMD between INLINEFORM1 and INLINEFORM2 . For computing MMD, we use a Gaussian RBF which is a common choice for characteristic kernel."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1603.09631-455d4ef8",
+  "fixture": "1603.09631",
+  "question": "How was this data collected?",
+  "excerpts": [
+   {
+    "start": 7836,
+    "end": 7991,
+    "text": "However, getting access to systems with real users is usually hard. Therefore, we used the crowdsourcing platform CrowdFlower (CF) for our data collection."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1603.09631-bc16ce6e",
+  "fixture": "1603.09631",
+  "question": "What is the average length of dialog?",
+  "excerpts": [
+   {
+    "start": 11248,
+    "end": 11505,
+    "text": "We collected the dataset with 1900 dialogs and 8533 turns. Topics discussed in dialogs are questions randomly chosen from training examples of Simple questions BIBREF7 dataset. From this dataset we also took the correct answers in form of Freebase entities."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.12196-b962cc81",
+  "fixture": "1810.12196",
+  "question": "What kind of questions are present in the dataset?",
+  "excerpts": [
+   {
+    "start": 14006,
+    "end": 14717,
+    "text": "We introduce a list of 8 different competencies that a reading system should master in order to process reviews and text documents in general. These 8 tasks require different competencies and a different level of understanding of the document to be well answered. For instance, detecting if an aspect is mentioned in a review will require less understanding of the review than predicting explicitly the rating of this aspect. Table TABREF10 presents the 8 tasks we have introduced in this dataset with an example of a question that corresponds to each task. We also provide the expected type of the answer (Yes/No question, rating question...). It can be an additional tool to analyze the errors of the readers."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.12196-fb5fb11e",
+  "fixture": "1810.12196",
+  "question": "What baselines are presented?",
+  "excerpts": [
+   {
+    "start": 19070,
+    "end": 19440,
+    "text": "Logistic regression: To produce the representation of the input, we concatenate the Bag-Of-Words representation of the document with the Bag-Of-Words representation of the question. It produces an array of size INLINEFORM0 where INLINEFORM1 is the vocabulary size. Then we use a logistic regression to select the most probable answer among the INLINEFORM2 possibilities."
+   },
+   {
+    "start": 19442,
+    "end": 19768,
+    "text": "LSTM: We start with a concatenation of the sequence of indexes of the document with the sequence of indexes of the question. Them we feed an LSTM network with this vector and use the final state as the representation of the input. Finally, we apply a logistic regression over this representation to produce the final decision."
+   },
+   {
+    "start": 19770,
+    "end": 20669,
+    "text": "End-to-end memory networks: This architecture is based on two different memory cells (input and output) that contain a representation of the document. A controller, initialized with the encoding of the question, is used to calculate an attention between this controller and the representation of the document in the input memory. This attention is them used to re-weight the representation of the document in the output memory. This response from the output memory is them utilized to update the controller. After that, either a matrix is used to project this representation into the answer space either the controller is used to go through an over hop of memory. This architecture allows the model to sequentially look into the initial document seeking for important information regarding the current state of its controller. This model achieves very good performances on the 20 bAbI tasks dataset."
+   },
+   {
+    "start": 20671,
+    "end": 21029,
+    "text": "Deep projective reader: This is a model of our own design, largely inspired by the efficient R-net reader BIBREF12 . The overall architecture is composed of 4 stacked layers: an encoding layer, a question/document attention, a self-attention layer and a projection layer. The following paragraphs briefly describe the overall utility of each of these layers."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.12196-52f8a3e3",
+  "fixture": "1810.12196",
+  "question": "What tasks were evaluated?",
+  "excerpts": [
+   {
+    "start": 23177,
+    "end": 24494,
+    "text": "Table TABREF19 displays the performance of the 4 baselines on the ReviewQA's test set. These results are the performance achieved by our own implementation of these 4 models. According to our results, the simple LSTM network and the MemN2N perform very poorly on this dataset. Especially on the most advanced reasoning tasks. Indeed, the task 5 which corresponds to the prediction of the exact rating of an aspect seems to be very challenging for these model. Maybe the tokenization by sentence to create the memory blocks of the MemN2N, which is appropriated in the case of the bAbI tasks, is not a good representation of the documents when it has to handle human generated comments. However, the logistic regression achieves reasonable performance on these tasks, and do not suffer from catastrophic performance on any tasks. Its worst result comes on task 6 and one of the reason is probably that this architecture is not designed to predict a list of answers. On the contrary, the deep projective reader achieves encouraging on this dataset. It outperforms all the other baselines, with very good scores on the first fourth tasks. The question/document and document/document attention layers proposed in BIBREF12 seem once again to produce rich encodings of the inputs which are relevant for our projection layer."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.12196-22363867",
+  "fixture": "1810.12196",
+  "question": "What language are the reviews in?",
+  "excerpts": [
+   {
+    "start": 17492,
+    "end": 18549,
+    "text": "In order to generate more paraphrases of the questions, we used a backtranslation method to enrich them. The idea is to use a translation model that will translate our human-generated questions into another language, and then translate them back to English. This double translation will introduce rewordings of the questions that we will be able to integrate into this dataset. This approach has been used in BIBREF7 to perform data augmentation on the training set. For this purpose, we have trained a fairseq BIBREF19 model to translate sentences from English to French and for French to English. In order to preserve the quality of the sentences we have so far, we only keep the most probable translation of each original sentence. Indeed a beam search is used during the translation to predict the most probable translations which mean that we each translation comes with an associated probability. By selecting only the first translations, we almost double the number of questions without degrading the quality of the questions proposed in the dataset."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.12196-18942ab8",
+  "fixture": "1810.12196",
+  "question": "Where are the hotel reviews from?",
+  "excerpts": [
+   {
+    "start": 4737,
+    "end": 5738,
+    "text": "Following concepts proposed in the 20 bAbI tasks BIBREF4 or in the visual question-answering dataset CLEVR BIBREF9 , we think that the challenge, limited to the detection of relevant passages in a document, is only the first step in building systems that truly understand text. The second step is the ability of reasoning with the relevant information extracted from a document. To set up this challenge, we propose to leverage on a hotel reviews corpus that requires reasoning skills to answer natural language questions. The reviews we used have been extracted from TripAdvisor and originally proposed in BIBREF10 , BIBREF11 . In the original data, each review comes with a set of rated aspects among the seventh available: Business service, Check in / Front Desk, Cleanliness, Location, Room, Sleep Quality, Value and for all the reviews an Overall rating. In this articles we propose to exploit these data to create a dataset of question-answering that will challenge 8 competencies of the reader."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1908.06264-78a4ec72",
+  "fixture": "1908.06264",
+  "question": "what datasets were used?",
+  "excerpts": [
+   {
+    "start": 2710,
+    "end": 3451,
+    "text": "EmotionLines BIBREF6 is a dialogue dataset composed of two subsets, Friends and EmotionPush, according to the source of the dialogues. The former comes from the scripts of the Friends TV sitcom. The other is made up of Facebook messenger chats. Each subset includes $1,000$ English dialogues, and each dialogue can be further divided into a few consecutive utterances. All the utterances are annotated by five annotators on a crowd-sourcing platform (Amazon Mechanical Turk), and the labeling work is only based on the textual content. Annotator votes for one of the seven emotions, namely Ekman’s six basic emotions BIBREF1, plus the neutral. If none of the emotion gets more than three votes, the utterance will be marked as “non-neutral”."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1908.06264-81588e0e",
+  "fixture": "1908.06264",
+  "question": "What are the sources of the datasets?",
+  "excerpts": [
+   {
+    "start": 2710,
+    "end": 3451,
+    "text": "EmotionLines BIBREF6 is a dialogue dataset composed of two subsets, Friends and EmotionPush, according to the source of the dialogues. The former comes from the scripts of the Friends TV sitcom. The other is made up of Facebook messenger chats. Each subset includes $1,000$ English dialogues, and each dialogue can be further divided into a few consecutive utterances. All the utterances are annotated by five annotators on a crowd-sourcing platform (Amazon Mechanical Turk), and the labeling work is only based on the textual content. Annotator votes for one of the seven emotions, namely Ekman’s six basic emotions BIBREF1, plus the neutral. If none of the emotion gets more than three votes, the utterance will be marked as “non-neutral”."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1908.06264-dd09db5e",
+  "fixture": "1908.06264",
+  "question": "What labels does the dataset have?",
+  "excerpts": [
+   {
+    "start": 2710,
+    "end": 3451,
+    "text": "EmotionLines BIBREF6 is a dialogue dataset composed of two subsets, Friends and EmotionPush, according to the source of the dialogues. The former comes from the scripts of the Friends TV sitcom. The other is made up of Facebook messenger chats. Each subset includes $1,000$ English dialogues, and each dialogue can be further divided into a few consecutive utterances. All the utterances are annotated by five annotators on a crowd-sourcing platform (Amazon Mechanical Turk), and the labeling work is only based on the textual content. Annotator votes for one of the seven emotions, namely Ekman’s six basic emotions BIBREF1, plus the neutral. If none of the emotion gets more than three votes, the utterance will be marked as “non-neutral”."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.00175-f56d07f7",
+  "fixture": "1909.00175",
+  "question": "What datasets are used in evaluation?",
+  "excerpts": [
+   {
+    "start": 9493,
+    "end": 9985,
+    "text": "We evaluate our model on two benchmark datasets BIBREF9 . The homographic dataset contains 2,250 contexts, 1,607 of which contain a pun. The heterographic dataset consists of 1,780 contexts with 1,271 containing a pun. We notice there is no standard splitting information provided for both datasets. Thus we apply 10-fold cross validation. To make direct comparisons with prior studies, following BIBREF4 , we accumulated the predictions for all ten folds and calculate the scores in the end."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1703.04001-4e1a67f8",
+  "fixture": "1703.04001",
+  "question": "Does the experiments focus on a specific domain?",
+  "excerpts": [
+   {
+    "start": 4698,
+    "end": 5469,
+    "text": "We obtained our Quora dataset BIBREF7 through web-based crawls between June 2014 to August 2014. This crawling exercise has resulted in the accumulation of a massive Q&A dataset spanning over a period of over four years starting from January 2010 to May 2014. We initiated crawling with 100 questions randomly selected from different topics so that different genre of questions can be covered. The crawling of the questions follow a BFS pattern through the related question links. We obtained 822,040 unique questions across 80,253 different topics with a total of 1,833,125 answers to these questions. For each question, we separately crawl their revision logs that contain different types of edit information for the question and the activity log of the question asker."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1604.03114-26327cce",
+  "fixture": "1604.03114",
+  "question": "what aspects of conversation flow do they look at?",
+  "excerpts": [
+   {
+    "start": 6768,
+    "end": 7352,
+    "text": "The flow of talking points . A side can either promote its own talking points , address its opponent's points, or steer away from these initially salient ideas altogether. We quantify the use of these strategies by comparing the airtime debaters devote to talking points . For a side INLINEFORM0 , let the self-coverage INLINEFORM1 be the fraction of content words uttered by INLINEFORM2 in round INLINEFORM3 that are among their own talking points INLINEFORM4 ; and the opponent-coverage INLINEFORM5 be the fraction of its content words covering opposing talking points INLINEFORM6 ."
+   },
+   {
+    "start": 10451,
+    "end": 10799,
+    "text": "Conversation flow features. We use all conversational features discussed above. For each side INLINEFORM0 we include INLINEFORM1 , INLINEFORM2 , and their sum. We also use the drop in self-coverage given by subtracting corresponding values for INLINEFORM3 , and the number of discussion points adopted by each side. We call these the Flow features."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1604.03114-ababb79d",
+  "fixture": "1604.03114",
+  "question": "what debates dataset was used?",
+  "excerpts": [
+   {
+    "start": 2809,
+    "end": 3762,
+    "text": "In this study we use transcripts and results of Oxford-style debates from the public debate series “Intelligence Squared Debates” (IQ2 for short). These debates are recorded live, and contain motions covering a diversity of topics ranging from foreign policy issues to the benefits of organic food. Each debate consists of two opposing teams—one for the motion and one against—of two or three experts in the topic of the particular motion, along with a moderator. Each debate follows the Oxford-style format and consists of three rounds. In the introduction, each debater is given 7 minutes to lay out their main points. During the discussion, debaters take questions from the moderator and audience, and respond to attacks from the other team. This round lasts around 30 minutes and is highly interactive; teams frequently engage in direct conversation with each other. Finally, in the conclusion, each debater is given 2 minutes to make final remarks."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1907.09369-de3b1145",
+  "fixture": "1907.09369",
+  "question": "What baseline is used?",
+  "excerpts": [
+   {
+    "start": 5231,
+    "end": 5408,
+    "text": "We compare our approach to two other, the first one uses almost the same tweet data as we use for training, and the second one is the CrowdFlower dataset annotated for emotions."
+   },
+   {
+    "start": 5410,
+    "end": 6973,
+    "text": "In the first one Wang et al. BIBREF21 downloaded over 5M tweets which included one of 131 emotional hashtags based on Parrott's three-level categorization of emotions in seven categories: joy, sadness, anger, love, fear, thankfulness, surprise. To assess the quality of using hashtags as labels, the sampled 400 tweets randomly and after comparing human annotations by hashtag labels they came up with simple heuristics to increase the quality of labeling by ignoring tweets with quotations and URLs and only keeping tweets with 5 terms or more that have the emotional hashtags at the end of the tweets. Using these rules they extracted around 2.5M tweets. After sampling another 400 random tweets and comparing it to human annotation the saw that hashtags can classify the tweets with 95% precision. They did some pre-processing by making all words lower-case, replaced user mentions with @user, replaced letters/punctuation that is repeated more than twice with the same two letters/punctuation (e.g., ooooh INLINEFORM0 ooh, !!!!! INLINEFORM1 !!); normalized some frequently used informal expressions (e.g., ll → will, dnt INLINEFORM2 do not); and stripped hash symbols. They used a sub-sample of their dataset to figure out the best approaches for classification, and after trying two different classifiers (multinomial Naive Bayes and LIBLINEAR) and 12 different feature sets, they got their best results using logistic regression branch for LIBLINEAR classifier and a feature set consist of n-gram(n=1,2), LIWC and MPQA lexicons, WordNet-Affect and POS tags."
+   },
+   {
+    "start": 6975,
+    "end": 7265,
+    "text": "In the second one, the reported results are from a paper by BIBREF33 in which they used maximum entropy classifier with bag of words model to classify various emotional datasets. Here we only report part of their result for CrowdFlower dataset that can be mapped to one of our seven labels."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1907.09369-132f7521",
+  "fixture": "1907.09369",
+  "question": "What data is used in experiments?",
+  "excerpts": [
+   {
+    "start": 5231,
+    "end": 5408,
+    "text": "We compare our approach to two other, the first one uses almost the same tweet data as we use for training, and the second one is the CrowdFlower dataset annotated for emotions."
+   },
+   {
+    "start": 5410,
+    "end": 6973,
+    "text": "In the first one Wang et al. BIBREF21 downloaded over 5M tweets which included one of 131 emotional hashtags based on Parrott's three-level categorization of emotions in seven categories: joy, sadness, anger, love, fear, thankfulness, surprise. To assess the quality of using hashtags as labels, the sampled 400 tweets randomly and after comparing human annotations by hashtag labels they came up with simple heuristics to increase the quality of labeling by ignoring tweets with quotations and URLs and only keeping tweets with 5 terms or more that have the emotional hashtags at the end of the tweets. Using these rules they extracted around 2.5M tweets. After sampling another 400 random tweets and comparing it to human annotation the saw that hashtags can classify the tweets with 95% precision. They did some pre-processing by making all words lower-case, replaced user mentions with @user, replaced letters/punctuation that is repeated more than twice with the same two letters/punctuation (e.g., ooooh INLINEFORM0 ooh, !!!!! INLINEFORM1 !!); normalized some frequently used informal expressions (e.g., ll → will, dnt INLINEFORM2 do not); and stripped hash symbols. They used a sub-sample of their dataset to figure out the best approaches for classification, and after trying two different classifiers (multinomial Naive Bayes and LIBLINEAR) and 12 different feature sets, they got their best results using logistic regression branch for LIBLINEAR classifier and a feature set consist of n-gram(n=1,2), LIWC and MPQA lexicons, WordNet-Affect and POS tags."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1907.09369-1d9aeeaa",
+  "fixture": "1907.09369",
+  "question": "What meaningful information does the GRU model capture, which traditional ML models do not?",
+  "excerpts": [
+   {
+    "start": 9541,
+    "end": 10135,
+    "text": "Our architecture was designed to show that using a model that captures better information about the context and sequential nature of the text can outperform lexicon-based methods commonly used in the literature. As mentioned in the Introduction, Recurrent Neural Networks (RNNs) have been shown to perform well for the verity of tasks in NLP, especially classification tasks. And as our goal was to capture more information about the context and sequential nature of the text, we decided to use a model based on bidirectional RNN, specifically a bidirectional GRU network to analyze the tweets."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1904.04358-deb89bca",
+  "fixture": "1904.04358",
+  "question": "What are the five different binary classification tasks?",
+  "excerpts": [
+   {
+    "start": 10807,
+    "end": 11767,
+    "text": "We evaluate our model on a publicly available dataset, KARA ONE BIBREF17 , composed of multimodal data for stimulus-based, imagined and articulated speech state corresponding to 7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw). The dataset consists of 14 participants, with each prompt presented 11 times to each individual. Since our intention is to classify the phonological categories from human thoughts, we discard the facial and audio information and only consider the EEG data corresponding to imagined speech. It is noteworthy that given the mixed nature of EEG signals, it is reportedly challenging to attain a pairwise EEG-phoneme mapping BIBREF18 . In order to explore the problem space, we thus specifically target five binary classification problems addressed in BIBREF17 , BIBREF18 , i.e presence/absence of consonants, phonemic nasal, bilabial, high-front vowels and high-back vowels."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1904.04358-9c33b340",
+  "fixture": "1904.04358",
+  "question": "How was the spatial aspect of the EEG signal computed?",
+  "excerpts": [
+   {
+    "start": 8254,
+    "end": 9086,
+    "text": "In order to decode spatial connections between the electrodes from the channel covariance matrix, we use a CNN BIBREF19 , in particular a four-layered 2D CNN stacking two convolutional and two fully connected hidden layers. The INLINEFORM0 feature map at a given CNN layer with input INLINEFORM1 , weight matrix INLINEFORM2 and bias INLINEFORM3 is obtained as: INLINEFORM4 . At this first level of hierarchy, the network is trained with the corresponding labels as target outputs, optimizing a cross-entropy cost function. In parallel, we apply a four-layered recurrent neural network on the channel covariance matrices to explore the hidden temporal features of the electrodes. Namely, we exploit an LSTM BIBREF20 consisting of two fully connected hidden layers, stacked with two LSTM layers and trained in a similar manner as CNN."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1904.04358-e6583c60",
+  "fixture": "1904.04358",
+  "question": "What data was presented to the subjects to elicit event-related responses?",
+  "excerpts": [
+   {
+    "start": 10807,
+    "end": 11767,
+    "text": "We evaluate our model on a publicly available dataset, KARA ONE BIBREF17 , composed of multimodal data for stimulus-based, imagined and articulated speech state corresponding to 7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw). The dataset consists of 14 participants, with each prompt presented 11 times to each individual. Since our intention is to classify the phonological categories from human thoughts, we discard the facial and audio information and only consider the EEG data corresponding to imagined speech. It is noteworthy that given the mixed nature of EEG signals, it is reportedly challenging to attain a pairwise EEG-phoneme mapping BIBREF18 . In order to explore the problem space, we thus specifically target five binary classification problems addressed in BIBREF17 , BIBREF18 , i.e presence/absence of consonants, phonemic nasal, bilabial, high-front vowels and high-back vowels."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1904.04358-c7b6e6cb",
+  "fixture": "1904.04358",
+  "question": "How many electrodes were used on the subject in EEG sessions?",
+  "excerpts": [
+   {
+    "start": 11811,
+    "end": 12382,
+    "text": "We performed two sets of experiments with the single-trial EEG data. In PHASE-ONE, our goals was to identify the best architectures and hyperparameters for our networks with a reasonable number of runs. For PHASE-ONE, we randomly shuffled and divided the data (1913 signals from 14 individuals) into train (80%), development (10%) and test sets (10%). In PHASE-TWO, in order to perform a fair comparison with the previous methods reported on the same dataset, we perform a leave-one-subject out cross-validation experiment using the best settings we learn from PHASE-ONE."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1904.04358-f9f59c17",
+  "fixture": "1904.04358",
+  "question": "How many subjects does the EEG data come from?",
+  "excerpts": [
+   {
+    "start": 10807,
+    "end": 11767,
+    "text": "We evaluate our model on a publicly available dataset, KARA ONE BIBREF17 , composed of multimodal data for stimulus-based, imagined and articulated speech state corresponding to 7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw). The dataset consists of 14 participants, with each prompt presented 11 times to each individual. Since our intention is to classify the phonological categories from human thoughts, we discard the facial and audio information and only consider the EEG data corresponding to imagined speech. It is noteworthy that given the mixed nature of EEG signals, it is reportedly challenging to attain a pairwise EEG-phoneme mapping BIBREF18 . In order to explore the problem space, we thus specifically target five binary classification problems addressed in BIBREF17 , BIBREF18 , i.e presence/absence of consonants, phonemic nasal, bilabial, high-front vowels and high-back vowels."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.04428-2c6b5087",
+  "fixture": "1810.04428",
+  "question": "what language does this paper focus on?",
+  "excerpts": [
+   {
+    "start": 7410,
+    "end": 8147,
+    "text": "We collected a simplified dataset from Simple English Wikipedia that are freely available, which has been previously used for many text simplification methods BIBREF0 , BIBREF10 , BIBREF3 . The simple English Wikipedia is pretty easy to understand than normal English Wikipedia. We downloaded all articles from Simple English Wikipedia. For these articles, we removed stubs, navigation pages and any article that consisted of a single sentence. We then split them into sentences with the Stanford CorNLP BIBREF21 , and deleted these sentences whose number of words are smaller than 10 or large than 40. After removing repeated sentences, we chose 600K sentences as the simplified data with 11.6M words, and the size of vocabulary is 82K."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.04428-f651cd14",
+  "fixture": "1810.04428",
+  "question": "what evaluation metrics did they use?",
+  "excerpts": [
+   {
+    "start": 11197,
+    "end": 11648,
+    "text": "Metrics. Three metrics in text simplification are chosen in this paper. BLEU BIBREF5 is one traditional machine translation metric to assess the degree to which translated simplifications differed from reference simplifications. FKGL measures the readability of the output BIBREF23 . A small FKGL represents simpler output. SARI is a recent text-simplification metric by comparing the output against the source and reference simplifications BIBREF20 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.04428-4625cfba",
+  "fixture": "1810.04428",
+  "question": "by how much did their model improve?",
+  "excerpts": [
+   {
+    "start": 13932,
+    "end": 14676,
+    "text": "Results. Table 1 shows the results of all models on WikiLarge dataset. We can see that our method (NMT+synthetic) can obtain higher BLEU, lower FKGL and high SARI compared with other models, except Dress on FKGL and SBMT-SARI on SARI. It verified that including synthetic data during training is very effective, and yields an improvement over our baseline NMF by 2.11 BLEU, 1.7 FKGL and 1.07 SARI. We also substantially outperform Dress, who previously reported SOTA result. The results of our human evaluation using Simplicity are also presented in Table 1. NMT on synthetic data is significantly better than PBMT-R, Dress, and SBMT-SARI on Simplicity. It indicates that our method with simplified data is effective at creating simpler output."
+   },
+   {
+    "start": 14678,
+    "end": 15296,
+    "text": "Results on WikiSmall dataset are shown in Table 2. We see substantial improvements (6.37 BLEU) than NMT from adding simplified training data with synthetic ordinary sentences. Compared with statistical machine translation models (PBMT-R, Hybrid, SBMT-SARI), our method (NMT+synthetic) still have better results, but slightly worse FKGL and SARI. Similar to the results in WikiLarge, the results of our human evaluation using Simplicity outperforms the other models. In conclusion, Our method produces better results comparing with the baselines, which demonstrates the effectiveness of adding simplified training data."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.04428-326588b1",
+  "fixture": "1810.04428",
+  "question": "what state of the art methods did they compare with?",
+  "excerpts": [
+   {
+    "start": 12045,
+    "end": 12807,
+    "text": "Methods. We use OpenNMT BIBREF24 as the implementation of the NMT system for all experiments BIBREF5 . We generally follow the default settings and training procedure described by Klein et al.(2017). We replace out-of-vocabulary words with a special UNK symbol. At prediction time, we replace UNK words with the highest probability score from the attention layer. OpenNMT system used on parallel data is the baseline system. To obtain a synthetic parallel training set, we back-translate a random sample of 100K sentences from the collected simplified corpora. OpenNMT used on parallel data and synthetic data is our model. The benchmarks are run on a Intel(R) Core(TM) i7-5930K CPU@3.50GHz, 32GB Mem, trained on 1 GPU GeForce GTX 1080 (Pascal) with CUDA v. 8.0."
+   },
+   {
+    "start": 12809,
+    "end": 13930,
+    "text": "We choose three statistical text simplification systems. PBMT-R is a phrase-based method with a reranking post-processing step BIBREF18 . Hybrid performs sentence splitting and deletion operations based on discourse representation structures, and then simplifies sentences with PBMT-R BIBREF25 . SBMT-SARI BIBREF19 is syntax-based translation model using PPDB paraphrase database BIBREF26 and modifies tuning function (using SARI). We choose two neural text simplification systems. NMT is a basic attention-based encoder-decoder model which uses OpenNMT framework to train with two LSTM layers, hidden states of size 500 and 500 hidden units, SGD optimizer, and a dropout rate of 0.3 BIBREF8 . Dress is an encoder-decoder model coupled with a deep reinforcement learning framework, and the parameters are chosen according to the original paper BIBREF20 . For the experiments with synthetic parallel data, we back-translate a random sample of 60 000 sentences from the collected simplified sentences into ordinary sentences. Our model is trained on synthetic data and the available parallel data, denoted as NMT+synthetic."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.04428-ebf0d9f9",
+  "fixture": "1810.04428",
+  "question": "what are the sizes of both datasets?",
+  "excerpts": [
+   {
+    "start": 10608,
+    "end": 11195,
+    "text": "Dataset. We use two simplification datasets (WikiSmall and WikiLarge). WikiSmall consists of ordinary and simplified sentences from the ordinary and simple English Wikipedias, which has been used as benchmark for evaluating text simplification BIBREF17 , BIBREF18 , BIBREF8 . The training set has 89,042 sentence pairs, and the test set has 100 pairs. WikiLarge is also from Wikipedia corpus whose training set contains 296,402 sentence pairs BIBREF19 , BIBREF20 . WikiLarge includes 8 (reference) simplifications for 2,359 sentences split into 2,000 for development and 359 for testing."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1802.08636-f03112b8",
+  "fixture": "1802.08636",
+  "question": "Do they use other evaluation metrics besides ROUGE?",
+  "excerpts": [
+   {
+    "start": 4121,
+    "end": 4897,
+    "text": "We report results on the CNN and DailyMail news highlights datasets BIBREF14 which have been recently used as testbeds for the evaluation of neural summarization systems. Experimental results show that when evaluated automatically (in terms of ROUGE), our model outperforms state-of-the-art extractive and abstractive systems. We also conduct two human evaluations in order to assess (a) which type of summary participants prefer (we compare extractive and abstractive systems) and (b) how much key information from the document is preserved in the summary (we ask participants to answer questions pertaining to the content in the document by reading system summaries). Both evaluations overwhelmingly show that human subjects find our summaries more informative and complete."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1811.05711-0689904d",
+  "fixture": "1811.05711",
+  "question": "Which text embedding methodologies are used?",
+  "excerpts": [
+   {
+    "start": 8311,
+    "end": 10675,
+    "text": "Figure 1 shows a summary of our pipeline. First, we pre-process each document to transform text into consecutive word tokens, where words are in their most normalised forms, and some words are removed if they have no distinctive meaning when used out of context BIBREF5 , BIBREF6 . We then train a paragraph vector model using the Document to Vector (Doc2Vec) framework BIBREF7 on the whole set (13 million) of preprocessed text records, although training on smaller sets (1 million) also produces good results. This training step is only done once. This Doc2Vec model is subsequently used to infer high-dimensional vector descriptions for the text of each of the 3229 documents in our target analysis set. We then compute a matrix containing pairwise similarities between any pair of document vectors, as inferred with Doc2Vec. This matrix can be thought of as a full, weighted graph with documents as nodes and edges weighted by their similarity. We sparsify this graph to the union of a minimum spanning tree and a k-Nearest Neighbors (MST-kNN) graph BIBREF8 , a geometric construction that removes less important similarities but preserves global connectivity for the graph and, hence, for the dataset. The derived MST-kNN graph is analysed with Markov Stability BIBREF9 , BIBREF10 , BIBREF11 , BIBREF12 , a multi-resolution dynamics-based graph partitioning method that identifies relevant subgraphs (i.e., clusters of documents) at different levels of granularity. MS uses a diffusive process on the graph to reveal the multiscale organisation at different resolutions without the need for choosing a priori the number of clusters, scale or organisation. To analyse a posteriori the different partitions across levels of resolution, we use both visualisations and quantitative scores. The visualisations include word clouds to summarise the main content, graph layouts, as well as Sankey diagrams and contingency tables that capture the correspondences across levels of resolution and relationships to the hand-coded classifications. The partitions are also evaluated quantitatively to score: (i) their intrinsic topic coherence (using pairwise mutual information BIBREF13 , BIBREF14 ), and (ii) their similarity to the operator hand-coded categories (using normalised mutual information BIBREF15 ). We now expand on the steps of the computational framework."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1608.01084-1f07e837",
+  "fixture": "1608.01084",
+  "question": "Did they only experiment with one language pair?",
+  "excerpts": [
+   {
+    "start": 16572,
+    "end": 17430,
+    "text": "We built a phrase-based Chinese-to-English SMT system by using Moses BIBREF18 . Our parallel training text is a collection of parallel corpora from LDC, which we divide into older corpora and newer corpora. Due to the dominant older data, we duplicate the newer corpora of various domains by 10 times to achieve better domain balance. To reduce the possibility of alignment errors, parallel sentences in the corpora that are longer than 85 words in either Chinese (after word segmentation) or English are discarded. In the end, the final parallel text consists of around 8.8M sentence pairs, 228M Chinese tokens, and 254M English tokens (a token can be a word or punctuation symbol). We also added two dictionaries by concatenating them to our training parallel text. The total number of words in these two corpora is 1.81M for Chinese and 2.03M for English."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.00105-9bfebf8e",
+  "fixture": "1909.00105",
+  "question": "What were their results on the new dataset?",
+  "excerpts": [
+   {
+    "start": 14405,
+    "end": 15350,
+    "text": "Recipe Level Coherence: A plausible recipe should possess a coherent step order, and we evaluate this via a metric for recipe-level coherence. We use the neural scoring model from BIBREF33 to measure recipe-level coherence for each generated recipe. Each recipe step is encoded by BERT BIBREF34. Our scoring model is a GRU network that learns the overall recipe step ordering structure by minimizing the cosine similarity of recipe step hidden representations presented in the correct and reverse orders. Once pretrained, our scorer calculates the similarity of a generated recipe to the forward and backwards ordering of its corresponding gold label, giving a score equal to the difference between the former and latter. A higher score indicates better step ordering (with a maximum score of 2). tab:coherencemetrics shows that our personalized models achieve average recipe-level coherence scores of 1.78-1.82, surpassing the baseline at 1.77."
+   },
+   {
+    "start": 16096,
+    "end": 16694,
+    "text": "Human Evaluation: We presented 310 pairs of recipes for pairwise comparison BIBREF8 (details in appendix) between baseline and each personalized model, with results shown in tab:metricsontest. On average, human evaluators preferred personalized model outputs to baseline 63% of the time, confirming that personalized attention improves the semantic plausibility of generated recipes. We also performed a small-scale human coherence survey over 90 recipes, in which 60% of users found recipes generated by personalized models to be more coherent and preferable to those generated by baseline models."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.00105-34dc0838",
+  "fixture": "1909.00105",
+  "question": "What are the baseline models?",
+  "excerpts": [
+   {
+    "start": 11292,
+    "end": 12426,
+    "text": "In this work, we investigate how leveraging historical user preferences can improve generation quality over strong baselines in our setting. We compare our personalized models against two baselines. The first is a name-based Nearest-Neighbor model (NN). We initially adapted the Neural Checklist Model of BIBREF0 as a baseline; however, we ultimately use a simple Encoder-Decoder baseline with ingredient attention (Enc-Dec), which provides comparable performance and lower complexity. All personalized models outperform baseline in BPE perplexity (tab:metricsontest) with Prior Name performing the best. While our models exhibit comparable performance to baseline in BLEU-1/4 and ROUGE-L, we generate more diverse (Distinct-1/2: percentage of distinct unigrams and bigrams) and acceptable recipes. BLEU and ROUGE are not the most appropriate metrics for generation quality. A `correct' recipe can be written in many ways with the same main entities (ingredients). As BLEU-1/4 capture structural information via n-gram matching, they are not correlated with subjective recipe quality. This mirrors observations from BIBREF31, BIBREF8."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.00105-c77359fb",
+  "fixture": "1909.00105",
+  "question": "How did they obtain the interactions?",
+  "excerpts": [
+   {
+    "start": 9093,
+    "end": 9440,
+    "text": "We collect a novel dataset of 230K+ recipe texts and 1M+ user interactions (reviews) over 18 years (2000-2018) from Food.com. Here, we restrict to recipes with at least 3 steps, and at least 4 and no more than 20 ingredients. We discard users with fewer than 4 reviews, giving 180K+ recipes and 700K+ reviews, with splits as in tab:recipeixnstats."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.00105-1bdc990c",
+  "fixture": "1909.00105",
+  "question": "Where do they get the recipes from?",
+  "excerpts": [
+   {
+    "start": 9093,
+    "end": 9440,
+    "text": "We collect a novel dataset of 230K+ recipe texts and 1M+ user interactions (reviews) over 18 years (2000-2018) from Food.com. Here, we restrict to recipes with at least 3 steps, and at least 4 and no more than 20 ingredients. We discard users with fewer than 4 reviews, giving 180K+ recipes and 700K+ reviews, with splits as in tab:recipeixnstats."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.03582-b0d66760",
+  "fixture": "1909.03582",
+  "question": "What is future work planed?",
+  "excerpts": [
+   {
+    "start": 27591,
+    "end": 28454,
+    "text": "In this paper, we propose a model that generates sensational headlines without labeled data using Reinforcement Learning. Firstly, we propose a distant supervision strategy to train the sensationalism scorer. As a result, we achieve 65% accuracy between the predicted sensationalism score and human evaluation. To effectively leverage this noisy sensationalism score as the reward for RL, we propose a novel loss function, ARL, to automatically balance RL with MLE. Human evaluation confirms the effectiveness of both our sensationalism scorer and ARL to generate more sensational headlines. Future work can be improving the sensationalism scorer and investigating the applications of dynamic balancing methods between RL and MLE in textGANBIBREF23. Our work also raises the ethical questions about generating sensational headlines, which can be further explored."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.03582-ae7c9364",
+  "fixture": "1909.03582",
+  "question": "What is this method improvement over the best performing state-of-the-art?",
+  "excerpts": [
+   {
+    "start": 21176,
+    "end": 22441,
+    "text": "We then compare different models using the sensationalism score in Table TABREF30. The Pointer-Gen baseline model achieves a 42.6% sensationalism score, which is the minimum that a typical summarization model achieves. By filtering out low-sensational headlines, Pointer-Gen+Same-FT and Pointer-Gen+Pos-FT achieves higher sensationalism scores, which implies the effectiveness of our sensationalism scorer. Our Pointer-Gen+ARL-SEN model achieves the best performance of 60.8%. This is an absolute improvement of 18.2% over the Pointer-Gen baseline. The Chi-square test on the results confirms that Pointer-Gen+ARL-SEN is statistically significantly more sensational than all the other baseline models, with the largest p-value less than 0.01. Also, we find that the test set headlines achieves 57.8% sensationalism score, much larger than Pointer-Gen baseline, which also supports our intuition that generated headlines will be less sensational than the original one. On the other hand, we found that Pointer-Gen+Pos is much worse than other baselines. The reason is that training on sensational samples alone discards around 80% of the whole training set that is also helpful for maintaining relevance and a good language model. It shows the necessity of using RL."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.03582-d1ec42b2",
+  "fixture": "1909.03582",
+  "question": "Which baselines are used for evaluation?",
+  "excerpts": [
+   {
+    "start": 14913,
+    "end": 14965,
+    "text": "We experiment and compare with the following models."
+   },
+   {
+    "start": 14967,
+    "end": 15065,
+    "text": "Pointer-Gen is the baseline model trained by optimizing $L_\\text{MLE}$ in Equation DISPLAY_FORM13."
+   },
+   {
+    "start": 15067,
+    "end": 15200,
+    "text": "Pointer-Gen+Pos is the baseline model by training Pointer-Gen only on positive examples whose sensationalism score is larger than 0.5"
+   },
+   {
+    "start": 15202,
+    "end": 15333,
+    "text": "Pointer-Gen+Same-FT is the model which fine-tunes Pointer-Gen on the training samples whose sensationalism score is larger than 0.1"
+   },
+   {
+    "start": 15335,
+    "end": 15465,
+    "text": "Pointer-Gen+Pos-FT is the model which fine-tunes Pointer-Gen on the training samples whose sensationalism score is larger than 0.5"
+   },
+   {
+    "start": 15467,
+    "end": 15615,
+    "text": "Pointer-Gen+RL-ROUGE is the baseline model trained by optimizing $L_\\text{RL-ROUGE}$ in Equation DISPLAY_FORM17, with ROUGE-L BIBREF9 as the reward."
+   },
+   {
+    "start": 15617,
+    "end": 15766,
+    "text": "Pointer-Gen+RL-SEN is the baseline model trained by optimizing $L_\\text{RL-SEN}$ in Equation DISPLAY_FORM17, with $\\alpha _\\text{sen}$ as the reward."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.03582-1dac4bc5",
+  "fixture": "1909.03582",
+  "question": "Did they used dataset from another domain for evaluation?",
+  "excerpts": [
+   {
+    "start": 6598,
+    "end": 7884,
+    "text": "For the CNN model, we choose filter sizes of 1, 3, and 5 respectively. Adam is used to optimize $L_{sen}$ with a learning rate of 0.0001. We set the embedding size as 300 and initialize it from qiu2018revisiting trained on the Weibo corpus with word and character features. We fix the embeddings during training. For dataset collection, we utilize the headlines collected in qin2018automatic, lin2019learning from Tencent News, one of the most popular Chinese news websites, as the positive samples. We follow the same data split as the original paper. As some of the links are not available any more, we get 170,754 training samples and 4,511 validation samples. For the negative training samples collection, we randomly select generated headlines from a pointer generator BIBREF0 model trained on LCSTS dataset BIBREF5 and create a balanced training corpus which includes 351,508 training samples and 9,022 validation samples. To evaluate our trained classifier, we construct a test set by randomly sampling 100 headlines from the test split of LCSTS dataset and the labels are obtained by 11 human annotators. Annotations show that 52% headlines are labeled as positive and 48% headlines as negative by majority voting (The detail on the annotation can be found in Section SECREF26)."
+   },
+   {
+    "start": 14431,
+    "end": 14881,
+    "text": "We use LCSTS BIBREF5 as our dataset to train the summarization model. The dataset is collected from the Chinese microblogging website Sina Weibo. It contains over 2 million Chinese short texts with corresponding headlines given by the author of each text. The dataset is split into 2,400,591 samples for training, 10,666 samples for validation and 725 samples for testing. We tokenize each sentence with Jieba and a vocabulary size of 50000 is saved."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.03582-3bf0306e",
+  "fixture": "1909.03582",
+  "question": "How is sensationalism scorer trained?",
+  "excerpts": [
+   {
+    "start": 4912,
+    "end": 6562,
+    "text": "To evaluate the sensationalism intensity score $\\alpha _{\\text{sen}}$ of a headline, we collect a sensationalism dataset and then train a sensationalism scorer. For the sensationalism dataset collection, we choose headlines with many comments from popular online websites as positive samples. For the negative samples, we propose to use the generated headlines from a sentence summarization model. Intuitively, the summarization model, which is trained to preserve the semantic meaning, will lose the sensationalization ability and thus the generated negative samples will be less sensational than the original one, similar to the obfuscation of style after back-translation BIBREF4. For example, an original headline like UTF8gbsn“一趟挣10万？铁总增开申通、顺丰专列\" (One trip to earn 100 thousand? China Railway opens new Shentong and Shunfeng special lines) will become UTF8gbsn“中铁总将增开京广两列快递专列\" (China Railway opens two special lines for express) from the baseline model, which loses the sensational phrases of UTF8gbsn“一趟挣10万？\" (One trip to earn 100 thousand?) . We then train the sensationalism scorer by classifying sensational and non-sensational headlines using a one-layer CNN with a binary cross entropy loss $L_{\\text{sen}}$. Firstly, 1-D convolution is used to extract word features from the input embeddings of a headline. This is followed by a ReLU activation layer and a max-pooling layer along the time dimension. All features from different channels are concatenated together and projected to the sensationalism score by adding another fully connected layer with sigmoid activation. Binary cross entropy is used to compute the loss $L_{\\text{sen}}$."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1906.01040-70148c8d",
+  "fixture": "1906.01040",
+  "question": "What is the McGurk effect?",
+  "excerpts": [
+   {
+    "start": 2663,
+    "end": 3602,
+    "text": "In this work, we attempt to understand how susceptible humans' perceptual systems for natural speech are to carefully designed “adversarial attacks.” We investigate the density of certain classes of illusion, that is, the fraction of natural language utterances whose comprehension can be affected by the illusion. Our study centers around the McGurk effect, which is the well-studied phenomenon by which the perception of what we hear can be influenced by what we see BIBREF0 . A prototypical example is that the audio of the phoneme “baa,” accompanied by a video of someone mouthing “vaa”, can be perceived as “vaa” or “gaa” (Figure 1 ). This effect persists even when the subject is aware of the setup, though the strength of the effect varies significantly across people and languages and with factors such as age, gender, and disorders BIBREF11 , BIBREF12 , BIBREF13 , BIBREF14 , BIBREF15 , BIBREF16 , BIBREF17 , BIBREF18 , BIBREF19 ."
+   },
+   {
+    "start": 5929,
+    "end": 6695,
+    "text": "For the McGurk effect, we attempt an illusion for a language token (e.g. phoneme, word, sentence) $x$ by creating a video where an audio stream of $x$ is visually dubbed over by a person saying $x^{\\prime }\\ne x$ . We stress that the audio portion of the illusion is not modified and corresponds to a person saying $x$ . The illusion $f(x^{\\prime },x)$ affects a listener if they perceive what is being said to be $y\\ne x$ if they watched the illusory video whereas they perceive $x$ if they had either listened to the audio stream without watching the video or had watched the original unaltered video, depending on specification. We call a token illusionable if an illusion can be made for the token that affects the perception of a significant fraction of people."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2003.08385-612c3675",
+  "fixture": "2003.08385",
+  "question": "Did they pefrorm any cross-lingual vs single language evaluation?",
+  "excerpts": [
+   {
+    "start": 17189,
+    "end": 17617,
+    "text": "An alternative concept is vertical language consistency, whereby the questions are consistently presented in one language, regardless of the comment. To test whether horizontal or vertical consistency is more helpful, we train and evaluate M-Bert on a dataset variant where all questions are in their English version. We chose English as a lingua franca because it had the largest share of data during the pretraining of M-Bert."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2003.08385-787c4d46",
+  "fixture": "2003.08385",
+  "question": "What annotations are present in dataset?",
+  "excerpts": [
+   {
+    "start": 7059,
+    "end": 7388,
+    "text": "All candidates in an election who participate in Smartvote are asked the same set of questions, but depending on the locale they see translated versions of the questions. They can answer each question with either `yes', `rather yes', `rather no', or `no'. They can supplement each answer with a comment of at most 500 characters."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1906.07662-8d074aab",
+  "fixture": "1906.07662",
+  "question": "What are the limitations of existing Vietnamese word segmentation systems?",
+  "excerpts": [
+   {
+    "start": 12439,
+    "end": 13207,
+    "text": "Maximum matching (MM) is one of the most popular fundamental and structural segmentation algorithms for word segmentation BIBREF19 . This method is also considered as the Longest Matching (LM) in several research BIBREF9 , BIBREF3 . It is used for identifying word boundary in languages like Chinese, Vietnamese and Thai. This method is a greedy algorithm, which simply chooses longest words based on the dictionary. Segmentation may start from either end of the line without any difference in segmentation results. If the dictionary is sufficient BIBREF19 , the expected segmentation accuracy is over 90%, so it is a major advantage of maximum matching . However, it does not solve the problem of ambiguous words and unknown words that do not exist in the dictionary."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1906.07662-fe2666ac",
+  "fixture": "1906.07662",
+  "question": "Why challenges does word segmentation in Vietnamese pose?",
+  "excerpts": [
+   {
+    "start": 21696,
+    "end": 22988,
+    "text": "There are several challenges on supervised learning approaches in future work. The first challenge is to acquire very large Vietnamese corpus and to use them in building a classifier, which could further improve accuracy. In addition, applying linguistics knowledge on word context to extract useful features also enhances prediction performance. The second challenge is design and development of big data warehouse and analytic framework for Vietnamese documents, which corresponds to the rapid and continuous growth of gigantic volume of articles and/or documents from Web 2.0 applications, such as, Facebook, Twitter, and so on. It should be addressed that there are many kinds of Vietnamese documents, for example, Han - Nom documents and old and modern Vietnamese documents that are essential and still needs further analysis. According to our study, there is no a powerful Vietnamese language processing used for processing Vietnamese big data as well as understanding such language. The final challenge relates to building a system, which is able to incrementally learn new corpora and interactively process feedback. In particular, it is feasible to build an advance NLP system for Vietnamese based on Hadoop platform to improve system performance and to address existing limitations."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1906.07662-70a1b0f9",
+  "fixture": "1906.07662",
+  "question": "How successful are the approaches used to solve word segmentation in Vietnamese?",
+  "excerpts": [
+   {
+    "start": 3345,
+    "end": 3997,
+    "text": "There are several studies about the Vietnamese word segmentation task over the last decade. Dinh et al. started this task with Weighted Finite State Transducer (WFST) approach and Neural Network approach BIBREF9 . In addition, machine learning approaches are studied and widely applied to natural language processing and word segmentation as well. In fact, several studies used support vector machines (SVM) and conditional random fields (CRF) for the word segmentation task BIBREF7 , BIBREF8 . Based on annotated corpora and token-based features, studies used machine learning approaches to build word segmentation systems with accuracy about 94%-97%."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.00841-3c3807f2",
+  "fixture": "1911.00841",
+  "question": "Are the experts comparable to real-world users?",
+  "excerpts": [
+   {
+    "start": 3815,
+    "end": 4811,
+    "text": "Prior work has aimed to make privacy policies easier to understand. Prescriptive approaches towards communicating privacy information BIBREF21, BIBREF22, BIBREF23 have not been widely adopted by industry. Recently, there have been significant research effort devoted to understanding privacy policies by leveraging NLP techniques BIBREF24, BIBREF25, BIBREF26, BIBREF27, BIBREF28, especially by identifying specific data practices within a privacy policy. We adopt a personalized approach to understanding privacy policies, that allows users to query a document and selectively explore content salient to them. Most similar is the PolisisQA corpus BIBREF29, which examines questions users ask corporations on Twitter. Our approach differs in several ways: 1) The PrivacyQA dataset is larger, containing 10x as many questions and answers. 2) Answers are formulated by domain experts with legal training. 3) PrivacyQA includes diverse question types, including unanswerable and subjective questions."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.00841-c70bafc3",
+  "fixture": "1911.00841",
+  "question": "Are the answers double (and not triple) annotated?",
+  "excerpts": [
+   {
+    "start": 8495,
+    "end": 9395,
+    "text": "Table.TABREF17 presents aggregate statistics of the PrivacyQA dataset. 1750 questions are posed to our imaginary privacy assistant over 35 mobile applications and their associated privacy documents. As an initial step, we formulate the problem of answering user questions as an extractive sentence selection task, ignoring for now background knowledge, statistical data and legal expertise that could otherwise be brought to bear. The dataset is partitioned into a training set featuring 27 mobile applications and 1350 questions, and a test set consisting of 400 questions over 8 policy documents. This ensures that documents in training and test splits are mutually exclusive. Every question is answered by at least one expert. In addition, in order to estimate annotation reliability and provide for better evaluation, every question in the test set is answered by at least two additional experts."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.00841-81d607fc",
+  "fixture": "1911.00841",
+  "question": "Who were the experts used for annotation?",
+  "excerpts": [
+   {
+    "start": 8109,
+    "end": 8479,
+    "text": "To identify legally sound answers, we recruit seven experts with legal training to construct answers to Turker questions. Experts identify relevant evidence within the privacy policy, as well as provide meta-annotation on the question's relevance, subjectivity, OPP-115 category BIBREF49, and how likely any privacy policy is to contain the answer to the question asked."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.00841-51fe4d44",
+  "fixture": "1911.00841",
+  "question": "What type of neural model was used?",
+  "excerpts": [
+   {
+    "start": 17064,
+    "end": 17618,
+    "text": "BERT: We implement two BERT-based baselines BIBREF51 for evidence identification. First, we train BERT on each query-policy sentence pair as a binary classification task to identify if the sentence is evidence for the question or not (Bert). We also experiment with a two-stage classifier, where we separately train the model on questions only to predict answerability. At inference time, if the answerable classifier predicts the question is answerable, the evidence identification classifier produces a set of candidate sentences (Bert + Unanswerable)."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.00841-f0848e7a",
+  "fixture": "1911.00841",
+  "question": "Were other baselines tested to compare with the neural baseline?",
+  "excerpts": [
+   {
+    "start": 14798,
+    "end": 15322,
+    "text": "SVM: We define 3 sets of features to characterize each question. The first is a simple bag-of-words set of features over the question (SVM-BOW), the second is bag-of-words features of the question as well as length of the question in words (SVM-BOW + LEN), and lastly we extract bag-of-words features, length of the question in words as well as part-of-speech tags for the question (SVM-BOW + LEN + POS). This results in vectors of 200, 201 and 228 dimensions respectively, which are provided to an SVM with a linear kernel."
+   },
+   {
+    "start": 16461,
+    "end": 16726,
+    "text": "No-Answer Baseline (NA) : Most of the questions we receive are difficult to answer in a legally-sound way on the basis of information present in the privacy policy. We establish a simple baseline to quantify the effect of identifying every question as unanswerable."
+   },
+   {
+    "start": 16728,
+    "end": 17062,
+    "text": "Word Count Baseline : To quantify the effect of using simple lexical matching to answer the questions, we retrieve the top candidate policy sentences for each question using a word count baseline BIBREF53, which counts the number of question words that also appear in a sentence. We include the top 2, 3 and 5 candidates as baselines."
+   },
+   {
+    "start": 17620,
+    "end": 17997,
+    "text": "Human Performance: We pick each reference answer provided by an annotator, and compute the F1 with respect to the remaining references, as described in section 4.2.1. Each reference answer is treated as the prediction, and the remaining n-1 answers are treated as the gold reference. The average of the maximum F1 across all reference answers is computed as the human baseline."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1503.00841-50be4a73",
+  "fixture": "1503.00841",
+  "question": "What background knowledge do they leverage?",
+  "excerpts": [
+   {
+    "start": 4299,
+    "end": 4641,
+    "text": "We address the robustness problem on top of GE-FL BIBREF0 , a GE method which leverages labeled features as prior knowledge. A labeled feature is a strong indicator of a specific class and is manually provided to the classifier. For example, words like amazing, exciting can be labeled features for class positive in sentiment classification."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1503.00841-6becff29",
+  "fixture": "1503.00841",
+  "question": "What are the three regularization terms?",
+  "excerpts": [
+   {
+    "start": 3328,
+    "end": 3898,
+    "text": "More specifically, we explore three regularization terms to address the problem: (1) a regularization term associated with neutral features; (2) the maximum entropy of class distribution regularization term; and (3) the KL divergence between reference and predicted class distribution. For the first manner, we simply use the most common features as neutral features and assume the neutral features are distributed uniformly over class labels. For the second and third one, we assume we have some knowledge about the class distribution which will be detailed soon later."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1503.00841-76121e35",
+  "fixture": "1503.00841",
+  "question": "What NLP tasks do they consider?",
+  "excerpts": [
+   {
+    "start": 10598,
+    "end": 11156,
+    "text": "In this section, we first justify the approach when there exists unbalance in the number of labeled features or in class distribution. Then, to test the influence of $\\lambda $ , we conduct some experiments with the method which incorporates the KL divergence of class distribution. Last, we evaluate our approaches in 9 commonly used text classification datasets. We set $\\lambda = 5|K|$ by default in all experiments unless there is explicit declaration. The baseline we choose here is GE-FL BIBREF0 , a method based on generalization expectation criteria."
+   },
+   {
+    "start": 11179,
+    "end": 11517,
+    "text": "We evaluate our methods on several commonly used datasets whose themes range from sentiment, web-page, science to medical and healthcare. We use bag-of-words feature and remove stopwords in the preprocess stage. Though we have labels of all documents, we do not use them during the learning process, instead, we use the label of features."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1503.00841-02428a8f",
+  "fixture": "1503.00841",
+  "question": "How do they define robustness of a model?",
+  "excerpts": [
+   {
+    "start": 6980,
+    "end": 7515,
+    "text": "GE-FL reduces the heavy load of instance annotation and performs well when we provide prior knowledge with no bias. In our experiments, we observe that comparable numbers of labeled features for each class have to be supplied. But as mentioned before, it is often the case that we are not able to provide enough knowledge for some of the classes. For the baseball-hockey classification task, as shown before, GE-FL will predict most of the instances as baseball. In this section, we will show three terms to make the model more robust."
+   },
+   {
+    "start": 13446,
+    "end": 13635,
+    "text": "(a) We randomly select $t \\in [1, 20]$ features from the feature pool for one class, and only one feature for the other. The original balanced movie dataset is used (positive:negative=1:1)."
+   },
+   {
+    "start": 15660,
+    "end": 16234,
+    "text": "Our methods are also evaluated on datasets with different unbalanced class distributions. We manually construct several movie datasets with class distributions of 1:2, 1:3, 1:4 by randomly removing 50%, 67%, 75% positive documents. The original balanced movie dataset is used as a control group. We test with both balanced and unbalanced labeled features. For the balanced case, we randomly select 10 features from the feature pool for each class, and for the unbalanced case, we select 10 features for one class, and 1 feature for the other. Results are shown in Figure 3 ."
+   },
+   {
+    "start": 16762,
+    "end": 17036,
+    "text": "Figure 3 (b) shows that when the labeled features are unbalanced, our methods significantly outperforms GE-FL. Incorporating KL divergence is robust enough to control unbalance both in the dataset and in labeled features while the other three methods are not so competitive."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1911.10049-603fee73",
+  "fixture": "1911.10049",
+  "question": "How larger are the training sets of these versions of ELMo compared to the previous ones?",
+  "excerpts": [
+   {
+    "start": 5790,
+    "end": 6995,
+    "text": "Recently, ELMoForManyLangs BIBREF6 project released pre-trained ELMo models for a number of different languages BIBREF7. These models, however, were trained on a significantly smaller datasets. They used 20-million-words data randomly sampled from the raw text released by the CoNLL 2017 Shared Task - Automatically Annotated Raw Texts and Word Embeddings BIBREF8, which is a combination of Wikipedia dump and common crawl. The quality of these models is questionable. For example, we compared the Latvian model by ELMoForManyLangs with a model we trained on a complete (wikidump + common crawl) Latvian corpus, which has about 280 million tokens. The difference of each model on the word analogy task is shown in Figure FIGREF16 in Section SECREF5. As the results of the ELMoForManyLangs embeddings are significantly worse than using the full corpus, we can conclude that these embeddings are not of sufficient quality. For that reason, we computed ELMo embeddings for seven languages on much larger corpora. As this effort requires access to large amount of textual data and considerable computational resources, we made the precomputed models publicly available by depositing them to Clarin repository."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2001.02284-ee417fea",
+  "fixture": "2001.02284",
+  "question": "Do they use off-the-shelf NLP systems to build their assitant?",
+  "excerpts": [
+   {
+    "start": 10391,
+    "end": 10591,
+    "text": "Natural Language Understanding (NLU): We implemented an NLU unit utilizing handcrafted rules, Regular Expressions (RegEx) and Elasticsearch (ES) API. The NLU module contains following functionalities:"
+   },
+   {
+    "start": 13053,
+    "end": 14692,
+    "text": "Dialogue Manager consists of the Dialogue State Tracker (DST), that maintains a representation of the current dialog state, and of the Policy Learner (PL) that defines the next system action. In our model, the system's next action is defined by the state of the previously obtained information stored in the Information Dictionary. For instance, if the system recognizes that the student works on the final examination, it also understands (defined by the logic in the predefined rules) that there is no need to ask for sub-topic because the final examination always corresponds to a chapter level (due to the design of OMB+ platform). If the system identifies that the user has difficulties in solving a quiz, it has to ask for the corresponding topic and sub-topic if not yet provided by a user (because the quiz always refers to a section level). To determine all of the potential dialogue flows, we implemented Mutually Exclusive Rules (MER), which indicate that two events $e_{1}$ and $e_{2}$ are mutually exclusive or disjoint if they cannot both occur at the same time (thus, the intersection of these events is empty: $P(A \\cap B) = 0$). Additionally, we defined transition and mapping rules. The formal explanation of rules can be found in Section SECREF12 of the Appendix. Following the rules, we generated 56 state transitions, which define next system actions. Being on a new dialogue state, the system compares the extracted (i.e., updated) information in the ID with the valid dialogue states (see Section SECREF12 of the Appendix for the explanation of the validness) and picks the mapped action as the next system's action."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2001.02284-ca5a82b5",
+  "fixture": "2001.02284",
+  "question": "How does the IPA label data after interacting with users?",
+  "excerpts": [
+   {
+    "start": 26725,
+    "end": 27893,
+    "text": "Named Entity Recognition: We defined a sequence labeling task to extract custom entities from user input. We assumed seven (7) possible entities (see Table TABREF43) to be recognized by the model: topic, subtopic, examination mode and level, question number, intent, as well as the entity other for remaining words in the utterance. Since the data obtained from the rule-based system already contains information on the entities extracted from each user query (i.e., by means of Elasticsearch), we could use it to train a domain-specific NER unit. However, since the user-input was informal, the same information could be provided in different writing styles. That means that a single entity could have different surface forms (e.g., synonyms, writing styles) (although entities that we extracted from the rule-based system were all converted to a universal standard, e.g., official chapter names). To consider all of the variable entity forms while post-labeling the original dataset, we defined generic entity names (e.g., chapter, question nr.) and mapped variations of entities from the user input (e.g., Chapter = [Elementary Calculus, Chapter $I$, ...]) to them."
+   },
+   {
+    "start": 27895,
+    "end": 28339,
+    "text": "Next Action Prediction: We defined a classification problem to predict the system's next action according to the given user input. We assumed 13 custom actions (see Table TABREF42) that we considered being our labels. In the conversational dataset, each input was automatically labeled by the rule-based system with the corresponding next action and the dialogue-id. Thus, no additional post-labeling was required. We investigated two settings:"
+   }
+  ]
+ },
+ {
+  "id": "qasper-2001.02284-da55bd76",
+  "fixture": "2001.02284",
+  "question": "What kind of repetitive and time-consuming activities does their assistant handle?",
+  "excerpts": [
+   {
+    "start": 6286,
+    "end": 7108,
+    "text": "In general, student questions can be grouped into three main categories: organizational questions (e.g., course certificate), contextual questions (e.g., content, theorem) and mathematical questions (e.g., exercises, solutions). To assist a student with a mathematical question, a tutor has to know the following regular information: What kind of topic (or sub-topic) a student has a problem with. At which examination mode (i.e., quiz, chapter level training or exercise, section level training or exercise, or final examination) the student is working right now. And finally, the exact question number and exact problem formulation. This means that a tutor has to request the same information every time a new dialogue opens, which is very time consuming and could be successfully solved by means of an IPA dialogue bot."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1703.07090-8060a773",
+  "fixture": "1703.07090",
+  "question": "how small of a dataset did they train on?",
+  "excerpts": [
+   {
+    "start": 6174,
+    "end": 7207,
+    "text": "In this paper, we explore a entire deep LSTM RNN training framework, and employ it to real-time application. The deep learning systems benefit highly from a large quantity of labeled training data. Our first and basic speech recognition system is trained on 17000 hours of Shenma voice search dataset. It is a generic dataset sampled from diverse aspects of search queries. The requirement of speech recognition system also addressed by specific scenario, such as map and navigation task. The labeled dataset is too expensive, and training a new model with new large dataset from the beginning costs lots of time. Thus, it is natural to think of transferring the knowledge from basic model to new scenario's model. Transfer learning expends less data and less training time than full training. In this paper, we also introduce a novel transfer learning strategy with segmental Minimum Bayes-Risk (sMBR). As a result, transfer training with only 1000 hours data can match equivalent performance for full training with 7300 hours data."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09587-009ce6f2",
+  "fixture": "1909.09587",
+  "question": "What model is used as a baseline?",
+  "excerpts": [
+   {
+    "start": 3100,
+    "end": 3393,
+    "text": "Multi-BERT has showcased its ability to enable cross-lingual zero-shot learning on the natural language understanding tasks including XNLI BIBREF19, NER, POS, Dependency Parsing, and so on. We now seek to know if a pre-trained multi-BERT has ability to solve RC tasks in the zero-shot setting."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09587-55569d0a",
+  "fixture": "1909.09587",
+  "question": "what does the model learn in zero-shot setting?",
+  "excerpts": [
+   {
+    "start": 3428,
+    "end": 4039,
+    "text": "We have training and testing sets in three different languages: English, Chinese and Korean. The English dataset is SQuAD BIBREF2. The Chinese dataset is DRCD BIBREF14, a Chinese RC dataset with 30,000+ examples in the training set and 10,000+ examples in the development set. The Korean dataset is KorQuAD BIBREF15, a Korean RC dataset with 60,000+ examples in the training set and 10,000+ examples in the development set, created in exactly the same procedure as SQuAD. We always use the development sets of SQuAD, DRCD and KorQuAD for testing since the testing sets of the corpora have not been released yet."
+   },
+   {
+    "start": 4761,
+    "end": 5187,
+    "text": "The pre-trained multi-BERT is the official released one. This multi-lingual version of BERT were pre-trained on corpus in 104 languages. Data in different languages were simply mixed in batches while pre-training, without additional effort to align between languages. When fine-tuning, we simply adopted the official training script of BERT, with default hyperparameters, to fine-tune each model until training loss converged."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1709.10367-777217e0",
+  "fixture": "1709.10367",
+  "question": "What experiments are used to demonstrate the benefits of this approach?",
+  "excerpts": [
+   {
+    "start": 18816,
+    "end": 19114,
+    "text": "In this section, we describe the experimental study. We fit the sefe model on three datasets and compare it against the efe BIBREF10 . Our quantitative results show that sharing the context vectors provides better results, and that amortization and hierarchical structure give further improvements."
+   },
+   {
+    "start": 19116,
+    "end": 19341,
+    "text": "Data. We apply the sefe on three datasets: ArXiv papers, U.S. Senate speeches, and purchases on supermarket grocery shopping data. We describe these datasets below, and we provide a summary of the datasets in Table TABREF17 ."
+   },
+   {
+    "start": 19343,
+    "end": 19749,
+    "text": "ArXiv papers: This dataset contains the abstracts of papers published on the ArXiv under the 19 different tags between April 2007 and June 2015. We treat each tag as a group and fit sefe with the goal of uncovering which words have the strongest shift in usage. We split the abstracts into training, validation, and test sets, with proportions of INLINEFORM0 , INLINEFORM1 , and INLINEFORM2 , respectively."
+   },
+   {
+    "start": 19751,
+    "end": 20449,
+    "text": "Senate speeches: This dataset contains U.S. Senate speeches from 1994 to mid 2009. In contrast to the ArXiv collection, it is a transcript of spoken language. We group the data into state of origin of the speaker and his or her party affiliation. Only affiliations with the Republican and Democratic Party are considered. As a result, there are 83 groups (Republicans from Alabama, Democrats from Alabama, Republicans from Arkansas, etc.). Some of the state/party combinations are not available in the data, as some of the 50 states have only had Senators with the same party affiliation. We split the speeches into training ( INLINEFORM0 ), validation ( INLINEFORM1 ), and testing ( INLINEFORM2 )."
+   },
+   {
+    "start": 20451,
+    "end": 20931,
+    "text": "Grocery shopping data: This dataset contains the purchases of INLINEFORM0 customers. The data covers a period of 97 weeks. After removing low-frequency items, the data contains INLINEFORM1 unique items at the 1.10upc (Universal Product Code) level. We split the data into a training, test, and validation sets, with proportions of INLINEFORM2 , INLINEFORM3 , and INLINEFORM4 , respectively. The training data contains INLINEFORM5 shopping trips and INLINEFORM6 purchases in total."
+   },
+   {
+    "start": 20933,
+    "end": 21346,
+    "text": "For the text corpora, we fix the vocabulary to the 15k most frequent terms and remove all words that are not in the vocabulary. Following BIBREF2 , we additionally remove each word with probability INLINEFORM0 , where INLINEFORM1 is the word frequency. This downsamples especially the frequent words and speeds up training. (Sizes reported in Table TABREF17 are the number of words remaining after preprocessing.)"
+   },
+   {
+    "start": 21348,
+    "end": 21603,
+    "text": "Models. Our goal is to fit the sefe model on these datasets. For the text data, we use the Bernoulli distribution as the conditional exponential family, while for the shopping data we use the Poisson distribution, which is more appropriate for count data."
+   },
+   {
+    "start": 21605,
+    "end": 21777,
+    "text": "On each dataset, we compare four approaches based on sefe with two efe BIBREF10 baselines. All are fit using sgd BIBREF34 . In particular, we compare the following methods:"
+   }
+  ]
+ },
+ {
+  "id": "qasper-1709.10367-2dbf6fe0",
+  "fixture": "1709.10367",
+  "question": "What hierarchical modelling approach is used?",
+  "excerpts": [
+   {
+    "start": 3691,
+    "end": 4187,
+    "text": "We propose two methods to share statistical strength among the embedding vectors. The first approach is based on hierarchical modeling BIBREF13 , which assumes that the group-specific embedding representations are tied through a global embedding. The second approach is based on amortization BIBREF14 , BIBREF15 , which considers that the individual embeddings are the output of a deterministic function of a global embedding representation. We use stochastic optimization to fit large data sets."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1709.10367-de830c53",
+  "fixture": "1709.10367",
+  "question": "Which words are used differently across ArXiv?",
+  "excerpts": [
+   {
+    "start": 2506,
+    "end": 3104,
+    "text": "Figure FIGREF1 illustrates the kind of variation that we can capture. We fit an sefe to ArXiv abstracts grouped into different sections, such as computer science (cs), quantitative finance (q-fin), and nonlinear sciences (nlin). sefe results in a per-section embedding of each term in the vocabulary. Using the fitted embeddings, we illustrate similar words to the word 1.10intelligence. We can see that how 1.10intelligence is used varies by field: in computer science the most similar words include 1.10artificial and 1.10ai; in finance, similar words include 1.10abilities and 1.10consciousness."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1905.11268-0d9fcc71",
+  "fixture": "1905.11268",
+  "question": "What does the \"sensitivity\" quantity denote?",
+  "excerpts": [
+   {
+    "start": 11907,
+    "end": 12661,
+    "text": "In NLP, we often get such invariance for free, e.g., for a word-level model, most of the perturbations produced by our character-level adversary lead to an UNK at its input. If the model is robust to the presence of these UNK tokens, there is little room for an adversary to manipulate it. Character-level models, on the other hand, despite their superior performance in many tasks, do not enjoy such invariance. This characteristic invariance could be exploited by an attacker. Thus, to limit the number of different inputs to the classifier, we wish to reduce the number of distinct word recognition outputs that an attacker can induce, not just the number of words on which the model is “fooled”. We denote this property of a model as its sensitivity."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1905.11268-8910ee22",
+  "fixture": "1905.11268",
+  "question": "What end tasks do they evaluate on?",
+  "excerpts": [
+   {
+    "start": 19418,
+    "end": 20155,
+    "text": "For sentiment classification, we systematically study the effect of character-level adversarial attacks on two architectures and four different input formats. The first architecture encodes the input sentence into a sequence of embeddings, which are then sequentially processed by a BiLSTM. The first and last states of the BiLSTM are then used by the softmax layer to predict the sentiment of the input. We consider three input formats for this architecture: (1) Word-only: where the input words are encoded using a lookup table; (2) Char-only: where the input words are encoded using a separate single-layered BiLSTM over their characters; and (3) Word $+$ Char: where the input words are encoded using a concatenation of (1) and (2) ."
+   },
+   {
+    "start": 20574,
+    "end": 20773,
+    "text": "We also consider the task of paraphrase detection. Here too, we make use of the fine-tuned BERT BIBREF26 , which is trained and evaluated on the Microsoft Research Paraphrase Corpus (MRPC) BIBREF27 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1905.11268-2c59528b",
+  "fixture": "1905.11268",
+  "question": "What is a semicharacter architecture?",
+  "excerpts": [
+   {
+    "start": 8473,
+    "end": 9524,
+    "text": "Inspired by the psycholinguistic studies BIBREF5 , BIBREF4 , BIBREF7 proposed a semi-character based RNN (ScRNN) that processes a sentence of words with misspelled characters, predicting the correct words at each step. Let $s = \\lbrace w_1, w_2, \\dots , w_n\\rbrace $ denote the input sentence, a sequence of constituent words $w_i$ . Each input word ( $w_i$ ) is represented by concatenating (i) a one hot vector of the first character ( $\\mathbf {w_{i1}}$ ); (ii) a one hot representation of the last character ( $\\mathbf {w_{il}}$ , where $l$ is the length of word $w_i$ ); and (iii) a bag of characters representation of the internal characters ( $\\sum _{j=2}^{l-1}\\mathbf {w_{ij}})$ . ScRNN treats the first and the last characters individually, and is agnostic to the ordering of the internal characters. Each word, represented accordingly, is then fed into a BiLSTM cell. At each sequence step, the training target is the correct corresponding word (output dimension equal to vocabulary size), and the model is optimized with cross-entropy loss."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1905.11268-bc018535",
+  "fixture": "1905.11268",
+  "question": "Why is the adversarial setting appropriate for misspelling recognition?",
+  "excerpts": [
+   {
+    "start": 1600,
+    "end": 2119,
+    "text": "For all the interest in adversarial computer vision, these attacks are rarely encountered outside of academic research. However, adversarial misspellings constitute a longstanding real-world problem. Spammers continually bombard email servers, subtly misspelling words in efforts to evade spam detection while preserving the emails' intended meaning BIBREF1 , BIBREF2 . As another example, programmatic censorship on the Internet has spurred communities to adopt similar methods to communicate surreptitiously BIBREF3 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1905.11268-ba539cab",
+  "fixture": "1905.11268",
+  "question": "How do the backoff strategies work?",
+  "excerpts": [
+   {
+    "start": 9526,
+    "end": 10315,
+    "text": "While BIBREF7 demonstrate strong word recognition performance, a drawback of their evaluation setup is that they only attack and evaluate on the subset of words that are a part of their training vocabulary. In such a setting, the word recognition performance is unreasonably dependent on the chosen vocabulary size. In principle, one can design models to predict (correctly) only a few chosen words, and ignore the remaining majority and still reach 100% accuracy. For the adversarial setting, rare and unseen words in the wild are particularly critical, as they provide opportunities for the attackers. A reliable word-recognizer should handle these cases gracefully. Below, we explore different ways to back off when the ScRNN predicts UNK (a frequent outcome for rare and unseen words):"
+   },
+   {
+    "start": 10317,
+    "end": 10394,
+    "text": "Pass-through: word-recognizer passes on the (possibly misspelled) word as is."
+   },
+   {
+    "start": 10396,
+    "end": 10688,
+    "text": "Backoff to neutral word: Alternatively, noting that passing $\\colorbox {gray!20}{\\texttt {UNK}}$ -predicted words through unchanged exposes the downstream model to potentially corrupted text, we consider backing off to a neutral word like `a', which has a similar distribution across classes."
+   },
+   {
+    "start": 10690,
+    "end": 10943,
+    "text": "Backoff to background model: We also consider falling back upon a more generic word recognition model trained upon a larger, less-specialized corpus whenever the foreground word recognition model predicts UNK. Figure 1 depicts this scenario pictorially."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1606.02891-642e8cf1",
+  "fixture": "1606.02891",
+  "question": "what are the baseline systems?",
+  "excerpts": [
+   {
+    "start": 1510,
+    "end": 1707,
+    "text": "Our systems are attentional encoder-decoder networks BIBREF0 . We base our implementation on the dl4mt-tutorial, which we enhanced with new features such as ensemble decoding and pervasive dropout."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1705.01265-92d1a6df",
+  "fixture": "1705.01265",
+  "question": "Do they report results only on English datasets?",
+  "excerpts": [
+   {
+    "start": 5143,
+    "end": 5589,
+    "text": "For all the tasks in our experimental study, we use 36 millions English tweets collected between August and September 2017. A pre-processing step has been applied to replace URLs with a placeholder and to pad punctuation. The final vocabulary size was around 1.6 millions words. Additionally to the in-domain corpus we collected, we use GloVe vectors trained on Wikipedia articles in order to investigate the impact of out-of-domain word-vectors."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1705.01265-a4a1fcef",
+  "fixture": "1705.01265",
+  "question": "Which other hyperparameters, other than number of clusters are typically evaluated in this type of research?",
+  "excerpts": [
+   {
+    "start": 2076,
+    "end": 2661,
+    "text": "In this paper, we explore a hybrid approach, that uses text embeddings as a proxy to create features. Motivated by the argument that text embeddings manage to encode the semantics of text, we explore how clustering text embeddings can impact the performance of different NLP tasks. Although such an approach has been used in different studies during feature engineering, the selection of word vectors and the number of clusters remain a trial-end-error procedure. In this work we present an empirical evaluation across diverse tasks to verify whether and when such features are useful."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1705.01265-63bb2040",
+  "fixture": "1705.01265",
+  "question": "How were the cluster extracted?",
+  "excerpts": [
+   {
+    "start": 5591,
+    "end": 5989,
+    "text": "We cluster the embeddings with INLINEFORM0 -Means. The k-means clusters are initialized using “k-means++” as proposed in BIBREF9 , while the algorithm is run for 300 iterations. We try different values for INLINEFORM1 . For each INLINEFORM2 , we repeat the clustering experiment with different seed initialization for 10 times and we select the clustering result that minimizes the cluster inertia."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1908.08345-97d1ac71",
+  "fixture": "1908.08345",
+  "question": "What is novel about their document-level encoder?",
+  "excerpts": [
+   {
+    "start": 11448,
+    "end": 12156,
+    "text": "In order to represent individual sentences, we insert external [cls] tokens at the start of each sentence, and each [cls] symbol collects features for the sentence preceding it. We also use interval segment embeddings to distinguish multiple sentences within a document. For $sent_i$ we assign segment embedding $E_A$ or $E_B$ depending on whether $i$ is odd or even. For example, for document $[sent_1, sent_2, sent_3, sent_4, sent_5]$, we would assign embeddings $[E_A, E_B, E_A,E_B, E_A]$. This way, document representations are learned hierarchically where lower Transformer layers represent adjacent sentences, while higher layers, in combination with self-attention, represent multi-sentence discourse."
+   },
+   {
+    "start": 12158,
+    "end": 12380,
+    "text": "Position embeddings in the original Bert model have a maximum length of 512; we overcome this limitation by adding more position embeddings that are initialized randomly and fine-tuned with other parameters in the encoder."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1908.08345-53014cfb",
+  "fixture": "1908.08345",
+  "question": "What are the datasets used for evaluation?",
+  "excerpts": [
+   {
+    "start": 16090,
+    "end": 16707,
+    "text": "We evaluated our model on three benchmark datasets, namely the CNN/DailyMail news highlights dataset BIBREF24, the New York Times Annotated Corpus (NYT; BIBREF25), and XSum BIBREF22. These datasets represent different summary styles ranging from highlights to very brief one sentence summaries. The summaries also vary with respect to the type of rewriting operations they exemplify (e.g., some showcase more cut and paste operations while others are genuinely abstractive). Table TABREF12 presents statistics on these datasets (test set); example (gold-standard) summaries are provided in the supplementary material."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1610.09225-4c07c33d",
+  "fixture": "1610.09225",
+  "question": "What is the dimension of the embeddings?",
+  "excerpts": [
+   {
+    "start": 11000,
+    "end": 11766,
+    "text": "Word2vec representation is far better, advanced and a recent technique which functions by mapping words to a 300 dimensional vector representations. Once every word of the language has been mapped to a unique vector, vectors of words can be summed up yielding a resultant vector for any given collection of words BIBREF19 . Relationship between the words is exactly retained in this form of representation. Word vectors difference between Rome and Italy is very close to the difference between vectors of France and Paris This sustained relationship between word concepts makes word2vec model very attractive for textual analysis. In this representation, resultant vector which is sum of 300 dimensional vectors of all words in a tweet acts as features to the model."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1610.09225-b1ce1296",
+  "fixture": "1610.09225",
+  "question": "What dataset is used to train the model?",
+  "excerpts": [
+   {
+    "start": 6828,
+    "end": 7789,
+    "text": "A total of 2,50,000 tweets over a period of August 31st, 2015 to August 25th,2016 on Microsoft are extracted from twitter API BIBREF15 . Twitter4J is a java application which helps us to extract tweets from twitter. The tweets were collected using Twitter API and filtered using keywords like $ MSFT, # Microsoft, #Windows etc. Not only the opinion of public about the company's stock but also the opinions about products and services offered by the company would have a significant impact and are worth studying. Based on this principle, the keywords used for filtering are devised with extensive care and tweets are extracted in such a way that they represent the exact emotions of public about Microsoft over a period of time. The news on twitter about Microsoft and tweets regarding the product releases were also included. Stock opening and closing prices of Microsoft from August 31st, 2015 to August 25th, 2016 are obtained from Yahoo! Finance BIBREF16 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09551-54830abe",
+  "fixture": "1909.09551",
+  "question": "How they utilize LDA and Gibbs sampling to evaluate ISWC and WWW publications?",
+  "excerpts": [
+   {
+    "start": 6424,
+    "end": 6986,
+    "text": "As previously mentioned, Topic modeling can find a collection of distributions over words for each topic and the relationship of topics with each document. To perform approximate inference and learning LDA, there are many inference methods for LDA topic model such as Gibbs sampling, collapsed Variational Bayes, Expectation Maximization. Gibbs sampling is a popular technique because of its simplicity and low latency. However, for large numbers of topics, Gibbs sampling can become unwieldy. In this paper, we use Gibbs Sampling in our experiment in section 5."
+   },
+   {
+    "start": 24129,
+    "end": 24787,
+    "text": "In this study, we focused on the LDA approaches to recommendation systems and given the importance of research, we have studied recent impressive articles on this subject and presented a taxonomy of recommendation systems based on LDA of the recent research. we evaluated ISWC and WWW conferences articles from DBLP website and used the Gibbs sampling algorithm as an evaluation parameter. We succeeded in discovering the relationship between LDA topics and paper features and also obtained the researchers' interest in research field. According to our studies, some issues require further research, which can be very effective and attractive for the future."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1804.05918-f17ca24b",
+  "fixture": "1804.05918",
+  "question": "What discourse relations does it work best/worst for?",
+  "excerpts": [
+   {
+    "start": 23931,
+    "end": 24561,
+    "text": "The second row shows the performance of our basic paragraph-level model which predicts both implicit and explicit discourse relations in a paragraph. Compared to the variant system (the first row), the basic model further improved the classification performance on the first three implicit relations. Especially on the contingency relation, the classification performance was improved by another 1.42 percents. Moreover, the basic model yields good performance for recognizing explicit discourse relations as well, which is comparable with previous best result (92.05% macro F1-score and 93.09% accuracy as reported in BIBREF11 )."
+   },
+   {
+    "start": 24563,
+    "end": 25230,
+    "text": "After untying parameters in the softmax prediction layer, implicit discourse relation classification performance was improved across all four relations, meanwhile, the explicit discourse relation classification performance was also improved. The CRF layer further improved implicit discourse relation recognition performance on the three small classes. In summary, our full paragraph-level neural network model achieves the best macro-average F1-score of 48.82% in predicting implicit discourse relations, which outperforms previous neural tensor network models (e.g., BIBREF18 ) by more than 2 percents and outperforms the best previous system BIBREF19 by 1 percent."
+   },
+   {
+    "start": 25691,
+    "end": 26312,
+    "text": "As we explained in section 4.2, we ran our models for 10 times to obtain stable average performance. Then we also created ensemble models by applying majority voting to combine results of ten runs. From table 5 , each ensemble model obtains performance improvements compared with single model. The full model achieves performance boosting of (51.84 - 48.82 = 3.02) and (94.17 - 93.21 = 0.96) in macro F1-scores for predicting implicit and explicit discourse relations respectively. Furthermore, the ensemble model achieves the best performance for predicting both implicit and explicit discourse relations simultaneously."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1804.05918-bd5bd176",
+  "fixture": "1804.05918",
+  "question": "How much does this model improve state-of-the-art?",
+  "excerpts": [
+   {
+    "start": 23931,
+    "end": 24561,
+    "text": "The second row shows the performance of our basic paragraph-level model which predicts both implicit and explicit discourse relations in a paragraph. Compared to the variant system (the first row), the basic model further improved the classification performance on the first three implicit relations. Especially on the contingency relation, the classification performance was improved by another 1.42 percents. Moreover, the basic model yields good performance for recognizing explicit discourse relations as well, which is comparable with previous best result (92.05% macro F1-score and 93.09% accuracy as reported in BIBREF11 )."
+   },
+   {
+    "start": 24563,
+    "end": 25230,
+    "text": "After untying parameters in the softmax prediction layer, implicit discourse relation classification performance was improved across all four relations, meanwhile, the explicit discourse relation classification performance was also improved. The CRF layer further improved implicit discourse relation recognition performance on the three small classes. In summary, our full paragraph-level neural network model achieves the best macro-average F1-score of 48.82% in predicting implicit discourse relations, which outperforms previous neural tensor network models (e.g., BIBREF18 ) by more than 2 percents and outperforms the best previous system BIBREF19 by 1 percent."
+   },
+   {
+    "start": 25691,
+    "end": 26312,
+    "text": "As we explained in section 4.2, we ran our models for 10 times to obtain stable average performance. Then we also created ensemble models by applying majority voting to combine results of ten runs. From table 5 , each ensemble model obtains performance improvements compared with single model. The full model achieves performance boosting of (51.84 - 48.82 = 3.02) and (94.17 - 93.21 = 0.96) in macro F1-scores for predicting implicit and explicit discourse relations respectively. Furthermore, the ensemble model achieves the best performance for predicting both implicit and explicit discourse relations simultaneously."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.08970-bd419f40",
+  "fixture": "1909.08970",
+  "question": "How well did the baseline perform?",
+  "excerpts": [
+   {
+    "start": 12550,
+    "end": 12960,
+    "text": "Table TABREF8 shows the results for the baseline models as well as the HUMAN measured performance on the task. The human performance provides an upper bound for the RUN task performance, while the simple baselines provide lower bounds. The best baseline model is NO-MOVE, reaching an accuracy of 30.3% on single sentences and 0.3 on complete paragraphs. For the HUMAN case, paragraph accuracy reaches above 80."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.08970-11e8bd4a",
+  "fixture": "1909.08970",
+  "question": "What is the baseline?",
+  "excerpts": [
+   {
+    "start": 12140,
+    "end": 12548,
+    "text": "We provide three simple baselines for the RUN task: (1) NO-MOVE: the only position considered is the starting point; (2) RANDOM: As in BIBREF4, turn to a randomly selected heading, then execute a number of *WALK actions of an average route; (3) JUMP: at each sentence, extract entities from the map and move between them in the order they appear. If the *WALK action is invalid we take a random *TURN action."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1811.00147-b06512c1",
+  "fixture": "1811.00147",
+  "question": "Is fine-tuning required to incorporate these embeddings into existing models?",
+  "excerpts": [
+   {
+    "start": 18176,
+    "end": 18919,
+    "text": "While it is obvious that our embeddings can be used as features for new predictive models, it is also very easy to incorporate our learned Dolores embeddings into existing predictive models on knowledge graphs. The only requirement is that the model accepts as input, an embedding layer (for entities and relations). If a model fulfills this requirement (which a large number of neural models on knowledge graphs do), we can just use Dolores embeddings as a drop-in replacement. We just initialize the corresponding embedding layer with Dolores embeddings. In our evaluation below, we show how to improve several state-of-the-art models on various tasks simply by incorporating Dolores as a drop-in replacement to the original embedding layer."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1811.00147-fd8e2394",
+  "fixture": "1811.00147",
+  "question": "How are meaningful chains in the graph selected?",
+  "excerpts": [
+   {
+    "start": 18176,
+    "end": 18919,
+    "text": "While it is obvious that our embeddings can be used as features for new predictive models, it is also very easy to incorporate our learned Dolores embeddings into existing predictive models on knowledge graphs. The only requirement is that the model accepts as input, an embedding layer (for entities and relations). If a model fulfills this requirement (which a large number of neural models on knowledge graphs do), we can just use Dolores embeddings as a drop-in replacement. We just initialize the corresponding embedding layer with Dolores embeddings. In our evaluation below, we show how to improve several state-of-the-art models on various tasks simply by incorporating Dolores as a drop-in replacement to the original embedding layer."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-f9aa055b",
+  "fixture": "2002.07306",
+  "question": "How much training data from the non-English language is used by the system?",
+  "excerpts": [
+   {
+    "start": 2559,
+    "end": 3440,
+    "text": "Do multilingual models always need to be trained from scratch? Can we transfer linguistic knowledge learned by English pre-trained models to other languages? In this work, we develop a technique to rapidly transfer an existing pre-trained model from English to other languages in an energy efficient way BIBREF8. As the first step, we focus on building a bilingual language model (LM) of English and a target language. Starting from a pre-trained English LM, we learn the target language specific parameters (i.e., word embeddings), while keeping the encoder layers of the pre-trained English LM fixed. We then fine-tune both English and target model to obtain the bilingual LM. We apply our approach to autoencoding language models with masked language model objective and show the advantage of the proposed approach in zero-shot transfer. Our main contributions in this work are:"
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-d571e0b0",
+  "fixture": "2002.07306",
+  "question": "Is the system tested on low-resource languages?",
+  "excerpts": [
+   {
+    "start": 10560,
+    "end": 11209,
+    "text": "We evaluate our approach for six target languages: French (fr), Russian (ru), Arabic (ar), Chinese (zh), Hindi (hi), and Vietnamese (vi). These languages belong to four different language families. French, Russian, and Hindi are Indo-European languages, similar to English. Arabic, Chinese, and Vietnamese belong to Afro-Asiatic, Sino-Tibetan, and Austro-Asiatic family respectively. The choice of the six languages also reflects different training conditions depending on the amount of monolingual data. French and Russian, and Arabic can be regarded as high resource languages whereas Hindi has far less data and can be considered as low resource."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-ce2b921e",
+  "fixture": "2002.07306",
+  "question": "What languages are the model transferred to?",
+  "excerpts": [
+   {
+    "start": 10560,
+    "end": 11209,
+    "text": "We evaluate our approach for six target languages: French (fr), Russian (ru), Arabic (ar), Chinese (zh), Hindi (hi), and Vietnamese (vi). These languages belong to four different language families. French, Russian, and Hindi are Indo-European languages, similar to English. Arabic, Chinese, and Vietnamese belong to Afro-Asiatic, Sino-Tibetan, and Austro-Asiatic family respectively. The choice of the six languages also reflects different training conditions depending on the amount of monolingual data. French and Russian, and Arabic can be regarded as high resource languages whereas Hindi has far less data and can be considered as low resource."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-2275b0e1",
+  "fixture": "2002.07306",
+  "question": "How is the model transferred to other languages?",
+  "excerpts": [
+   {
+    "start": 2559,
+    "end": 3440,
+    "text": "Do multilingual models always need to be trained from scratch? Can we transfer linguistic knowledge learned by English pre-trained models to other languages? In this work, we develop a technique to rapidly transfer an existing pre-trained model from English to other languages in an energy efficient way BIBREF8. As the first step, we focus on building a bilingual language model (LM) of English and a target language. Starting from a pre-trained English LM, we learn the target language specific parameters (i.e., word embeddings), while keeping the encoder layers of the pre-trained English LM fixed. We then fine-tune both English and target model to obtain the bilingual LM. We apply our approach to autoencoding language models with masked language model objective and show the advantage of the proposed approach in zero-shot transfer. Our main contributions in this work are:"
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-37f8c034",
+  "fixture": "2002.07306",
+  "question": "What metrics are used for evaluation?",
+  "excerpts": [
+   {
+    "start": 13506,
+    "end": 13751,
+    "text": "Since pre-trained models operate on subword level, we need to estimate subword translation probabilities. Therefore, we subsample 2M sentence pairs from each parallel corpus and tokenize the data into subwords before running fast-align BIBREF13."
+   },
+   {
+    "start": 18510,
+    "end": 18895,
+    "text": "We build on top of RAMEN a graph-based dependency parser BIBREF27. For the purpose of evaluating the contextual representations learned by our model, we do not use part-of-speech tags. Contextualized representations are directly fed into Deep-Biaffine layers to predict arc and label scores. Table TABREF34 presents the Labeled Attachment Scores (LAS) for zero-shot dependency parsing."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.07306-d01c5115",
+  "fixture": "2002.07306",
+  "question": "What datasets are used for evaluation?",
+  "excerpts": [
+   {
+    "start": 11211,
+    "end": 12207,
+    "text": "For experiments that use parallel data to initialize foreign specific parameters, we use the same datasets in the work of BIBREF6. Specifically, we use United Nations Parallel Corpus BIBREF18 for en-ru, en-ar, en-zh, and en-fr. We collect en-hi parallel data from IIT Bombay corpus BIBREF19 and en-vi data from OpenSubtitles 2018. For experiments that use only monolingual data to initialize foreign parameters, instead of training word-vectors from the scratch, we use the pre-trained word vectors from fastText BIBREF14 to estimate word translation probabilities (Eq. DISPLAY_FORM13). We align these vectors into a common space using orthogonal Procrustes BIBREF20, BIBREF15, BIBREF16. We only use identical words between the two languages as the supervised signal. We use WikiExtractor to extract extract raw sentences from Wikipedias as monolingual data for fine-tuning target embeddings and bilingual LMs (§SECREF15). We do not lowercase or remove accents in our data preprocessing pipeline."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09534-f20a389a",
+  "fixture": "1909.09534",
+  "question": "Do they report results only on English data?",
+  "excerpts": [
+   {
+    "start": 4784,
+    "end": 5934,
+    "text": "We utilize AWD-LSTM BIBREF20 and TransformerXL BIBREF21 based language models. For model hyperparameters please to refer to Supplementary Section Table TABREF5. We use Adam optimizer BIBREF22 with $\\beta 1= 0.7$ and $\\beta 2= 0.8$ similar to BIBREF19 and use a batch size of 50. Other practices for LM training were the same as BIBREF21 and BIBREF20 for Transformer-XL and AWD-LSTM respectively. We refer to our proposed GAN as Creative-GAN and compare it to a baseline (a language model equivalent to our pre-trained generator) and a GumbelGAN model BIBREF14 across all proposed datasets. We use three creative English datasets with distinct linguistic characteristics: (1) A corpus of 740 classical and contemporary English poems, (2) a corpus of 14950 metaphor sentences retrieved from a metaphor database website and (3) a corpus of 1500 song lyrics ranging across genres. The mix of linguistic styles within this corpus offers the potential for interesting variation during the generation phase. We use the same pre-processing as in earlier work BIBREF19, BIBREF23. We reserve 10% of our data for test set and another 10% for our validation set."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09534-6411622c",
+  "fixture": "1909.09534",
+  "question": "What objective function is used in the GAN?",
+  "excerpts": [
+   {
+    "start": 5936,
+    "end": 7146,
+    "text": "We first pre-train our generator on the Gutenberg dataset BIBREF24 for 20 epochs and then fine-tune BIBREF19 them to our target datasets with a language modeling objective. The discriminator's encoder is initialized to the same weights as our fine-tuned language model. Once we have our fine-tuned encoders for each target dataset, we train in an adversarial manner. The discriminator objective here is to score the quality of the creative text. The discriminator is trained for 3 iterations for every iteration of the generator, a practice seen in previous work BIBREF25. Creative-GAN relies on using the reward from the discriminator BIBREF12, BIBREF15 for backpropagation. We follow a similar training procedure for GumbelGAN. Outputs are generated through sampling over a multinomial distribution for all methods, instead of $argmax$ on the log-likelihood probabilities, as sampling has shown to produce better output quality BIBREF4. Please refer to Supplementary Section Table TABREF6 for training parameters of each dataset and Table TABREF5 for hyperparameters of each encoder. We pick these values after experimentation with our validation set. Training and output generation code can be found online."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.09534-fc77d70c",
+  "fixture": "1909.09534",
+  "question": "Which datasets are used?",
+  "excerpts": [
+   {
+    "start": 4784,
+    "end": 5934,
+    "text": "We utilize AWD-LSTM BIBREF20 and TransformerXL BIBREF21 based language models. For model hyperparameters please to refer to Supplementary Section Table TABREF5. We use Adam optimizer BIBREF22 with $\\beta 1= 0.7$ and $\\beta 2= 0.8$ similar to BIBREF19 and use a batch size of 50. Other practices for LM training were the same as BIBREF21 and BIBREF20 for Transformer-XL and AWD-LSTM respectively. We refer to our proposed GAN as Creative-GAN and compare it to a baseline (a language model equivalent to our pre-trained generator) and a GumbelGAN model BIBREF14 across all proposed datasets. We use three creative English datasets with distinct linguistic characteristics: (1) A corpus of 740 classical and contemporary English poems, (2) a corpus of 14950 metaphor sentences retrieved from a metaphor database website and (3) a corpus of 1500 song lyrics ranging across genres. The mix of linguistic styles within this corpus offers the potential for interesting variation during the generation phase. We use the same pre-processing as in earlier work BIBREF19, BIBREF23. We reserve 10% of our data for test set and another 10% for our validation set."
+   },
+   {
+    "start": 5936,
+    "end": 7146,
+    "text": "We first pre-train our generator on the Gutenberg dataset BIBREF24 for 20 epochs and then fine-tune BIBREF19 them to our target datasets with a language modeling objective. The discriminator's encoder is initialized to the same weights as our fine-tuned language model. Once we have our fine-tuned encoders for each target dataset, we train in an adversarial manner. The discriminator objective here is to score the quality of the creative text. The discriminator is trained for 3 iterations for every iteration of the generator, a practice seen in previous work BIBREF25. Creative-GAN relies on using the reward from the discriminator BIBREF12, BIBREF15 for backpropagation. We follow a similar training procedure for GumbelGAN. Outputs are generated through sampling over a multinomial distribution for all methods, instead of $argmax$ on the log-likelihood probabilities, as sampling has shown to produce better output quality BIBREF4. Please refer to Supplementary Section Table TABREF6 for training parameters of each dataset and Table TABREF5 for hyperparameters of each encoder. We pick these values after experimentation with our validation set. Training and output generation code can be found online."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.08699-18c5d366",
+  "fixture": "1810.08699",
+  "question": "what ner models were evaluated?",
+  "excerpts": [
+   {
+    "start": 12262,
+    "end": 12683,
+    "text": "In this section we describe a number of experiments targeted to compare the performance of popular named entity recognition algorithms on our data. We trained and evaluated Stanford NER, spaCy 2.0, and a recurrent model similar to BIBREF13 , BIBREF14 that uses bidirectional LSTM cells for character-based feature extraction and CRF, described in Guillaume Genthial's Sequence Tagging with Tensorflow blog post BIBREF15 ."
+   },
+   {
+    "start": 12696,
+    "end": 12962,
+    "text": "Stanford NER is conditional random fields (CRF) classifier based on lexical and contextual features such as the current word, character-level n-grams of up to length 6 at its beginning and the end, previous and next words, word shape and sequence features BIBREF16 ."
+   },
+   {
+    "start": 12964,
+    "end": 13951,
+    "text": "spaCy 2.0 uses a CNN-based transition system for named entity recognition. For each token, a Bloom embedding is calculated based on its lowercase form, prefix, suffix and shape, then using residual CNNs, a contextual representation of that token is extracted that potentially draws information from up to 4 tokens from each side BIBREF17 . Each update of the transition system's configuration is a classification task that uses the contextual representation of the top token on the stack, preceding and succeeding tokens, first two tokens of the buffer, and their leftmost, second leftmost, rightmost, second rightmost children. The valid transition with the highest score is applied to the system. This approach reportedly performs within 1% of the current state-of-the-art for English . In our experiments, we tried out 50-, 100-, 200- and 300-dimensional pre-trained GloVe embeddings. Due to time constraints, we did not tune the rest of hyperparameters and used their default values."
+   },
+   {
+    "start": 13953,
+    "end": 14859,
+    "text": "The main model that we focused on was the recurrent model with a CRF top layer, and the above-mentioned methods served mostly as baselines. The distinctive feature of this approach is the way contextual word embeddings are formed. For each token separately, to capture its word shape features, character-based representation is extracted using a bidirectional LSTM BIBREF18 . This representation gets concatenated with a distributional word vector such as GloVe, forming an intermediate word embedding. Using another bidirectional LSTM cell on these intermediate word embeddings, the contextual representation of tokens is obtained (Figure FIGREF17 ). Finally, a CRF layer labels the sequence of these contextual representations. In our experiments, we used Guillaume Genthial's implementation of the algorithm. We set the size of character-based biLSTM to 100 and the size of second biLSTM network to 300."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.08699-b5e4866f",
+  "fixture": "1810.08699",
+  "question": "what is the source of the news sentences?",
+  "excerpts": [
+   {
+    "start": 8992,
+    "end": 9720,
+    "text": "In order to evaluate the models trained on generated data, we manually annotated a named entities dataset comprising 53453 tokens and 2566 sentences selected from over 250 news texts from ilur.am. This dataset is comparable in size with the test sets of other languages (Table TABREF10 ). Included sentences are from political, sports, local and world news (Figures FIGREF8 , FIGREF9 ), covering the period between August 2012 and July 2018. The dataset provides annotations for 3 popular named entity classes: people (PER), organizations (ORG), and locations (LOC), and is released in CoNLL03 format with IOB tagging scheme. Tokens and sentences were segmented according to the UD standards for the Armenian language BIBREF11 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1810.08699-1f085b9b",
+  "fixture": "1810.08699",
+  "question": "did they use a crowdsourcing platform for manual annotations?",
+  "excerpts": [
+   {
+    "start": 8992,
+    "end": 9720,
+    "text": "In order to evaluate the models trained on generated data, we manually annotated a named entities dataset comprising 53453 tokens and 2566 sentences selected from over 250 news texts from ilur.am. This dataset is comparable in size with the test sets of other languages (Table TABREF10 ). Included sentences are from political, sports, local and world news (Figures FIGREF8 , FIGREF9 ), covering the period between August 2012 and July 2018. The dataset provides annotations for 3 popular named entity classes: people (PER), organizations (ORG), and locations (LOC), and is released in CoNLL03 format with IOB tagging scheme. Tokens and sentences were segmented according to the UD standards for the Armenian language BIBREF11 ."
+   },
+   {
+    "start": 9722,
+    "end": 10483,
+    "text": "During annotation, we generally relied on categories and guidelines assembled by BBN Technologies for TREC 2002 question answering track. Only named entities corresponding to BBN's person name category were tagged as PER. Those include proper names of people, including fictional people, first and last names, family names, unique nicknames. Similarly, organization name categories, including company names, government agencies, educational and academic institutions, sports clubs, musical ensembles and other groups, hospitals, museums, newspaper names, were marked as ORG. However, unlike BBN, we did not mark adjectival forms of organization names as named entities. BBN's gpe name, facility name, location name categories were combined and annotated as LOC."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2003.11645-ef3567ce",
+  "fixture": "2003.11645",
+  "question": "What Named Entity Recognition dataset is used?",
+  "excerpts": [
+   {
+    "start": 1846,
+    "end": 3312,
+    "text": "It has been observed that various hyper-parameter combinations have been used in different research involving word2vec with the possibility of many of them being sub-optimal (BIBREF5, BIBREF6, BIBREF7). Therefore, the authors seek to address the research question: what is the optimal combination of word2vec hyper-parameters for intrinsic and extrinsic NLP purposes? There are astronomically high numbers of combinations of hyper-parameters possible for neural networks, even with just a few layers. Hence, the scope of our extensive work over three corpora is on dimension size, training epochs, window size and vocabulary size for the training algorithms (hierarchical softmax and negative sampling) of both skipgram and CBoW. The corpora used for word embeddings are English Wiki News Abstract by BIBREF8 of about 15MB, English Wiki Simple (SW) Articles by BIBREF9 of about 711MB and the Billion Word (BW) of 3.9GB by BIBREF10. The corpus used for sentiment analysis is the IMDb dataset of movie reviews by BIBREF11 while that for NER is Groningen Meaning Bank (GMB) by BIBREF12, containing 47,959 sentence samples. The IMDb dataset used has a total of 25,000 sentences with half being positive sentiments and the other half being negative sentiments. The GMB dataset has 17 labels, with 9 main labels and 2 context tags. It is however unbalanced due to the high percentage of tokens with the label 'O'. This skew in the GMB dataset is typical with NER datasets."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2003.11645-7595260c",
+  "fixture": "2003.11645",
+  "question": "What sentiment analysis dataset is used?",
+  "excerpts": [
+   {
+    "start": 1846,
+    "end": 3312,
+    "text": "It has been observed that various hyper-parameter combinations have been used in different research involving word2vec with the possibility of many of them being sub-optimal (BIBREF5, BIBREF6, BIBREF7). Therefore, the authors seek to address the research question: what is the optimal combination of word2vec hyper-parameters for intrinsic and extrinsic NLP purposes? There are astronomically high numbers of combinations of hyper-parameters possible for neural networks, even with just a few layers. Hence, the scope of our extensive work over three corpora is on dimension size, training epochs, window size and vocabulary size for the training algorithms (hierarchical softmax and negative sampling) of both skipgram and CBoW. The corpora used for word embeddings are English Wiki News Abstract by BIBREF8 of about 15MB, English Wiki Simple (SW) Articles by BIBREF9 of about 711MB and the Billion Word (BW) of 3.9GB by BIBREF10. The corpus used for sentiment analysis is the IMDb dataset of movie reviews by BIBREF11 while that for NER is Groningen Meaning Bank (GMB) by BIBREF12, containing 47,959 sentence samples. The IMDb dataset used has a total of 25,000 sentences with half being positive sentiments and the other half being negative sentiments. The GMB dataset has 17 labels, with 9 main labels and 2 context tags. It is however unbalanced due to the high percentage of tokens with the label 'O'. This skew in the GMB dataset is typical with NER datasets."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.12612-dd20d931",
+  "fixture": "2002.12612",
+  "question": "Which two news domains are country-independent?",
+  "excerpts": [
+   {
+    "start": 9535,
+    "end": 10474,
+    "text": "We collected tweets associated to a dozen US mainstream news websites, i.e. most trusted sources described in BIBREF18, with the Streaming API, and we referred to Hoaxy API BIBREF16 for what concerns tweets containing links to 100+ US disinformation outlets. We filtered out articles associated to less than 50 tweets. The resulting dataset contains overall $\\sim $1.7 million tweets for mainstream news, collected in a period of three weeks (February 25th, 2019-March 18th, 2019), which are associated to 6,978 news articles, and $\\sim $1.6 million tweets for disinformation, collected in a period of three months (January 1st, 2019-March 18th, 2019) for sake of balance of the two classes, which hold 5,775 distinct articles. Diffusion censoring effects BIBREF14 were correctly taken into account in both collection procedures. We provide in Figure FIGREF4 the distribution of articles by source and political bias for both news domains."
+   },
+   {
+    "start": 11115,
+    "end": 12418,
+    "text": "For what concerns the Italian scenario we first collected tweets with the Streaming API in a 3-week period (April 19th, 2019-May 5th, 2019), filtering those containing URLs pointing to Italian official newspapers websites as described in BIBREF22; these correspond to the list provided by the association for the verification of newspaper circulation in Italy (Accertamenti Diffusione Stampa). We instead referred to the dataset provided by BIBREF23 to obtain a set of tweets, collected continuously since January 2019 using the same Twitter endpoint, which contain URLs to 60+ Italian disinformation websites. In order to get balanced classes (April 5th, 2019-May 5th, 2019), we retained data collected in a longer period w.r.t to mainstream news. In both cases we filtered out articles with less than 50 tweets; overall this dataset contains $\\sim $160k mainstream tweets, corresponding to 227 news articles, and $\\sim $100k disinformation tweets, corresponding to 237 news articles. We provide in Figure FIGREF5 the distribution of articles according to distinct sources for both news domains. As in the US dataset, we took into account censoring effects BIBREF14 by excluding tweets published before (left-censoring) or after two weeks (right-censoring) from the beginning of the collection process."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.12612-dc2a2c17",
+  "fixture": "2002.12612",
+  "question": "How is the political bias of different sources included in the model?",
+  "excerpts": [
+   {
+    "start": 10476,
+    "end": 11092,
+    "text": "As it is reported that conservatives and liberals exhibit different behaviors on online social platforms BIBREF19BIBREF20BIBREF21, we further assigned a political bias label to different US outlets (and therefore news articles) following the procedure described in BIBREF2. In order to assess the robustness of our method, we performed classification experiments by training only on left-biased (or right-biased) outlets of both disinformation and mainstream domains and testing on the entire set of sources, as well as excluding particular sources that outweigh the others in terms of samples to avoid over-fitting."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.12612-d7644c67",
+  "fixture": "2002.12612",
+  "question": "What are the global network features which quantify different aspects of the sharing process?",
+  "excerpts": [
+   {
+    "start": 15968,
+    "end": 16233,
+    "text": "We used a set of global network indicators which allow us to encode each network layer by a tuple of features. Then we simply concatenated tuples as to represent each multi-layer network with a single feature vector. We used the following global network properties:"
+   },
+   {
+    "start": 16235,
+    "end": 16466,
+    "text": "Number of Strongly Connected Components (SCC): a Strongly Connected Component of a directed graph is a maximal (sub)graph where for each pair of vertices $u,v$ there is a path in each direction ($u\\rightarrow v$, $v\\rightarrow u$)."
+   },
+   {
+    "start": 16468,
+    "end": 16606,
+    "text": "Size of the Largest Strongly Connected Component (LSCC): the number of nodes in the largest strongly connected component of a given graph."
+   },
+   {
+    "start": 16608,
+    "end": 16830,
+    "text": "Number of Weakly Connected Components (WCC): a Weakly Connected Component of a directed graph is a maximal (sub)graph where for each pair of vertices $(u, v)$ there is a path $u \\leftrightarrow v$ ignoring edge directions."
+   },
+   {
+    "start": 16832,
+    "end": 16966,
+    "text": "Size of the Largest Weakly Connected Component (LWCC): the number of nodes in the largest weakly connected component of a given graph."
+   },
+   {
+    "start": 16968,
+    "end": 17173,
+    "text": "Diameter of the Largest Weakly Connected Component (DWCC): the largest distance (length of the shortest path) between two nodes in the (undirected version of) largest weakly connected component of a graph."
+   },
+   {
+    "start": 17175,
+    "end": 17447,
+    "text": "Average Clustering Coefficient (CC): the average of the local clustering coefficients of all nodes in a graph; the local clustering coefficient of a node quantifies how close its neighbours are to being a complete graph (or a clique). It is computed according to BIBREF28."
+   },
+   {
+    "start": 17449,
+    "end": 17681,
+    "text": "Main K-core Number (KC): a K-core BIBREF13 of a graph is a maximal sub-graph that contains nodes of internal degree $k$ or more; the main K-core number is the highest value of $k$ (in directed graphs the total degree is considered)."
+   },
+   {
+    "start": 17683,
+    "end": 17916,
+    "text": "Density (d): the density for directed graphs is $d=\\frac{|E|}{|V||V-1|}$, where $|E|$ is the number of edges and $|N|$ is the number of vertices in the graph; the density equals 0 for a graph without edges and 1 for a complete graph."
+   },
+   {
+    "start": 17918,
+    "end": 18599,
+    "text": "Structural virality of the largest weakly connected component (SV): this measure is defined in BIBREF14 as the average distance between all pairs of nodes in a cascade tree or, equivalently, as the average depth of nodes, averaged over all nodes in turn acting as a root; for $|V| > 1$ vertices, $SV=\\frac{1}{|V||V-1|}\\sum _i\\sum _j d_{ij}$ where $d_{ij}$ denotes the length of the shortest path between nodes $i$ and $j$. This is equivalent to compute the Wiener's index BIBREF29 of the graph and multiply it by a factor $\\frac{1}{|V||V-1|}$. In our case we computed it for the undirected equivalent graph of the largest weakly connected component, setting it to 0 whenever $V=1$."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1909.08089-b66c9a40",
+  "fixture": "1909.08089",
+  "question": "What do they mean by global and local context?",
+  "excerpts": [
+   {
+    "start": 3706,
+    "end": 3974,
+    "text": "In contrast, in order to exploit section information, in this paper we propose to capture a distributed representation of both the global (the whole document) and the local context (e.g., the section/topic) when deciding if a sentence should be included in the summary"
+   }
+  ]
+ },
+ {
+  "id": "qasper-1712.00991-aa6d956c",
+  "fixture": "1712.00991",
+  "question": "What evaluation metrics were used for the summarization task?",
+  "excerpts": [
+   {
+    "start": 19285,
+    "end": 20531,
+    "text": "We considered a dataset of 100 employees, where for each employee multiple peer comments were recorded. Also, for each employee, a manual summary was generated by an HR personnel. The summaries generated by our ILP-based approach were compared with the corresponding manual summaries using the ROUGE BIBREF22 unigram score. For comparing performance of our ILP-based summarization algorithm, we explored a few summarization algorithms provided by the Sumy package. A common parameter which is required by all these algorithms is number of sentences keep in the final summary. ILP-based summarization requires a similar parameter K, which is automatically decided based on number of total candidate phrases. Assuming a sentence is equivalent to roughly 3 phrases, for Sumy algorithms, we set number of sentences parameter to the ceiling of K/3. Table TABREF51 shows average and standard deviation of ROUGE unigram f1 scores for each algorithm, over the 100 summaries. The performance of ILP-based summarization is comparable with the other algorithms, as the two sample t-test does not show statistically significant difference. Also, human evaluators preferred phrase-based summary generated by our approach to the other sentence-based summaries."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1712.00991-4c18081a",
+  "fixture": "1712.00991",
+  "question": "What clustering algorithms were used?",
+  "excerpts": [
+   {
+    "start": 11867,
+    "end": 13373,
+    "text": "After identifying sentences in each class, we can now answer question (1) in Section SECREF1 . From 12742 sentences predicted to have label STRENGTH, we extract nouns that indicate the actual strength, and cluster them using a simple clustering algorithm which uses the cosine similarity between word embeddings of these nouns. We repeat this for the 9160 sentences with predicted label WEAKNESS or SUGGESTION as a single class. Tables TABREF15 and TABREF16 show a few representative clusters in strengths and in weaknesses, respectively. We also explored clustering 12742 STRENGTH sentences directly using CLUTO BIBREF19 and Carrot2 Lingo BIBREF20 clustering algorithms. Carrot2 Lingo discovered 167 clusters and also assigned labels to these clusters. We then generated 167 clusters using CLUTO as well. CLUTO does not generate cluster labels automatically, hence we used 5 most frequent words within the cluster as its labels. Table TABREF19 shows the largest 5 clusters by both the algorithms. It was observed that the clusters created by CLUTO were more meaningful and informative as compared to those by Carrot2 Lingo. Also, it was observed that there is some correspondence between noun clusters and sentence clusters. E.g. the nouns cluster motivation expertise knowledge talent skill (Table TABREF15 ) corresponds to the CLUTO sentence cluster skill customer management knowledge team (Table TABREF19 ). But overall, users found the nouns clusters to be more meaningful than the sentence clusters."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1712.00991-e025061e",
+  "fixture": "1712.00991",
+  "question": "What is the average length of the sentences?",
+  "excerpts": [
+   {
+    "start": 7296,
+    "end": 7644,
+    "text": "In this paper, we used the supervisor assessment and peer feedback text produced during the performance appraisal of 4528 employees in a large multi-national IT company. The corpus of supervisor assessment has 26972 sentences. The summary statistics about the number of words in a sentence is: min:4 max:217 average:15.5 STDEV:9.2 Q1:9 Q2:14 Q3:19."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1712.00991-61652a3d",
+  "fixture": "1712.00991",
+  "question": "What is the size of the real-life dataset?",
+  "excerpts": [
+   {
+    "start": 7296,
+    "end": 7644,
+    "text": "In this paper, we used the supervisor assessment and peer feedback text produced during the performance appraisal of 4528 employees in a large multi-national IT company. The corpus of supervisor assessment has 26972 sentences. The summary statistics about the number of words in a sentence is: min:4 max:217 average:15.5 STDEV:9.2 Q1:9 Q2:14 Q3:19."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1811.00383-a313e989",
+  "fixture": "1811.00383",
+  "question": "How do they match words before reordering them?",
+  "excerpts": [
+   {
+    "start": 13620,
+    "end": 14101,
+    "text": "We use the CFILT-preorder system for reordering English sentences to match the Indian language word order. It contains two re-ordering systems: (1) generic rules that apply to all Indian languages BIBREF17 , and (2) hindi-tuned rules which improve the generic rules by incorporating improvements found through an error analysis of English-Hindi reordering BIBREF28 . These Hindi-tuned rules have been found to improve reordering for many English to Indian language pairs BIBREF29 ."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1811.00383-37861be6",
+  "fixture": "1811.00383",
+  "question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+  "excerpts": [
+   {
+    "start": 10930,
+    "end": 11363,
+    "text": "We experimented with English INLINEFORM0 Hindi translation as the parent task. English is the assisting source language. Bengali, Gujarati, Marathi, Malayalam and Tamil are the primary source languages, and translation from these to Hindi constitute the child tasks. Hindi, Bengali, Gujarati and Marathi are Indo-Aryan languages, while Malayalam and Tamil are Dravidian languages. All these languages have a canonical SOV word order."
+   }
+  ]
+ },
+ {
+  "id": "qasper-1809.00540-2c789935",
+  "fixture": "1809.00540",
+  "question": "What are the sources of the datasets?",
+  "excerpts": [
+   {
+    "start": 19223,
+    "end": 20191,
+    "text": "More recently, crosslingual linking of clusters has been discussed by rupnik2016news in the context of linking existing clusters from the Event Registry BIBREF7 in a batch fashion, and by steinberger2016mediagist who also present a batch clustering linking system. However, these are not “truly” online crosslingual clustering systems since they only decide on the linking of already-built monolingual clusters. In particular, rupnik2016news compute distances of document pairs across clusters using nearest neighbors, which might not scale well in an online setting. As detailed before, we adapted the cluster-linking dataset from rupnik2016news to evaluate our online crosslingual clustering approach. Preliminary work makes use of deep learning techniques BIBREF8 , BIBREF9 to cluster documents while learning their representations, but not in an online or multilingual fashion, and with a very small number of cluster labels (4, in the case of the text benchmark)."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.03407-31735ec3",
+  "fixture": "2002.03407",
+  "question": "Who were the human evaluators used?",
+  "excerpts": [
+   {
+    "start": 21798,
+    "end": 23214,
+    "text": "Human Evaluation Results. While automated evaluation metrics like ROUGE measure lexical similarity between machine and human summaries, humans can better measure how coherent and readable a summary is. Our evaluation study investigates whether tuning the PG-net model increases summary coherence, by asking evaluators to select which of three summaries for the same document they like most: the PG-net model trained on CNN/DM; the model trained on student reflections; and finally the model trained on CNN/DM and tuned on student reflections. 20 evaluators were recruited from our institution and asked to each perform 20 annotations. Summaries are presented to evaluators in random order. Evaluators are then asked to select the summary they feel to be most readable and coherent. Unlike ROUGE, which measures the coverage of a generated summary relative to a reference summary, our evaluators don't read the reflections or reference summary. They choose the summary that is most coherent and readable, regardless of the source of the summary. For both courses, the majority of selected summaries were produced by the tuned model (49% for CS and 41% for Stat2015), compared to (31% for CS and 30.9% for Stat2015) for CNN/DM model, and (19.7% for CS and 28.5% for Stat2015) for student reflections model. These results again suggest that domain transfer can remedy the size of in-domain data and improve performance."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.03407-10d45096",
+  "fixture": "2002.03407",
+  "question": "Is the template-based model realistic?",
+  "excerpts": [
+   {
+    "start": 13218,
+    "end": 13326,
+    "text": "Hypothesis 4 (H4) : The proposed template-based synthesis model outperforms a simple word replacement model."
+   },
+   {
+    "start": 19969,
+    "end": 21321,
+    "text": "To validate our next set of hypothesises (H3, H4. H5), we use the synthesized data in two settings: either using it for training (rows 7, 8 and 19, 20) or tuning (rows 10, 11 and 22, 23). Table TABREF13 supports H4 by showing that the proposed synthesis model outperforms the WordNet baseline in training (rows 7, 8 and 19, 20) except Stat2016, and tuning (10, 11 and 22, 23) over all courses. It also shows that while adding synthetic data from the baseline is not always helpful, adding synthetic data from the template model helps to improve both the training and the tuning process. In both CS and ENGR courses, tuning with synthetic data enhances all ROUGE scores compared to tuning with only the original data. (rows 9 and 11). As for Stat2015, R-1 and R-$L$ improved, while R-2 decreased. For Stat2016, R-2 and R-$L$ improved, and R-1 decreased (rows 21 and 23). Training with both student reflection data and synthetic data compared to training with only student reflection data yields similar improvements, supporting H3 (rows 6, 8 and 18, 20). While the increase in ROUGE scores is small, our results show that enriching training data with synthetic data can benefit both the training and tuning of other models. In general, the best results are obtained when using data synthesis for both training and tuning (rows 11 and 23), supporting H5."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.03407-b5608076",
+  "fixture": "2002.03407",
+  "question": "Is the student reflection data very different from the newspaper data?",
+  "excerpts": [
+   {
+    "start": 2254,
+    "end": 2997,
+    "text": "To improve performance in low resource domains, we explore three directions. First, we explore domain transfer for abstractive summarization. While domain transfer is not new, compared to prior summarization studies BIBREF6, BIBREF7, our training (news) and tuning (student reflection) domains are quite dissimilar, and the in-domain data is small. Second, we propose a template-based synthesis method to create synthesized summaries, then explore the effect of enriching training data for abstractive summarization using the proposed model compared to a synthesis baseline. Lastly, we combine both directions. Evaluations of neural abstractive summarization method across four student reflection corpora show the utility of all three methods."
+   }
+  ]
+ },
+ {
+  "id": "qasper-2002.03407-c21b87c9",
+  "fixture": "2002.03407",
+  "question": "What is the recent abstractive summarization method in this paper?",
+  "excerpts": [
+   {
+    "start": 7693,
+    "end": 8716,
+    "text": "To overcome the size issue of the student reflection dataset, we first explore the effect of incorporating domain transfer into a recent abstractive summarization model: pointer networks with coverage mechanism (PG-net)BIBREF0. To experiment with domain transfer, the model was pretrained using the CNN/DM dataset, then fine tuned using the student reflection dataset (see the Experiments section). A second approach we explore to overcome the lack of reflection data is data synthesis. We first propose a template model for synthesizing new data, then investigate the performance impact of using this data when training the summarization model. The proposed model makes use of the nature of datasets such as ours, where the reference summaries tend to be close in structure: humans try to find the major points that students raise, then present the points in a way that marks their relative importance (recall the CS example in Table TABREF4). Our third explored approach is to combine domain transfer with data synthesis."
+   }
+  ]
+ }
+]

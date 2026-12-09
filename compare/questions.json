@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "ai-sdk-overview-01",
+    "fixture": "ai-sdk-overview",
+    "question": "Which AI SDK function should I use for a chat bot that shows the answer while it is being generated?",
+    "excerpts": [
+      {
+        "start": 1471,
+        "end": 1715,
+        "text": "- [`streamText`](/docs/ai-sdk-core/generating-text): Stream text and tool calls.\n  You can use the `streamText` function for interactive use cases such as [chat bots](/docs/ai-sdk-ui/chatbot) and [content streaming](/docs/ai-sdk-ui/completion)."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-overview-02",
+    "fixture": "ai-sdk-overview",
+    "question": "How can I get typed objects that match a schema from the text generation functions?",
+    "excerpts": [
+      {
+        "start": 1717,
+        "end": 2094,
+        "text": "Both `generateText` and `streamText` support [structured output](/docs/ai-sdk-core/generating-structured-data) via the `output` property (e.g. `Output.object()`, `Output.array()`), allowing you to generate typed, schema-validated data for information extraction, synthetic data generation, classification tasks, and [streaming generated UIs](/docs/ai-sdk-ui/object-generation)."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-overview-03",
+    "fixture": "ai-sdk-overview",
+    "question": "For which kinds of use cases is generateText a good fit?",
+    "excerpts": [
+      {
+        "start": 1170,
+        "end": 1470,
+        "text": "- [`generateText`](/docs/ai-sdk-core/generating-text): Generates text and [tool calls](./tools-and-tool-calling).\n  This function is ideal for non-interactive use cases such as automation tasks where you need to write text (e.g. drafting email or summarizing web pages) and for agents that use tools."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-overview-04",
+    "fixture": "ai-sdk-overview",
+    "question": "What problem does AI SDK Core solve for developers?",
+    "excerpts": [
+      {
+        "start": 468,
+        "end": 683,
+        "text": "AI SDK Core **simplifies working with LLMs by offering a standardized way of integrating them into your app** - so you can focus on building great AI applications for your users, not waste time on technical details."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-01",
+    "fixture": "wikipedia-markdown",
+    "question": "Who invented Markdown and in which year?",
+    "excerpts": [
+      {
+        "start": 361,
+        "end": 527,
+        "text": "[John Gruber](https://en.wikipedia.org/wiki/John_Gruber) created Markdown in 2004 as an easy-to-read [markup language](https://en.wikipedia.org/wiki/Markup_language)."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-02",
+    "fixture": "wikipedia-markdown",
+    "question": "What part did Aaron Swartz play in the creation of Markdown?",
+    "excerpts": [
+      {
+        "start": 1987,
+        "end": 2260,
+        "text": "In 2002, [Aaron Swartz](https://en.wikipedia.org/wiki/Aaron_Swartz) created [atx](https://en.wikipedia.org/wiki/Atx_(markup_language)) and referred to it as \"the true structured text format\". Gruber created the Markdown language in 2004 with Swartz as his \"sounding board\"."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-03",
+    "fixture": "wikipedia-markdown",
+    "question": "What did the first Markdown converter do, and which programming language was it written in?",
+    "excerpts": [
+      {
+        "start": 3057,
+        "end": 3436,
+        "text": "Gruber wrote a [Perl](https://en.wikipedia.org/wiki/Perl) script, `Markdown.pl`, which converts marked-up text input to valid, [well-formed](https://en.wikipedia.org/wiki/Well-formed_document) XHTML or HTML, encoding angle brackets (`<`, `>`) and [ampersands](https://en.wikipedia.org/wiki/Ampersand) (`&`), which would be misinterpreted as special characters in those languages."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-04",
+    "fixture": "wikipedia-markdown",
+    "question": "Why are curly braces not used in Markdown syntax?",
+    "excerpts": [
+      {
+        "start": 4849,
+        "end": 4963,
+        "text": "Gruber avoided using curly braces in Markdown to unofficially reserve them for implementation-specific extensions."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-05",
+    "fixture": "wikipedia-markdown",
+    "question": "Why did the Markdown standardization project change its name to CommonMark?",
+    "excerpts": [
+      {
+        "start": 5430,
+        "end": 5556,
+        "text": "In September 2014, Gruber objected to the usage of \"Markdown\" in the name of this effort and it was rebranded as \"CommonMark\"."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-06",
+    "fixture": "wikipedia-markdown",
+    "question": "Which RFC registered the MIME type for Markdown files?",
+    "excerpts": [
+      {
+        "start": 6544,
+        "end": 6701,
+        "text": "-   RFC [7763](https://www.rfc-editor.org/rfc/rfc7763) – \"\" _Informational._\n\n    Introduces [MIME](https://en.wikipedia.org/wiki/MIME) type `text/markdown`."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-07",
+    "fixture": "wikipedia-markdown",
+    "question": "How do chat apps like Discord mark text as a spoiler?",
+    "excerpts": [
+      {
+        "start": 7796,
+        "end": 8087,
+        "text": "Many platforms implement spoiler formatting that hides text until hovered, clicked or tapped. The most common markup is ||spoiler|| used by Discord, Telegram, various Matrix clients, now defunct Guilded, a forum called Flarum, a NodeBB plugin, the imageboard engine JSChan and possibly more."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-08",
+    "fixture": "wikipedia-markdown",
+    "question": "Which features does GitHub Flavored Markdown add on top of CommonMark?",
+    "excerpts": [
+      {
+        "start": 8701,
+        "end": 9010,
+        "text": "It is a [strict superset](https://en.wikipedia.org/wiki/Superset) of CommonMark, following its specification exactly except for tables, [strikethrough](https://en.wikipedia.org/wiki/Strikethrough), [autolinks](https://en.wikipedia.org/wiki/Automatic_hyperlinking) and task lists, which GFM adds as extensions."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-09",
+    "fixture": "wikipedia-markdown",
+    "question": "What did GitHub's new parser change about how headings must be written?",
+    "excerpts": [
+      {
+        "start": 9124,
+        "end": 9300,
+        "text": "For instance, GFM now requires that the [hash symbol](https://en.wikipedia.org/wiki/Number_sign) that creates a heading be separated from the heading text by a space character."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-10",
+    "fixture": "wikipedia-markdown",
+    "question": "What extra syntax does Markdown Extra support that plain Markdown lacks?",
+    "excerpts": [
+      {
+        "start": 9660,
+        "end": 9973,
+        "text": "It adds the following features that are not available with regular Markdown:\n\n-   Markdown markup inside [HTML](https://en.wikipedia.org/wiki/HTML) blocks\n-   Elements with id/class attribute\n-   \"Fenced code blocks\" that span multiple lines of code\n-   Tables\n-   Definition lists\n-   Footnotes\n-   Abbreviations"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-11",
+    "fixture": "wikipedia-markdown",
+    "question": "How do I write bold and monospace text in Markdown, and what HTML do I get?",
+    "excerpts": [
+      {
+        "start": 11051,
+        "end": 11336,
+        "text": "| Text attributes \\_italic\\_, \\*\\*bold\\*\\*, \\`monospace\\`. Horizontal rule: --- | <p\\>Text attributes <em\\>italic</em\\>, <strong\\>bold</strong\\>, <code\\>monospace</code\\>.</p\\> <p\\>Horizontal rule:</p\\> <hr /> | Text attributes _italic_, **bold**, `monospace`. Horizontal rule: * * * |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-markdown-12",
+    "fixture": "wikipedia-markdown",
+    "question": "Which websites and projects use CommonMark?",
+    "excerpts": [
+      {
+        "start": 5824,
+        "end": 6415,
+        "text": "Nonetheless, several websites and projects have adopted CommonMark, including [Codeberg](https://en.wikipedia.org/wiki/Codeberg), [Discourse](https://en.wikipedia.org/wiki/Discourse_(software)), [GitHub](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Reddit](https://en.wikipedia.org/wiki/Reddit), [Qt](https://en.wikipedia.org/wiki/Qt_(software)), [Stack Exchange](https://en.wikipedia.org/wiki/Stack_Exchange) ([Stack Overflow](https://en.wikipedia.org/wiki/Stack_Overflow)), and [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language))."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-01",
+    "fixture": "ai-sdk-prompts",
+    "question": "Why should I not allow system messages inside the messages array, and what is the alternative?",
+    "excerpts": [
+      {
+        "start": 1967,
+        "end": 2500,
+        "text": "System messages in `prompt` or `messages` are rejected by default; use the `instructions` property for system instructions, or set `allowSystemInMessages: true` when you need to send existing message histories that contain system messages.\n\n<Note type=\"warning\">\n  Opting in with `allowSystemInMessages` can create a prompt injection risk\n  where users can override or set the system prompt by injecting system\n  messages. In most cases, only trusted server-side code should set system\n  instructions via the `instructions` property."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-02",
+    "fixture": "ai-sdk-prompts",
+    "question": "How do I set an Anthropic cache control breakpoint on the system message?",
+    "excerpts": [
+      {
+        "start": 4744,
+        "end": 5154,
+        "text": "For granular control over applying provider options at the message level, you can pass `providerOptions` to the message object:\n\n```ts\nconst result = await generateText({\n  model: __MODEL__,\n  instructions: {\n    role: 'system',\n    content: 'Cached system message',\n    providerOptions: {\n      // Sets a cache control breakpoint on the system message\n      anthropic: { cacheControl: { type: 'ephemeral' } },"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-03",
+    "fixture": "ai-sdk-prompts",
+    "question": "In which formats can I pass an image in a user message?",
+    "excerpts": [
+      {
+        "start": 7020,
+        "end": 7419,
+        "text": "User messages can include image parts. An image can be one of the following:\n\n- base64-encoded image:\n  - `string` with base-64 encoded content\n  - data URL `string`, e.g. `data:image/png;base64,...`\n- binary image:\n  - `ArrayBuffer`\n  - `Uint8Array`\n  - `Buffer`\n- URL:\n  - http(s) URL `string`, e.g. `https://example.com/image.png`\n  - `URL` object, e.g. `new URL('https://example.com/image.png')`"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-04",
+    "fixture": "ai-sdk-prompts",
+    "question": "Which providers support sending files like PDFs or audio in a prompt?",
+    "excerpts": [
+      {
+        "start": 8728,
+        "end": 9136,
+        "text": "  Only a few providers and models currently support file parts: [Google\n  Generative AI](/providers/ai-sdk-providers/google), [Google Vertex\n  AI](/providers/ai-sdk-providers/google-vertex),\n  [OpenAI](/providers/ai-sdk-providers/openai) (for `wav` and `mp3` audio with\n  `gpt-4o-audio-preview`), [Anthropic](/providers/ai-sdk-providers/anthropic),\n  [OpenAI](/providers/ai-sdk-providers/openai) (for `pdf`)."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-05",
+    "fixture": "ai-sdk-prompts",
+    "question": "Can I add provider options to the messages that the useChat hook returns?",
+    "excerpts": [
+      {
+        "start": 5982,
+        "end": 6436,
+        "text": "  AI SDK UI hooks like [`useChat`](/docs/reference/ai-sdk-ui/use-chat) return\n  arrays of `UIMessage` objects, which do not support provider options. We\n  recommend using the\n  [`convertToModelMessages`](/docs/reference/ai-sdk-ui/convert-to-model-messages)\n  function to convert `UIMessage` objects to\n  [`ModelMessage`](/docs/reference/ai-sdk-core/model-message) objects before\n  applying or appending message(s) or message parts with `providerOptions`."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-06",
+    "fixture": "ai-sdk-prompts",
+    "question": "How can I add retries or authentication when the SDK downloads files from URLs?",
+    "excerpts": [
+      {
+        "start": 10725,
+        "end": 11034,
+        "text": "You can use custom download functions to implement throttling, retries, authentication, caching, and more.\n\nThe default download implementation automatically downloads files in parallel when they are not supported by the model.\n\nCustom download function can be passed via the `experimental_download` property:"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-07",
+    "fixture": "ai-sdk-prompts",
+    "question": "How can a tool result return an image together with text?",
+    "excerpts": [
+      {
+        "start": 15439,
+        "end": 15604,
+        "text": "Tool results can be multi-part and multi-modal, e.g. a text and an image.\nYou can use `output: { type: 'content', value: [...] }` to specify multi-part tool results."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-08",
+    "fixture": "ai-sdk-prompts",
+    "question": "Can one assistant message call more than one tool?",
+    "excerpts": [
+      {
+        "start": 14087,
+        "end": 14199,
+        "text": "A single assistant message can call multiple tools, and a single tool message can contain multiple tool results."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-09",
+    "fixture": "ai-sdk-prompts",
+    "question": "What must I tell the SDK when I send a file part to the model?",
+    "excerpts": [
+      {
+        "start": 9540,
+        "end": 9602,
+        "text": "You need to specify the MIME type of the file you are sending."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-10",
+    "fixture": "ai-sdk-prompts",
+    "question": "When is a simple text prompt the right choice?",
+    "excerpts": [
+      {
+        "start": 766,
+        "end": 912,
+        "text": "Text prompts are strings.\nThey are ideal for simple generation use cases,\ne.g. repeatedly generating content for variants of the same prompt text."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-11",
+    "fixture": "ai-sdk-prompts",
+    "question": "When is it enough to set provider options on the generateText call itself?",
+    "excerpts": [
+      {
+        "start": 4198,
+        "end": 4552,
+        "text": "Functions like [`streamText`](/docs/reference/ai-sdk-core/stream-text#provider-options) or [`generateText`](/docs/reference/ai-sdk-core/generate-text#provider-options) accept a `providerOptions` property.\n\nAdding provider options at the function call level should be used when you do not need granular control over where the provider options are applied."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-prompts-12",
+    "fixture": "ai-sdk-prompts",
+    "question": "What kinds of content can an assistant message hold?",
+    "excerpts": [
+      {
+        "start": 11788,
+        "end": 11963,
+        "text": "Assistant messages are messages that have a role of `assistant`.\nThey are typically previous responses from the assistant\nand can contain text, reasoning, and tool call parts."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-01",
+    "fixture": "ai-sdk-tools",
+    "question": "What does turning on strict mode for a tool change?",
+    "excerpts": [
+      {
+        "start": 4024,
+        "end": 4229,
+        "text": "When enabled, language model providers that support strict tool calling will only generate tool calls that are valid according to your defined `inputSchema`.\nThis increases the reliability of tool calling."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-02",
+    "fixture": "ai-sdk-tools",
+    "question": "Which providers make use of tool input examples?",
+    "excerpts": [
+      {
+        "start": 5423,
+        "end": 5530,
+        "text": "  Only the Anthropic providers supports tool input examples natively. Other\n  providers ignore the setting."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-03",
+    "fixture": "ai-sdk-tools",
+    "question": "Does generateText wait for the user while a tool call needs approval?",
+    "excerpts": [
+      {
+        "start": 8814,
+        "end": 9229,
+        "text": "When a tool requires manual approval, `generateText` and `streamText` don't pause execution. Instead, they complete and return `tool-approval-request` parts in the result content. This means the manual approval flow requires two calls to the model: the first returns the approval request, and the second (after receiving the approval response) either executes the tool or informs the model that approval was denied."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-04",
+    "fixture": "ai-sdk-tools",
+    "question": "Does the approval setting also apply to tools that the provider runs?",
+    "excerpts": [
+      {
+        "start": 12513,
+        "end": 12721,
+        "text": "  Provider-executed tools are executed provider-side without considering the\n  tool approval setting. `toolApproval` (and the deprecated `needsApproval`)\n  only control tools that the AI SDK executes locally."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-05",
+    "fixture": "ai-sdk-tools",
+    "question": "Which stop conditions can I use for multi-step tool calls, and how many steps run by default?",
+    "excerpts": [
+      {
+        "start": 14768,
+        "end": 15085,
+        "text": "The AI SDK provides several built-in stopping conditions:\n\n- `isStepCount(count)` — stops after a specified number of steps (default: `isStepCount(20)`)\n- `hasToolCall(...toolNames)` — stops when any of the specified tools is called\n- `isLoopFinished()` — never triggers, letting the loop run until naturally finished"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-06",
+    "fixture": "ai-sdk-tools",
+    "question": "How can I compact the conversation history during a long agent loop?",
+    "excerpts": [
+      {
+        "start": 22616,
+        "end": 22837,
+        "text": "In longer agentic loops, you can use the `messages` parameter to mutate the message state that will be used by later steps. This is particularly useful for context compaction, and you decide when compaction should happen."
+      },
+      {
+        "start": 23307,
+        "end": 23483,
+        "text": "The `pruneMessages` helper provides a built-in way to remove selected messages or message parts. You can use it inside `prepareStep` when you want a simple compaction strategy."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-07",
+    "fixture": "ai-sdk-tools",
+    "question": "How do I make the model call one particular tool?",
+    "excerpts": [
+      {
+        "start": 28491,
+        "end": 28879,
+        "text": "You can use the `toolChoice` setting to influence when a tool is selected.\nIt supports the following settings:\n\n- `auto` (default): the model can choose whether and which tools to call.\n- `required`: the model must call a tool. It can choose which tool to call.\n- `none`: the model must not call tools\n- `{ type: 'tool', toolName: string (typed) }`: the model must call the specified tool"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-08",
+    "fixture": "ai-sdk-tools",
+    "question": "Is my tool code isolated when I pass an experimental sandbox?",
+    "excerpts": [
+      {
+        "start": 32735,
+        "end": 33096,
+        "text": "  This API is experimental and can change in patch releases. Passing an\n  experimental sandbox does not sandbox the tool itself.\n</Note>\n\nTool code still runs wherever your application runs. Only the operations that your tool explicitly delegates to\nthe experimental sandbox, such as `experimental_sandbox.run(...)`,\nrun in the experimental sandbox environment."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-09",
+    "fixture": "ai-sdk-tools",
+    "question": "Do the input streaming hooks of a tool fire when I use generateText?",
+    "excerpts": [
+      {
+        "start": 38228,
+        "end": 38373,
+        "text": "`onInputStart` and `onInputDelta` are only called in streaming contexts (when using `streamText`). They are not called when using `generateText`."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-10",
+    "fixture": "ai-sdk-tools",
+    "question": "What error types are there for problems with tool calls?",
+    "excerpts": [
+      {
+        "start": 41003,
+        "end": 41493,
+        "text": "The AI SDK has three tool-call related errors:\n\n- [`NoSuchToolError`](/docs/reference/ai-sdk-errors/ai-no-such-tool-error): the model tries to call a tool that is not defined in the tools object\n- [`InvalidToolInputError`](/docs/reference/ai-sdk-errors/ai-invalid-tool-input-error): the model calls a tool with inputs that do not match the tool's input schema\n- [`ToolCallRepairError`](/docs/reference/ai-sdk-errors/ai-tool-call-repair-error): an error that occurred during tool call repair"
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-11",
+    "fixture": "ai-sdk-tools",
+    "question": "How can I limit the number of tools the model sees while keeping static types for all of them?",
+    "excerpts": [
+      {
+        "start": 46947,
+        "end": 47328,
+        "text": "Language models can only handle a limited number of tools at a time, depending on the model.\nTo allow for static typing using a large number of tools and limiting the available tools to the model at the same time,\nthe AI SDK provides the `activeTools` property.\n\nIt is an array of tool names that are currently active.\nBy default, the value is `undefined` and all tools are active."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-12",
+    "fixture": "ai-sdk-tools",
+    "question": "If toolOrder lists only some tools, in which order are the others sent?",
+    "excerpts": [
+      {
+        "start": 47807,
+        "end": 48091,
+        "text": "Use `toolOrder` when you want a stable provider request shape for caching or\ndebugging. The list can be partial: tools listed in `toolOrder` are sent first\nin that order, and any remaining tools are sent afterwards in alphabetical\norder. Tool names are typed from your `tools` object."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-13",
+    "fixture": "ai-sdk-tools",
+    "question": "Which messages does a tool's execute function get in its options, and what do they contain in multi-step calls?",
+    "excerpts": [
+      {
+        "start": 30788,
+        "end": 31105,
+        "text": "The messages that were sent to the language model to initiate the response that contained the tool call are forwarded to the tool execution.\nYou can access them in the second parameter of the `execute` function.\nIn multi-step calls, the messages contain the text, tool calls, and tool results from all previous steps."
+      }
+    ]
+  },
+  {
+    "id": "ai-sdk-tools-14",
+    "fixture": "ai-sdk-tools",
+    "question": "How do I keep secrets in the tool context out of telemetry?",
+    "excerpts": [
+      {
+        "start": 36253,
+        "end": 36469,
+        "text": "Tool context often contains server-side values such as API keys, access tokens, or internal identifiers.\nUse `telemetry.includeToolsContext` to include selected top-level context properties in telemetry integrations:"
+      },
+      {
+        "start": 37405,
+        "end": 37543,
+        "text": "Properties set to `false` or omitted are excluded. If `telemetry.includeToolsContext` is omitted, no tool context properties are included."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-01",
+    "fixture": "rust-book-ownership",
+    "question": "What are the ownership rules in Rust?",
+    "excerpts": [
+      {
+        "start": 5292,
+        "end": 5438,
+        "text": "-   Each value in Rust has an _owner_.\n-   There can only be one owner at a time.\n-   When the owner goes out of scope, the value will be dropped."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-02",
+    "fixture": "rust-book-ownership",
+    "question": "Why is putting data on the stack faster than allocating it on the heap?",
+    "excerpts": [
+      {
+        "start": 3345,
+        "end": 3727,
+        "text": "Pushing to the stack is faster than allocating on the heap because the allocator never has to search for a place to store new data; that location is always at the top of the stack. Comparatively, allocating space on the heap requires more work because the allocator must first find a big enough space to hold the data and then perform bookkeeping to prepare for the next allocation."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-03",
+    "fixture": "rust-book-ownership",
+    "question": "What does a String consist of in memory, and which part lives on the stack?",
+    "excerpts": [
+      {
+        "start": 13512,
+        "end": 13845,
+        "text": "Take a look at Figure 4-1 to see what is happening to `String` under the covers. A `String` is made up of three parts, shown on the left: a pointer to the memory that holds the contents of the string, a length, and a capacity. This group of data is stored on the stack. On the right is the memory on the heap that holds the contents."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-04",
+    "fixture": "rust-book-ownership",
+    "question": "What is a double free error, and how could two String variables cause one?",
+    "excerpts": [
+      {
+        "start": 15034,
+        "end": 15563,
+        "text": "Earlier, we said that when a variable goes out of scope, Rust automatically calls the `drop` function and cleans up the heap memory for that variable. But Figure 4-2 shows both data pointers pointing to the same location. This is a problem: When `s2` and `s1` go out of scope, they will both try to free the same memory. This is known as a _double free_ error and is one of the memory safety bugs we mentioned previously. Freeing memory twice can lead to memory corruption, which can potentially lead to security vulnerabilities."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-05",
+    "fixture": "rust-book-ownership",
+    "question": "Why does Rust call `let s2 = s1` a move and not a shallow copy?",
+    "excerpts": [
+      {
+        "start": 16945,
+        "end": 17344,
+        "text": "If you’ve heard the terms _shallow copy_ and _deep copy_ while working with other languages, the concept of copying the pointer, length, and capacity without copying the data probably sounds like making a shallow copy. But because Rust also invalidates the first variable, instead of being called a shallow copy, it’s known as a _move_. In this example, we would say that `s1` was _moved_ into `s2`."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-06",
+    "fixture": "rust-book-ownership",
+    "question": "What happens to the memory of the old value when I assign a new String to an existing variable?",
+    "excerpts": [
+      {
+        "start": 17977,
+        "end": 18112,
+        "text": "When you assign a completely new value to an existing variable, Rust will call `drop` and free the original value’s memory immediately."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-07",
+    "fixture": "rust-book-ownership",
+    "question": "Which types implement the Copy trait?",
+    "excerpts": [
+      {
+        "start": 21612,
+        "end": 21989,
+        "text": "Here are some of the types that implement `Copy`:\n\n-   All the integer types, such as `u32`.\n-   The Boolean type, `bool`, with values `true` and `false`.\n-   All the floating-point types, such as `f64`.\n-   The character type, `char`.\n-   Tuples, if they only contain types that also implement `Copy`. For example, `(i32, i32)` implements `Copy`, but `(i32, String)` does not."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-08",
+    "fixture": "rust-book-ownership",
+    "question": "Can a type implement Copy if it also implements Drop?",
+    "excerpts": [
+      {
+        "start": 20907,
+        "end": 21178,
+        "text": "Rust won’t let us annotate a type with `Copy` if the type, or any of its parts, has implemented the `Drop` trait. If the type needs something special to happen when the value goes out of scope and we add the `Copy` annotation to that type, we’ll get a compile-time error."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-09",
+    "fixture": "rust-book-ownership",
+    "question": "In the section on memory and allocation, when does Rust call drop to free a String?",
+    "excerpts": [
+      {
+        "start": 11633,
+        "end": 12000,
+        "text": "There is a natural point at which we can return the memory our `String` needs to the allocator: when `s` goes out of scope. When a variable goes out of scope, Rust calls a special function for us. This function is called `drop`, and it’s where the author of `String` can put the code to return the memory. Rust calls `drop` automatically at the closing curly bracket."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-10",
+    "fixture": "rust-book-ownership",
+    "question": "Which C++ pattern is Rust's drop behavior similar to?",
+    "excerpts": [
+      {
+        "start": 12002,
+        "end": 12238,
+        "text": "Note: In C++, this pattern of deallocating resources at the end of an item’s lifetime is sometimes called _Resource Acquisition Is Initialization (RAII)_. The `drop` function in Rust will be familiar to you if you’ve used RAII patterns."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-11",
+    "fixture": "rust-book-ownership",
+    "question": "What should a reader conclude when they see a call to clone?",
+    "excerpts": [
+      {
+        "start": 19507,
+        "end": 19684,
+        "text": "When you see a call to `clone`, you know that some arbitrary code is being executed and that code may be expensive. It’s a visual indicator that something different is going on."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-12",
+    "fixture": "rust-book-ownership",
+    "question": "Why are string literals not enough for text that comes from user input?",
+    "excerpts": [
+      {
+        "start": 8051,
+        "end": 8528,
+        "text": "String literals are convenient, but they aren’t suitable for every situation in which we may want to use text. One reason is that they’re immutable. Another is that not every string value can be known when we write our code: For example, what if we want to take user input and store it? It is for these situations that Rust has the `String` type. This type manages data allocated on the heap and as such is able to store an amount of text that is unknown to us at compile time."
+      }
+    ]
+  },
+  {
+    "id": "rust-book-ownership-13",
+    "fixture": "rust-book-ownership",
+    "question": "In the part about return values, why is giving ownership back from every function a problem?",
+    "excerpts": [
+      {
+        "start": 25498,
+        "end": 25873,
+        "text": "While this works, taking ownership and then returning ownership with every function is a bit tedious. What if we want to let a function use a value but not take ownership? It’s quite annoying that anything we pass in also needs to be passed back if we want to use it again, in addition to any data resulting from the body of the function that we might want to return as well."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-01",
+    "fixture": "flat-photosynthesis-small",
+    "question": "How much energy does photosynthesis capture worldwide, and how much carbon does it turn into biomass?",
+    "excerpts": [
+      {
+        "start": 7847,
+        "end": 8431,
+        "text": "The average rate of energy captured by global photosynthesis is approximately 130 [terawatts](https://en.wikipedia.org/wiki/Terawatts), which is about eight times the total [power consumption of human civilization](https://en.wikipedia.org/wiki/Power_consumption_of_human_civilization). Photosynthetic organisms also convert around 100–115 billion [tons](https://en.wikipedia.org/wiki/Ton) (91–104 Pg [petagrams](https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)), or billions of metric tons), of carbon into [biomass](https://en.wikipedia.org/wiki/Biomass_(ecology)) per year."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-02",
+    "fixture": "flat-photosynthesis-small",
+    "question": "Who discovered photosynthesis, and in which year?",
+    "excerpts": [
+      {
+        "start": 8432,
+        "end": 8595,
+        "text": "Photosynthesis was discovered in 1779 by [Jan Ingenhousz](https://en.wikipedia.org/wiki/Jan_Ingenhousz) who showed that plants need light, not just soil and water."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-03",
+    "fixture": "flat-photosynthesis-small",
+    "question": "What is the Calvin cycle and what does it produce?",
+    "excerpts": [
+      {
+        "start": 6336,
+        "end": 7065,
+        "text": "In plants, [algae](https://en.wikipedia.org/wiki/Algae), and [cyanobacteria](https://en.wikipedia.org/wiki/Cyanobacteria), sugars are synthesized by a subsequent sequence of light-independent reactions called the [Calvin cycle](https://en.wikipedia.org/wiki/Calvin_cycle). In this process, atmospheric carbon dioxide is incorporated into already existing organic compounds, such as [ribulose bisphosphate](https://en.wikipedia.org/wiki/Ribulose_bisphosphate) (RuBP). Using the ATP and NADPH produced by the light-dependent reactions, the resulting compounds are then [reduced](https://en.wikipedia.org/wiki/Biological_reductant) and removed to form further carbohydrates, such as [glucose](https://en.wikipedia.org/wiki/Glucose)."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-04",
+    "fixture": "flat-photosynthesis-small",
+    "question": "How is photosynthesis related to cellular respiration?",
+    "excerpts": [
+      {
+        "start": 10532,
+        "end": 11147,
+        "text": "In general outline, photosynthesis is the opposite of [cellular respiration](https://en.wikipedia.org/wiki/Cellular_respiration): while photosynthesis is a process of reduction of carbon dioxide to carbohydrates, cellular respiration is the oxidation of carbohydrates or other [nutrients](https://en.wikipedia.org/wiki/Nutrient) to carbon dioxide. Nutrients used in cellular respiration include carbohydrates, amino acids and fatty acids. These nutrients are oxidized to produce carbon dioxide and water, and to release chemical energy to drive the organism's [metabolism](https://en.wikipedia.org/wiki/Metabolism)."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-05",
+    "fixture": "flat-photosynthesis-small",
+    "question": "What are the two stages of photosynthesis?",
+    "excerpts": [
+      {
+        "start": 12997,
+        "end": 13424,
+        "text": "Photosynthesis occurs in two stages. In the first stage, _light-dependent reactions_ or _light reactions_ capture the energy of light and use it to make the hydrogen carrier [NADPH](https://en.wikipedia.org/wiki/NADPH) and the energy-storage molecule [ATP](https://en.wikipedia.org/wiki/Adenosine_triphosphate). During the second stage, the _light-independent reactions_ use these products to capture and reduce carbon dioxide."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-06",
+    "fixture": "flat-photosynthesis-small",
+    "question": "In which part of the chloroplast does photosynthesis actually take place?",
+    "excerpts": [
+      {
+        "start": 15524,
+        "end": 15686,
+        "text": "Enclosed by the membrane is an aqueous fluid called the stroma. Embedded within the stroma are stacks of thylakoids (grana), which are the site of photosynthesis."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-07",
+    "fixture": "flat-photosynthesis-small",
+    "question": "Why do most plants look green?",
+    "excerpts": [
+      {
+        "start": 16033,
+        "end": 16355,
+        "text": "Plants absorb light primarily using the [pigment](https://en.wikipedia.org/wiki/Pigment) [chlorophyll](https://en.wikipedia.org/wiki/Chlorophyll). The green part of the [light spectrum](https://en.wikipedia.org/wiki/Light_spectrum) is not absorbed but is reflected, which is the reason that most plants have a green color."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-08",
+    "fixture": "flat-photosynthesis-small",
+    "question": "How many chloroplasts can one square millimeter of leaf contain?",
+    "excerpts": [
+      {
+        "start": 17936,
+        "end": 18142,
+        "text": "The cells in the interior tissues of a leaf, called the [mesophyll](https://en.wikipedia.org/wiki/Mesophyll_tissue), can contain between 450,000 and 800,000 chloroplasts for every square millimeter of leaf."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-09",
+    "fixture": "flat-photosynthesis-small",
+    "question": "Why do some cactus species do photosynthesis mainly in their stems?",
+    "excerpts": [
+      {
+        "start": 17646,
+        "end": 17935,
+        "text": "Certain species adapted to conditions of strong sunlight and [aridity](https://en.wikipedia.org/wiki/Arid), such as many _[Euphorbia](https://en.wikipedia.org/wiki/Euphorbia)_ and [cactus](https://en.wikipedia.org/wiki/Cactus) species, have their main photosynthetic organs in their stems."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-small-10",
+    "fixture": "flat-photosynthesis-small",
+    "question": "What do shade-loving plants do with the oxygen from photosynthesis?",
+    "excerpts": [
+      {
+        "start": 9537,
+        "end": 9708,
+        "text": "Some shade-loving plants (sciophytes) produce such low levels of oxygen during photosynthesis that they use all of it themselves instead of releasing it to the atmosphere."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-01",
+    "fixture": "flat-photosynthesis",
+    "question": "What happens to photosynthesis when plants close their stomata in hot, dry weather?",
+    "excerpts": [
+      {
+        "start": 33099,
+        "end": 33763,
+        "text": "In [hot and dry conditions](https://en.wikipedia.org/wiki/Xerophyte), plants close their [stomata](https://en.wikipedia.org/wiki/Stomata) to prevent water loss. Under these conditions, CO2 will decrease and oxygen [gas](https://en.wikipedia.org/wiki/Gas), produced by the [light reactions](https://en.wikipedia.org/wiki/Light_reactions) of photosynthesis, will increase, causing an increase of [photorespiration](https://en.wikipedia.org/wiki/Photorespiration) by the [oxygenase](https://en.wikipedia.org/wiki/Oxygenase) activity of [ribulose-1,5-bisphosphate carboxylase/oxygenase](https://en.wikipedia.org/wiki/Rubisco) (RuBisCO) and decrease in carbon fixation."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-02",
+    "fixture": "flat-photosynthesis",
+    "question": "Which important crops are C4 plants?",
+    "excerpts": [
+      {
+        "start": 35734,
+        "end": 36032,
+        "text": "Many important [crop plants](https://en.wikipedia.org/wiki/Crop_plants) are C4 plants, including [maize](https://en.wikipedia.org/wiki/Maize), [sorghum](https://en.wikipedia.org/wiki/Sorghum), [sugarcane](https://en.wikipedia.org/wiki/Sugarcane), and [millet](https://en.wikipedia.org/wiki/Millet)."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-03",
+    "fixture": "flat-photosynthesis",
+    "question": "How does CAM photosynthesis differ from C4 photosynthesis?",
+    "excerpts": [
+      {
+        "start": 37291,
+        "end": 37601,
+        "text": "In contrast to C4 metabolism, which _spatially_ separates the CO2 fixation to PEP from the Calvin cycle, CAM _temporally_ separates these two processes. CAM plants have a different [leaf anatomy](https://en.wikipedia.org/wiki/Leaf#Anatomy) from C3 plants, and fix the CO2 at night, when their stomata are open."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-04",
+    "fixture": "flat-photosynthesis",
+    "question": "How efficient are plants at turning light into energy, compared with solar panels?",
+    "excerpts": [
+      {
+        "start": 42548,
+        "end": 42791,
+        "text": "[Plants](https://en.wikipedia.org/wiki/Plant) usually [convert light into chemical energy](https://en.wikipedia.org/wiki/Photophosphorylation) with a [photosynthetic efficiency](https://en.wikipedia.org/wiki/Photosynthetic_efficiency) of 3–6%."
+      },
+      {
+        "start": 43430,
+        "end": 44207,
+        "text": "Actual plants' photosynthetic efficiency varies with the [frequency of the light](https://en.wikipedia.org/wiki/Frequency#Light) being converted, [light intensity](https://en.wikipedia.org/wiki/Irradiance), [temperature](https://en.wikipedia.org/wiki/Temperature), and proportion of [carbon dioxide in the atmosphere](https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth's_atmosphere), and can vary from 0.1% to 8%. By comparison, [solar panels](https://en.wikipedia.org/wiki/Photovoltaic_module) convert light into [electric energy](https://en.wikipedia.org/wiki/Electric_energy) at an efficiency of approximately 6–20% for [mass-produced](https://en.wikipedia.org/wiki/Mass_production) panels, and above 40% in [laboratory](https://en.wikipedia.org/wiki/Laboratory) devices."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-05",
+    "fixture": "flat-photosynthesis",
+    "question": "How old are the oldest fossils of photosynthetic organisms?",
+    "excerpts": [
+      {
+        "start": 51168,
+        "end": 51810,
+        "text": "[Fossils](https://en.wikipedia.org/wiki/Fossil) of what are thought to be [filamentous](https://en.wikipedia.org/wiki/Protein_filament) photosynthetic [organisms](https://en.wikipedia.org/wiki/Organism) have been dated at 3.4 billion years old. More recent [studies](https://en.wikipedia.org/wiki/Research) also suggest that photosynthesis may have begun about 3.4 billion years ago, though the first direct [evidence](https://en.wikipedia.org/wiki/Evidence) of photosynthesis comes from [thylakoid membranes](https://en.wikipedia.org/wiki/Thylakoid_membranes) preserved in 1.75-billion-year-old [cherts](https://en.wikipedia.org/wiki/Chert)."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-06",
+    "fixture": "flat-photosynthesis",
+    "question": "Why are haloarchaea not counted as photosynthetic even though they use sunlight?",
+    "excerpts": [
+      {
+        "start": 61118,
+        "end": 61505,
+        "text": "[Haloarchaea](https://en.wikipedia.org/wiki/Haloarchaea) are [photoheterotrophic](https://en.wikipedia.org/wiki/Photoheterotroph); they can absorb energy from the sun, but do not harvest carbon from the atmosphere and are therefore not photosynthetic. Instead of chlorophyll they use rhodopsins, which convert light-energy to ion gradients but cannot mediate electron transfer reactions."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-07",
+    "fixture": "flat-photosynthesis",
+    "question": "What did Robert Emerson's experiments with red and blue light show?",
+    "excerpts": [
+      {
+        "start": 69344,
+        "end": 69792,
+        "text": "[Robert Emerson](https://en.wikipedia.org/wiki/Robert_Emerson_(scientist)) discovered two light reactions by testing plant productivity using different wavelengths of light. With the red alone, the light reactions were suppressed. When blue and red were combined, the output was much more substantial. Thus, there were two photosystems, one absorbing up to 600 nm wavelengths, the other up to 700 nm. The former is known as PSII, the latter is PSI."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-08",
+    "fixture": "flat-photosynthesis",
+    "question": "How did scientists prove that the oxygen released in photosynthesis comes from water?",
+    "excerpts": [
+      {
+        "start": 71380,
+        "end": 71648,
+        "text": "[Samuel Ruben](https://en.wikipedia.org/wiki/Sam_Ruben) and [Martin Kamen](https://en.wikipedia.org/wiki/Martin_Kamen) used [radioactive isotopes](https://en.wikipedia.org/wiki/Radionuclide) to determine that the oxygen liberated in photosynthesis came from the water."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-09",
+    "fixture": "flat-photosynthesis",
+    "question": "What are the main factors that affect the rate of photosynthesis?",
+    "excerpts": [
+      {
+        "start": 77653,
+        "end": 78093,
+        "text": "There are four main factors influencing photosynthesis and several corollary factors. The four main are:\n\n-   Light [irradiance](https://en.wikipedia.org/wiki/Irradiance) and [wavelength](https://en.wikipedia.org/wiki/Wavelength)\n-   Water absorption\n-   [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) [concentration](https://en.wikipedia.org/wiki/Concentration)\n-   [Temperature](https://en.wikipedia.org/wiki/Temperature)."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-10",
+    "fixture": "flat-photosynthesis",
+    "question": "Why is the oxygenase activity of RuBisCO bad for plants?",
+    "excerpts": [
+      {
+        "start": 81408,
+        "end": 82501,
+        "text": "RuBisCO oxygenase activity is disadvantageous to plants for several reasons:\n\n1.  One product of oxygenase activity is phosphoglycolate (2 carbon) instead of [3-phosphoglycerate](https://en.wikipedia.org/wiki/3-phosphoglycerate) (3 carbon). Phosphoglycolate cannot be metabolized by the Calvin-Benson cycle and represents carbon lost from the cycle. A high oxygenase activity, therefore, drains the sugars that are required to recycle ribulose 5-bisphosphate and for the continuation of the [Calvin-Benson cycle](https://en.wikipedia.org/wiki/Calvin-Benson_cycle).\n2.  Phosphoglycolate is quickly metabolized to glycolate that is toxic to a plant at a high concentration; it inhibits photosynthesis.\n3.  Salvaging glycolate is an energetically expensive process that uses the glycolate pathway, and only 75% of the carbon is returned to the Calvin-Benson cycle as 3-phosphoglycerate. The reactions also produce [ammonia](https://en.wikipedia.org/wiki/Ammonia) (NH3), which is able to [diffuse](https://en.wikipedia.org/wiki/Molecular_diffusion) out of the plant, leading to a loss of nitrogen."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-11",
+    "fixture": "flat-photosynthesis",
+    "question": "What does RuBisCO do when there is little carbon dioxide?",
+    "excerpts": [
+      {
+        "start": 81171,
+        "end": 81406,
+        "text": "However, if the carbon dioxide concentration is low, RuBisCO will bind oxygen instead of carbon dioxide. This process, called [photorespiration](https://en.wikipedia.org/wiki/Photorespiration), uses energy, but does not produce sugars."
+      }
+    ]
+  },
+  {
+    "id": "flat-photosynthesis-12",
+    "fixture": "flat-photosynthesis",
+    "question": "What are the stages of photosynthesis, where do they happen and how long does each take?",
+    "excerpts": [
+      {
+        "start": 40975,
+        "end": 42546,
+        "text": "The overall [process](https://en.wikipedia.org/wiki/Biological_process) of photosynthesis takes place in four stages:\n\n| Stage | Event | Site | Time scale |\n| --- | --- | --- | --- |\n| 1 | [Energy transfer](https://en.wikipedia.org/wiki/Energy_transfer) in [antenna chlorophyll](https://en.wikipedia.org/wiki/Light-harvesting_complex) | [Thylakoid membranes](https://en.wikipedia.org/wiki/Thylakoid_membranes) in the [chloroplasts](https://en.wikipedia.org/wiki/Chloroplast) | [Femtosecond](https://en.wikipedia.org/wiki/Femtosecond) to [picosecond](https://en.wikipedia.org/wiki/Picosecond) |\n| 2 | [Transfer of electrons](https://en.wikipedia.org/wiki/Electron_transfer) in [photochemical reactions](https://en.wikipedia.org/wiki/Photochemical_reactions) | [Picosecond](https://en.wikipedia.org/wiki/Picosecond) to [nanosecond](https://en.wikipedia.org/wiki/Nanosecond) |   |\n| 3 | [Electron transport chain](https://en.wikipedia.org/wiki/Electron_transport_chain) and [ATP synthesis](https://en.wikipedia.org/wiki/ATP_synthesis) | [Microsecond](https://en.wikipedia.org/wiki/Microsecond) to [millisecond](https://en.wikipedia.org/wiki/Millisecond) |   |\n| 4 | [Carbon fixation](https://en.wikipedia.org/wiki/Biological_carbon_fixation) and export of stable [products](https://en.wikipedia.org/wiki/Product_(chemistry)) | [Stroma](https://en.wikipedia.org/wiki/Stroma_(fluid)) of the chloroplasts and the cell [cytosol](https://en.wikipedia.org/wiki/Cytosol) | [Millisecond](https://en.wikipedia.org/wiki/Millisecond) to [second](https://en.wikipedia.org/wiki/Second) |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-01",
+    "fixture": "wikipedia-python",
+    "question": "Why did Guido van Rossum step down as Benevolent Dictator for Life?",
+    "excerpts": [
+      {
+        "start": 8371,
+        "end": 8566,
+        "text": "The addition of some new features had been controversial: Guido van Rossum resigned as _Benevolent Dictator for Life_ after conflict about adding the assignment expression operator in Python 3.8."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-02",
+    "fixture": "wikipedia-python",
+    "question": "What does round(2.5) return in Python 3, and how was it different in Python 2?",
+    "excerpts": [
+      {
+        "start": 35442,
+        "end": 35865,
+        "text": "Python provides a `round` function for rounding a float to the nearest integer. For [tie-breaking](https://en.wikipedia.org/wiki/Rounding#Tie-breaking), Python 3 uses the _round to even_ method: `round(1.5)` and `round(2.5)` both produce `2`. Python versions before 3 used the [round-away-from-zero](https://en.wikipedia.org/wiki/Rounding#Rounding_away_from_zero) method: `round(0.5)` is `1.0`, and `round(-0.5)` is `−1.0`."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-03",
+    "fixture": "wikipedia-python",
+    "question": "What is the with statement used for in Python?",
+    "excerpts": [
+      {
+        "start": 15995,
+        "end": 16565,
+        "text": "-   The `[with](https://en.wikipedia.org/wiki/Dispose_pattern#Language_constructs)` statement, which encloses a code block within a context manager, allowing [resource-acquisition-is-initialization](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) (RAII)-like behavior and replacing a common try/finally idiom Examples of a context include acquiring a [lock](https://en.wikipedia.org/wiki/Lock_(computer_science)) before some code is run, and then releasing the lock; or opening and then closing a [file](https://en.wikipedia.org/wiki/Computer_file)"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-04",
+    "fixture": "wikipedia-python",
+    "question": "Is a Python dict mutable, and what types can its keys have?",
+    "excerpts": [
+      {
+        "start": 29603,
+        "end": 29839,
+        "text": "| `dict` | mutable | [Associative array](https://en.wikipedia.org/wiki/Associative_array) (or dictionary) of key and value pairs; can contain mixed types (keys and values); keys must be a hashable type | `{'key1': 1.0, 3: False}` `{}` |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-05",
+    "fixture": "wikipedia-python",
+    "question": "How much slower and less energy efficient is CPython than C?",
+    "excerpts": [
+      {
+        "start": 43446,
+        "end": 43768,
+        "text": "-   The energy usage of Python with CPython for typically written code is much worse than C by a factor of 75.88.\n-   The throughput of Python with CPython for typically written code is worse than C by a factor of 71.9.\n-   The average memory usage of CPython for typically written code is worse than C by a factor of 2.4."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-06",
+    "fixture": "wikipedia-python",
+    "question": "Which Python variants can run on microcontrollers?",
+    "excerpts": [
+      {
+        "start": 45469,
+        "end": 45794,
+        "text": "-   [MicroPython](https://en.wikipedia.org/wiki/MicroPython) and [CircuitPython](https://en.wikipedia.org/wiki/CircuitPython) are Python 3 variants that are optimized for [microcontrollers](https://en.wikipedia.org/wiki/Microcontroller), including the [Lego Mindstorms EV3](https://en.wikipedia.org/wiki/Lego_Mindstorms_EV3)."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-07",
+    "fixture": "wikipedia-python",
+    "question": "How often does Python publish feature releases, and how long are they supported?",
+    "excerpts": [
+      {
+        "start": 56851,
+        "end": 57170,
+        "text": "-   _Major or \"feature\" releases_ are largely compatible with the previous version but introduce new features. The second part of the version number is incremented. Starting with Python 3.9, these releases are expected to occur annually. Each major version is supported by bug fixes for several years after its release."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-08",
+    "fixture": "wikipedia-python",
+    "question": "What types of Python Enhancement Proposals are there, and when did they start?",
+    "excerpts": [
+      {
+        "start": 12532,
+        "end": 12797,
+        "text": "There are 3 kinds of PEPs, with those are being _standards track PEP_, _Informational PEP_ and _Process PEP_s which has their own unique meanings. They were firstly introduced in 2000, inspired by other RfCs (requests for comments) and Desing Enhancement Proposals."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-09",
+    "fixture": "wikipedia-python",
+    "question": "What did JavaScript take from Python?",
+    "excerpts": [
+      {
+        "start": 59147,
+        "end": 59373,
+        "text": "-   [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) and [JavaScript](https://en.wikipedia.org/wiki/JavaScript) borrowed iterators and [generators](https://en.wikipedia.org/wiki/Generator_(computer_science)) from Python."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-10",
+    "fixture": "wikipedia-python",
+    "question": "How many packages does the Python Package Index hold?",
+    "excerpts": [
+      {
+        "start": 39414,
+        "end": 39610,
+        "text": "As of 13 March 2025, the [Python Package Index](https://en.wikipedia.org/wiki/Python_Package_Index) (PyPI), the official repository for third-party Python software, contains over 614,339 packages."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-11",
+    "fixture": "wikipedia-python",
+    "question": "What is the walrus operator and when was it added?",
+    "excerpts": [
+      {
+        "start": 20448,
+        "end": 20602,
+        "text": "-   The syntax `:=`, called the \"walrus operator\", was introduced in Python 3.8. This operator assigns values to variables as part of a larger expression."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-12",
+    "fixture": "wikipedia-python",
+    "question": "Why does Python have no do-while loop?",
+    "excerpts": [
+      {
+        "start": 9263,
+        "end": 9444,
+        "text": "Python lacks [`do .. while` loops](https://en.wikipedia.org/wiki/Loop_(statement)#Post-test_loop), which [Rossum](https://en.wikipedia.org/wiki/Guido_Van_Rossum) considered harmful."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-13",
+    "fixture": "wikipedia-python",
+    "question": "Which IDE comes with CPython, and who is it made for?",
+    "excerpts": [
+      {
+        "start": 39993,
+        "end": 40221,
+        "text": "Also, CPython is bundled with an [integrated development environment (IDE)](https://en.wikipedia.org/wiki/Integrated_development_environment) called [IDLE](https://en.wikipedia.org/wiki/IDLE), which is oriented toward beginners."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-python-14",
+    "fixture": "wikipedia-python",
+    "question": "How does integer division work in Python 3 compared with older versions?",
+    "excerpts": [
+      {
+        "start": 34019,
+        "end": 34774,
+        "text": "Division between integers produces floating-point results. The behavior of division has changed significantly over time:\n\n-   The current version of Python (i.e., since 3.0) changed the `/` operator to always represent floating-point division, e.g., `5/2 == 2.5`.\n-   The floor division `//` operator was introduced, meaning that `7//3 == 2`, `-7//3 == -3`, `7.5//3 == 2.0`, and `-7.5//3 == -3.0`. For Python 2.7, adding the `from __future__ import division` statement allows a module in Python 2.7 to use Python 3.x rules for division (see above).\n\nIn Python terms, the `/` operator represents _true division_ (or simply _division_), while the `//` operator represents _floor division._ Before version 3.0, the `/` operator represents _classic division_."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-01",
+    "fixture": "wikipedia-transformer",
+    "question": "Why could the original transformer be trained in parallel more easily than earlier seq2seq models?",
+    "excerpts": [
+      {
+        "start": 9861,
+        "end": 10447,
+        "text": "At the time, the focus of the research was on improving [seq2seq](https://en.wikipedia.org/wiki/Seq2seq) for [machine translation](https://en.wikipedia.org/wiki/Machine_translation), by removing its recurrence to process all tokens in parallel, but preserving its dot-product attention mechanism to keep its text processing performance. This led to the introduction of a multi-head attention model that was easier to parallelize due to the use of independent heads and the lack of recurrence. Its parallelizability was an important factor to its widespread use in large neural networks."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-02",
+    "fixture": "wikipedia-transformer",
+    "question": "What learning rate schedule did the original transformer paper recommend?",
+    "excerpts": [
+      {
+        "start": 13290,
+        "end": 13680,
+        "text": "The plain transformer architecture had difficulty in converging. In the original paper, the authors recommended using [learning rate](https://en.wikipedia.org/wiki/Learning_rate) warmup. That is, the learning rate should linearly scale up from 0 to maximal value for the first part of the training (usually recommended to be 2% of the total number of training steps), before decaying again."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-03",
+    "fixture": "wikipedia-transformer",
+    "question": "Why is the pre-LN convention preferred over the post-LN convention?",
+    "excerpts": [
+      {
+        "start": 13682,
+        "end": 14020,
+        "text": "A 2020 paper found that using [layer normalization](https://en.wikipedia.org/wiki/Layer_normalization) _before_ (instead of after) multihead attention and feedforward layers stabilizes training, not requiring learning rate warmup. This is the \"pre-LN Transformer\" and is more commonly used, compared to the original \"post-LN Transformer\"."
+      },
+      {
+        "start": 38735,
+        "end": 39084,
+        "text": "The original 2017 transformer used the post-LN convention. It was difficult to train and required careful hyperparameter tuning and a \"warm-up\" in learning rate, where it starts small and gradually increases. The pre-LN convention, proposed several times in 2018, was found to be easier to train, requiring no warm-up, leading to faster convergence."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-04",
+    "fixture": "wikipedia-transformer",
+    "question": "How big is the middle layer of the feedforward network in GPT-2 and BERT compared with the embedding size?",
+    "excerpts": [
+      {
+        "start": 28092,
+        "end": 28384,
+        "text": "The number of neurons in the middle layer is called _intermediate size_ (GPT), _filter size_ (BERT), or _feedforward size_ (BERT). It is typically larger than the embedding size. For example, in both GPT-2 series and BERT series, the intermediate size of a model is 4 times its embedding size"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-05",
+    "fixture": "wikipedia-transformer",
+    "question": "Why does the cross-attention in the decoder not need a mask?",
+    "excerpts": [
+      {
+        "start": 36808,
+        "end": 37027,
+        "text": "In contrast, the cross-attention mechanism attends to the output vectors of the encoder, which is computed before the decoder starts decoding. Consequently, there is no need for masking in the cross-attention mechanism."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-06",
+    "fixture": "wikipedia-transformer",
+    "question": "In the encoder, why is causal masking not needed?",
+    "excerpts": [
+      {
+        "start": 35497,
+        "end": 35659,
+        "text": "As the encoder processes the entire input all at once, every token can attend to every other token (all-to-all attention), so there is no need for causal masking."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-07",
+    "fixture": "wikipedia-transformer",
+    "question": "Which activation functions do Llama, PaLM, GPT-1 and BERT use?",
+    "excerpts": [
+      {
+        "start": 44797,
+        "end": 45150,
+        "text": "The original transformer uses [ReLU](https://en.wikipedia.org/wiki/ReLU) [activation function](https://en.wikipedia.org/wiki/Activation_function). Other activation functions were developed. The [Llama series](https://en.wikipedia.org/wiki/Llama_(language_model)) and [PaLM](https://en.wikipedia.org/wiki/PaLM) used SwiGLU; both GPT-1 and BERT used GELU."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-08",
+    "fixture": "wikipedia-transformer",
+    "question": "How does ALiBi help with longer context windows?",
+    "excerpts": [
+      {
+        "start": 47278,
+        "end": 47649,
+        "text": "ALiBi allows pretraining on short context windows, then fine-tuning on longer context windows. Since it is directly plugged into the attention mechanism, it can be combined with any positional encoder that is plugged into the \"bottom\" of the entire network (which is where the sinusoidal encoder on the original transformer, as well as RoPE and many others, are located)."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-09",
+    "fixture": "wikipedia-transformer",
+    "question": "What is KV caching and why does it speed up text generation?",
+    "excerpts": [
+      {
+        "start": 48444,
+        "end": 48928,
+        "text": "When an autoregressive transformer is used for inference, such as generating text, the query vector is different at each step, but the already-computed key and value vectors are always the same. The **KV caching** method saves the computed key and value vectors at each attention block, so that they are not recomputed at each new token. [PagedAttention](https://en.wikipedia.org/wiki/PagedAttention) applies [memory paging](https://en.wikipedia.org/wiki/Memory_paging) to KV caching."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-10",
+    "fixture": "wikipedia-transformer",
+    "question": "How much faster is FlashAttention-2 than standard attention?",
+    "excerpts": [
+      {
+        "start": 52043,
+        "end": 52194,
+        "text": "Benchmarks revealed FlashAttention-2 to be up to 2x faster than FlashAttention and up to 9x faster than a standard attention implementation in PyTorch."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-11",
+    "fixture": "wikipedia-transformer",
+    "question": "What is grouped-query attention and how does it relate to multi-query attention?",
+    "excerpts": [
+      {
+        "start": 52972,
+        "end": 53202,
+        "text": "More generally, grouped-query attention (GQA) partitions attention heads into groups, each of which shares the key-value pair. MQA is GQA with one group, while standard Multihead Attention is GQA with the maximal number of groups."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-12",
+    "fixture": "wikipedia-transformer",
+    "question": "Why did Google Translate combine a transformer encoder with an RNN decoder?",
+    "excerpts": [
+      {
+        "start": 44426,
+        "end": 44737,
+        "text": "There are also mixed seq2seq models. For example, in 2020, Google Translate replaced the previous RNN-encoder–RNN-decoder model with a transformer-encoder–RNN-decoder model, as transformer-based decoders did not appear to significantly increase quality unlike the encoder, while the RNN decoder was much faster."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-transformer-13",
+    "fixture": "wikipedia-transformer",
+    "question": "How well can a transformer play chess without search?",
+    "excerpts": [
+      {
+        "start": 62596,
+        "end": 62965,
+        "text": "-   [evaluating](https://en.wikipedia.org/wiki/Evaluation_function) chess board positions. Using static evaluation alone (that is, with no [Minimax](https://en.wikipedia.org/wiki/Minimax) search) transformer achieved an [Elo](https://en.wikipedia.org/wiki/Elo_rating_system) of 2895, putting it at [grandmaster](https://en.wikipedia.org/wiki/Grandmaster_(chess)) level."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-01",
+    "fixture": "wikipedia-berlin",
+    "question": "How tall is the Berlin TV tower, and how high is its observation floor?",
+    "excerpts": [
+      {
+        "start": 39216,
+        "end": 39639,
+        "text": "The [Fernsehturm](https://en.wikipedia.org/wiki/Fernsehturm_Berlin) (TV tower) at [Alexanderplatz](https://en.wikipedia.org/wiki/Alexanderplatz) in [Mitte](https://en.wikipedia.org/wiki/Mitte) is among the tallest structures in the European Union at 368 m (1,207 ft). Built in 1969, it is visible throughout most of the central districts of Berlin. The city can be viewed from its 204-meter-high (669 ft) observation floor."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-02",
+    "fixture": "wikipedia-berlin",
+    "question": "What share of Berliners were French around 1700, and why?",
+    "excerpts": [
+      {
+        "start": 14117,
+        "end": 14222,
+        "text": "By 1700, approximately 30 percent of Berlin's residents were French, because of the Huguenot immigration."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-03",
+    "fixture": "wikipedia-berlin",
+    "question": "Which Berlin radio tower has a restaurant, and how high up is it?",
+    "excerpts": [
+      {
+        "start": 46691,
+        "end": 47052,
+        "text": "The [Funkturm Berlin](https://en.wikipedia.org/wiki/Funkturm_Berlin) is a 150-meter-tall (490 ft) lattice radio tower in the fairground area, built between 1924 and 1926. It is the only observation tower which stands on insulators and has a restaurant 55 m (180 ft) and an observation deck 126 m (413 ft) above ground, which is reachable by a windowed elevator."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-04",
+    "fixture": "wikipedia-berlin",
+    "question": "How large is the Turkish community in Berlin?",
+    "excerpts": [
+      {
+        "start": 52598,
+        "end": 52827,
+        "text": "Berlin is home to at least 180,000 [Turkish](https://en.wikipedia.org/wiki/Turkish_people) and [Turkish German](https://en.wikipedia.org/wiki/Turks_in_Germany) residents, making it the largest Turkish community outside of Turkey."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-05",
+    "fixture": "wikipedia-berlin",
+    "question": "When did the BER airport finally open, and how many passengers should it handle?",
+    "excerpts": [
+      {
+        "start": 84239,
+        "end": 84539,
+        "text": "Previously set to open in 2012, after extensive delays and cost overruns, it opened for commercial operations in October 2020. The planned initial capacity of around 27 million passengers per year is to be further developed to bring the terminal capacity to approximately 55 million per year by 2040."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-06",
+    "fixture": "wikipedia-berlin",
+    "question": "How many bicycles do Berliners own, and what share of traffic is by bike?",
+    "excerpts": [
+      {
+        "start": 89889,
+        "end": 90031,
+        "text": "It is estimated that Berlin has 710 bicycles per 1,000 residents. Around 500,000 daily bike riders accounted for 13% of total traffic in 2010."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-07",
+    "fixture": "wikipedia-berlin",
+    "question": "How big is the Charité hospital in beds and staff?",
+    "excerpts": [
+      {
+        "start": 93270,
+        "end": 93463,
+        "text": "The Charité is spread over four campuses and comprises around 3,000 beds, 15,500 staff, 8,000 students, and more than 60 operating theaters, and it has a turnover of two billion euros annually."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-08",
+    "fixture": "wikipedia-berlin",
+    "question": "Which famous polar bear lived in a Berlin zoo, and when was that zoo founded?",
+    "excerpts": [
+      {
+        "start": 119131,
+        "end": 119484,
+        "text": "[Zoologischer Garten Berlin](https://en.wikipedia.org/wiki/Berlin_Zoological_Garden), the older of two zoos in the city, was founded in 1844. It is the most visited zoo in Europe and presents the most diverse range of species in the world. It was the home of the captive-born celebrity polar bear [Knut](https://en.wikipedia.org/wiki/Knut_(polar_bear))."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-09",
+    "fixture": "wikipedia-berlin",
+    "question": "What is the highest temperature ever measured in Berlin?",
+    "excerpts": [
+      {
+        "start": 32359,
+        "end": 32568,
+        "text": "| Record high °C (°F) | 15.1 (59.2) | 19.2 (66.6) | 25.8 (78.4) | 30.8 (87.4) | 32.7 (90.9) | 39.9 (103.8) | 38.3 (100.9) | 38.0 (100.4) | 34.1 (93.4) | 27.7 (81.9) | 20.9 (69.6) | 15.6 (60.1) | 39.9 (103.8) |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-10",
+    "fixture": "wikipedia-berlin",
+    "question": "How many stations and lines does the Berlin U-Bahn have, and how many people ride it?",
+    "excerpts": [
+      {
+        "start": 88742,
+        "end": 88971,
+        "text": "| [U-Bahn](https://en.wikipedia.org/wiki/Berlin_U-Bahn) | 173 / 9 / 146 km (91 mi) | 563,000,000 (2017) | [BVG](https://en.wikipedia.org/wiki/Berliner_Verkehrsbetriebe) / Mainly underground rail system / 24h-service on weekends |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-11",
+    "fixture": "wikipedia-berlin",
+    "question": "In which arena does the basketball team ALBA Berlin play?",
+    "excerpts": [
+      {
+        "start": 126405,
+        "end": 126647,
+        "text": "| [ALBA Berlin](https://en.wikipedia.org/wiki/ALBA_Berlin) | [Basketball](https://en.wikipedia.org/wiki/Basketball) | 1991 | [BBL](https://en.wikipedia.org/wiki/Basketball_Bundesliga) | [Uber Arena](https://en.wikipedia.org/wiki/Uber_Arena) |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-12",
+    "fixture": "wikipedia-berlin",
+    "question": "Who invented the parallel bars and the rings?",
+    "excerpts": [
+      {
+        "start": 124205,
+        "end": 124627,
+        "text": "[Friedrich Ludwig Jahn](https://en.wikipedia.org/wiki/Friedrich_Ludwig_Jahn), who is often hailed as the \"father of modern gymnastics\", invented the [horizontal bar](https://en.wikipedia.org/wiki/Horizontal_bar), [parallel bars](https://en.wikipedia.org/wiki/Parallel_bars), [rings](https://en.wikipedia.org/wiki/Rings_(gymnastics)), and the [vault](https://en.wikipedia.org/wiki/Vault_(gymnastics)) around 1811 in Berlin."
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-13",
+    "fixture": "wikipedia-berlin",
+    "question": "How many Ukrainian citizens live in Berlin?",
+    "excerpts": [
+      {
+        "start": 51037,
+        "end": 51098,
+        "text": "| [Ukraine](https://en.wikipedia.org/wiki/Ukraine) | 62,495 |"
+      }
+    ]
+  },
+  {
+    "id": "wikipedia-berlin-14",
+    "fixture": "wikipedia-berlin",
+    "question": "What was the unemployment rate in Berlin in 2020?",
+    "excerpts": [
+      {
+        "start": 71593,
+        "end": 71889,
+        "text": "| Year | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Unemployment rate in % | 13.6 | 13.3 | 12.3 | 11.7 | 11.1 | 10.7 | 9.8 | 9.0 | 8.1 | 7.8 | 6.4 | 8.6 | 9.1 |"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-01",
+    "fixture": "spec-commonmark",
+    "question": "How are tabs treated when they define block structure in CommonMark?",
+    "excerpts": [
+      {
+        "start": 11109,
+        "end": 11299,
+        "text": "Tabs in lines are not expanded to [spaces].  However,\nin contexts where spaces help to define block structure,\ntabs behave as if they were replaced by spaces with a tab stop\nof 4 characters."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-02",
+    "fixture": "spec-commonmark",
+    "question": "Which characters can make a thematic break, and how many of them are needed?",
+    "excerpts": [
+      {
+        "start": 22712,
+        "end": 22943,
+        "text": "A line consisting of optionally up to three spaces of indentation, followed by a\nsequence of three or more matching `-`, `_`, or `*` characters, each followed\noptionally by any number of spaces or tabs, forms a\n[thematic break](@)."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-03",
+    "fixture": "spec-commonmark",
+    "question": "Must there be a space after the # of an ATX heading, and why?",
+    "excerpts": [
+      {
+        "start": 27360,
+        "end": 27660,
+        "text": "At least one space or tab is required between the `#` characters and the\nheading's contents, unless the heading is empty.  Note that many\nimplementations currently do not require the space.  However, the\nspace was required by the\n[original ATX implementation](http://www.aaronsw.com/2002/atx/atx.py),"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-04",
+    "fixture": "spec-commonmark",
+    "question": "When does a setext heading need a blank line before it?",
+    "excerpts": [
+      {
+        "start": 31618,
+        "end": 31826,
+        "text": "In general, a setext heading need not be preceded or followed by a\nblank line.  However, it cannot interrupt a paragraph, so when a\nsetext heading comes after a paragraph, a blank line is needed between\nthem."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-05",
+    "fixture": "spec-commonmark",
+    "question": "Why can the info string of a backtick code fence not contain backticks?",
+    "excerpts": [
+      {
+        "start": 41646,
+        "end": 41885,
+        "text": "If the [info string] comes\nafter a backtick fence, it must not contain any backtick\ncharacters.  (The reason for this restriction is that otherwise\nsome inline code would be incorrectly interpreted as the\nbeginning of a fenced code block.)"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-06",
+    "fixture": "spec-commonmark",
+    "question": "What happens to a fenced code block that is never closed?",
+    "excerpts": [
+      {
+        "start": 42418,
+        "end": 43002,
+        "text": "The closing code fence may be preceded by up to three spaces of indentation, and\nmay be followed only by spaces or tabs, which are ignored.  If the end of the\ncontaining block (or document) is reached and no closing code fence\nhas been found, the code block contains all of the lines after the\nopening code fence until the end of the containing block (or\ndocument).  (An alternative spec would require backtracking in the\nevent that a closing code fence is not found.  But this makes parsing\nmuch less efficient, and there seems to be no real downside to the\nbehavior described here.)"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-07",
+    "fixture": "spec-commonmark",
+    "question": "When is a space removed from the start and end of a code span?",
+    "excerpts": [
+      {
+        "start": 115276,
+        "end": 115639,
+        "text": "- If the resulting string both begins *and* ends with a [space]\n  character, but does not consist entirely of [space]\n  characters, a single [space] character is removed from the\n  front and back.  This allows you to include code that begins\n  or ends with backtick characters, which must be separated by\n  whitespace from the opening or closing backtick strings."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-08",
+    "fixture": "spec-commonmark",
+    "question": "How do I write a hard line break, and is there a way without trailing spaces?",
+    "excerpts": [
+      {
+        "start": 190849,
+        "end": 191049,
+        "text": "A line ending (not in a code span or HTML tag) that is preceded\nby two or more spaces and does not occur at the end of a block\nis parsed as a [hard line break](@) (rendered\nin HTML as a `<br />` tag):"
+      },
+      {
+        "start": 191160,
+        "end": 191271,
+        "text": "For a more visible alternative, a backslash before the\n[line ending] may be used instead of two or more spaces:"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-09",
+    "fixture": "spec-commonmark",
+    "question": "Which characters may a URI scheme contain in an autolink?",
+    "excerpts": [
+      {
+        "start": 180576,
+        "end": 180799,
+        "text": "For purposes of this spec, a [scheme](@) is any sequence\nof 2--32 characters beginning with an ASCII letter and followed\nby any combination of ASCII letters, digits, or the symbols plus\n(\"+\"), period (\".\"), or hyphen (\"-\")."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-10",
+    "fixture": "spec-commonmark",
+    "question": "Why does CommonMark not accept entity references like &copy without a semicolon?",
+    "excerpts": [
+      {
+        "start": 18710,
+        "end": 18882,
+        "text": "Although HTML5 does accept some entity references\nwithout a trailing semicolon (such as `&copy`), these are not\nrecognized here, because it makes the grammar too ambiguous:"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-11",
+    "fixture": "spec-commonmark",
+    "question": "What is the four-space rule for list items, and did Markdown.pl follow it?",
+    "excerpts": [
+      {
+        "start": 99865,
+        "end": 101332,
+        "text": "These rules specify that a paragraph under a list item must be indented\nfour spaces (presumably, from the left margin, rather than the start of\nthe list marker, but this is not said), and that code under a list item\nmust be indented eight spaces instead of the usual four.  They also say\nthat a block quote must be indented, but not by how much; however, the\nexample given has four spaces indentation.  Although nothing is said\nabout other kinds of block-level content, it is certainly reasonable to\ninfer that *all* block elements under a list item, including other\nlists, must be indented four spaces.  This principle has been called the\n*four-space rule*.\n\nThe four-space rule is clear and principled, and if the reference\nimplementation `Markdown.pl` had followed it, it probably would have\nbecome the standard.  However, `Markdown.pl` allowed paragraphs and\nsublists to start with only two spaces indentation, at least on the\nouter level.  Worse, its behavior was inconsistent: a sublist of an\nouter-level list needed two spaces indentation, but a sublist of this\nsublist needed three spaces.  It is not surprising, then, that different\nimplementations of Markdown have developed very different rules for\ndetermining what comes under a list item.  (Pandoc and python-Markdown,\nfor example, stuck with Gruber's syntax description and the four-space\nrule, while discount, redcarpet, marked, PHP Markdown, and others\nfollowed `Markdown.pl`'s behavior more closely.)"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-12",
+    "fixture": "spec-commonmark",
+    "question": "What are the two phases of the parsing strategy in the CommonMark appendix?",
+    "excerpts": [
+      {
+        "start": 194774,
+        "end": 195334,
+        "text": "Parsing has two phases:\n\n1. In the first phase, lines of input are consumed and the block\nstructure of the document---its division into paragraphs, block quotes,\nlist items, and so on---is constructed.  Text is assigned to these\nblocks but not parsed. Link reference definitions are parsed and a\nmap of links is constructed.\n\n2. In the second phase, the raw text contents of paragraphs and headings\nare parsed into sequences of Markdown inline elements (strings,\ncode spans, links, emphasis, and so on), using the map of link\nreferences constructed in phase 1."
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-13",
+    "fixture": "spec-commonmark",
+    "question": "Why do many Markdown implementations allow emphasis inside words only with asterisks?",
+    "excerpts": [
+      {
+        "start": 121013,
+        "end": 121235,
+        "text": "Many implementations have also restricted intraword emphasis to\nthe `*` forms, to avoid unwanted emphasis in words containing\ninternal underscores.  (It is best practice to put these in code\nspans, but users often do not.)"
+      }
+    ]
+  },
+  {
+    "id": "spec-commonmark-14",
+    "fixture": "spec-commonmark",
+    "question": "Can a link reference definition come after the link that uses it?",
+    "excerpts": [
+      {
+        "start": 65631,
+        "end": 65900,
+        "text": "does not correspond to a structural element of a document.  Instead, it\ndefines a label which can be used in [reference links]\nand reference-style [images] elsewhere in the document.  [Link\nreference definitions] can come either before or after the links that use\nthem."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-01",
+    "fixture": "spec-gfm",
+    "question": "Does GitHub change the HTML after it renders GFM?",
+    "excerpts": [
+      {
+        "start": 695,
+        "end": 927,
+        "text": "While GFM supports a wide range of inputs, it's worth noting that GitHub.com\nand GitHub Enterprise perform additional post-processing and sanitization after\nGFM is converted to HTML to ensure security and consistency of the website."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-02",
+    "fixture": "spec-gfm",
+    "question": "How is GFM related to CommonMark?",
+    "excerpts": [
+      {
+        "start": 475,
+        "end": 693,
+        "text": "GFM is a strict superset of CommonMark. All the features which are supported in\nGitHub user content and that are not specified on the original CommonMark Spec\nare hence known as **extensions**, and highlighted as such."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-03",
+    "fixture": "spec-gfm",
+    "question": "How do I set the alignment of a table column in GFM?",
+    "excerpts": [
+      {
+        "start": 66660,
+        "end": 66857,
+        "text": "The [delimiter row](@) consists of cells whose only content are hyphens (`-`),\nand optionally, a leading or trailing colon (`:`), or both, to indicate left,\nright, or center alignment respectively."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-04",
+    "fixture": "spec-gfm",
+    "question": "What happens when a table row has more or fewer cells than the header row?",
+    "excerpts": [
+      {
+        "start": 68915,
+        "end": 69135,
+        "text": "The remainder of the table's rows may vary in the number of cells.  If there\nare a number of cells fewer than the number of cells in the header row, empty\ncells are inserted.  If there are greater, the excess is ignored:"
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-05",
+    "fixture": "spec-gfm",
+    "question": "Can I put a list or another block inside a GFM table cell?",
+    "excerpts": [
+      {
+        "start": 66555,
+        "end": 66658,
+        "text": "Spaces between pipes and cell content are trimmed.  Block-level elements cannot\nbe inserted in a table."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-06",
+    "fixture": "spec-gfm",
+    "question": "How do I write a checked task list item?",
+    "excerpts": [
+      {
+        "start": 100753,
+        "end": 101250,
+        "text": "A [task list item marker](@) consists of an optional number of spaces, a left\nbracket (`[`), either a whitespace character or the letter `x` in either\nlowercase or uppercase, and then a right bracket (`]`).\n\nWhen rendered, the [task list item marker] is replaced with a semantic checkbox element;\nin an HTML output, this would be an `<input type=\"checkbox\">` element.\n\nIf the character between the brackets is a whitespace character, the checkbox\nis unchecked.  Otherwise, the checkbox is checked."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-07",
+    "fixture": "spec-gfm",
+    "question": "How do I strike through text in GFM?",
+    "excerpts": [
+      {
+        "start": 153972,
+        "end": 154031,
+        "text": "Strikethrough text is any text wrapped in two tildes (`~`)."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-08",
+    "fixture": "spec-gfm",
+    "question": "When does GFM turn text that starts with www. into a link?",
+    "excerpts": [
+      {
+        "start": 189213,
+        "end": 189563,
+        "text": "An [extended www autolink](@) will be recognized\nwhen the text `www.` is found followed by a [valid domain].\nA [valid domain](@) consists of segments\nof alphanumeric characters, underscores (`_`) and hyphens (`-`)\nseparated by periods (`.`).\nThere must be at least one period,\nand no underscores may be present in the last two segments of the domain."
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-09",
+    "fixture": "spec-gfm",
+    "question": "Is a closing parenthesis at the end of an autolink part of the link?",
+    "excerpts": [
+      {
+        "start": 190654,
+        "end": 190962,
+        "text": "When an autolink ends in `)`, we scan the entire autolink for the total number\nof parentheses.  If there is a greater number of closing parentheses than\nopening ones, we don't consider the unmatched trailing parentheses part of the\nautolink, in order to facilitate including an autolink inside a parenthesis:"
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-10",
+    "fixture": "spec-gfm",
+    "question": "Which punctuation characters at the end of an autolink are left out of the link?",
+    "excerpts": [
+      {
+        "start": 190174,
+        "end": 190355,
+        "text": "Trailing punctuation (specifically, `?`, `!`, `.`, `,`, `:`, `*`, `_`, and `~`)\nwill not be considered part of the autolink, though they may be included in the\ninterior of the link:"
+      }
+    ]
+  },
+  {
+    "id": "spec-gfm-11",
+    "fixture": "spec-gfm",
+    "question": "Which HTML tags does GFM filter out, and why?",
+    "excerpts": [
+      {
+        "start": 201059,
+        "end": 201596,
+        "text": "GFM enables the `tagfilter` extension, where the following HTML tags will be\nfiltered when rendering HTML output:\n\n* `<title>`\n* `<textarea>`\n* `<style>`\n* `<xmp>`\n* `<iframe>`\n* `<noembed>`\n* `<noframes>`\n* `<script>`\n* `<plaintext>`\n\nFiltering is done by replacing the leading `<` with the entity `&lt;`.  These\ntags are chosen in particular as they change how HTML is interpreted in a way\nunique to them (i.e. nested HTML is interpreted differently), and this is\nusually undesireable in the context of other rendered Markdown content."
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "files": {
+    ".cache/conditionalqa/dev.json": "a06cfe3e8b3ffe04f2652a2dbd912b647eb4448b724585c891539344b02fb7c7",
+    ".cache/conditionalqa/documents.json": "1c977c1b14738b9ce1e53336c5abf3b3de34b72ee24985e7de6d8fae30856c59",
+    ".cache/doc2dial/doc2dial_v1.0.1.zip": "94499fa5259f69018d2458cb948552e7a05f424711a95a562bb9e816a515dc23",
+    ".cache/nq/validation-00000-of-00007.parquet": "6566a5b9ac5dbe569f77cd7e565908a4194b538353d5dcd6243d7ea15e8e29fa",
+    ".cache/qasper/qasper-train-dev-v0.3.tgz": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a"
+  },
+  "samples": {
+    "chroma": "1e8a4d83c32ba56934ad76193c9ded923de20b7328efa76ad5774eaacec75386",
+    "conditionalqa": "9d2850ad23bd80f7a5732e99749ffda1438473fc2a4bd37ceef205d11a4a13b6",
+    "doc2dial": "b1787b086104e9ede408ceb18ab3235fce29a2d623c57699060408917ec45b66",
+    "nq": "eac272eae0422e64cebbd6a3b1dd1e038436acba6ad8ff915c93ff4f3c523a8f"
+  }
+}

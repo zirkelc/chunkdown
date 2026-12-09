@@ -1,0 +1,4483 @@
+[
+ {
+  "id": "doc2dial-caa2d4ca2a98cc6f57a5628d9e128db9",
+  "fixture": "dmv-about-new-york-state-inspections-3-0",
+  "question": "hi I need to replace the inspection tag",
+  "excerpts": [
+   {
+    "start": 4799,
+    "end": 5100,
+    "text": "You can have your vehicle re - inspected or you can order a replacement sticker using the form Request for Replacement Inspection Sticker PDF [8] VS-118. Complete the form and mail it to the address on the form. Inspection stations electronically send a record of all emissions inspections to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dfe69859eb7ea18e177951165518bee0",
+  "fixture": "dmv-about-new-york-state-inspections-3-0",
+  "question": "Give me some info about how to replace the inspection sticker",
+  "excerpts": [
+   {
+    "start": 4799,
+    "end": 5100,
+    "text": "You can have your vehicle re - inspected or you can order a replacement sticker using the form Request for Replacement Inspection Sticker PDF [8] VS-118. Complete the form and mail it to the address on the form. Inspection stations electronically send a record of all emissions inspections to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c76af36d54451ddd09676713fd889065",
+  "fixture": "dmv-commercial-vehicle-registration-fees-vehicle-use-taxes-and-supplemental-fees-3-0",
+  "question": "Can you please tell me about the county use taxes and the supplemental fees?",
+  "excerpts": [
+   {
+    "start": 710,
+    "end": 1007,
+    "text": "Residents of New York City and several counties in New York must pay a vehicle use tax when they register a commercial vehicle or renew a commercial vehicle registration. The DMV collects the taxes for the city and the counties. Read the table below to determine if you must pay a vehicle use tax."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-47d8822063e3d1b654b289f45d412789",
+  "fixture": "dmv-commercial-vehicle-registration-fees-vehicle-use-taxes-and-supplemental-fees-3-0",
+  "question": "How do the county taxes work? how are they used?",
+  "excerpts": [
+   {
+    "start": 710,
+    "end": 1007,
+    "text": "Residents of New York City and several counties in New York must pay a vehicle use tax when they register a commercial vehicle or renew a commercial vehicle registration. The DMV collects the taxes for the city and the counties. Read the table below to determine if you must pay a vehicle use tax."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9f5633139a815b123df20367a37e9fc4",
+  "fixture": "dmv-dial-in-search-accounts-3-0",
+  "question": "how do i pay dial in search account fees?",
+  "excerpts": [
+   {
+    "start": 1957,
+    "end": 2087,
+    "text": "Paying customers must include a deposit with the application. Your first deposit must be enough to pay for two months of searches."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-be588fec30ffd8149a53615c46970798",
+  "fixture": "dmv-dial-in-search-accounts-3-0",
+  "question": "I need to know how to pay the dial-in search account fees.",
+  "excerpts": [
+   {
+    "start": 1957,
+    "end": 2087,
+    "text": "Paying customers must include a deposit with the application. Your first deposit must be enough to pay for two months of searches."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4370540138a6a16977bf0678833201b7",
+  "fixture": "dmv-driver-license-and-learner-permit-fees-and-refunds-3-0",
+  "question": "what will I have to pay for a learners permit?",
+  "excerpts": [
+   {
+    "start": 48,
+    "end": 271,
+    "text": "The fee for your first New York State driver license or permit, or a new license or permit after a revocation, depends on your age when you apply and where you live. The total fee includes the driver license application fee"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6384f618136a1d9474b30f6e9ce006db",
+  "fixture": "dmv-escort-driver-certification-1-0",
+  "question": "Where do I apply for escort driver certification?",
+  "excerpts": [
+   {
+    "start": 6081,
+    "end": 6148,
+    "text": "You must apply for escort driver certification at a DMV Office [8]."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0c3f12ab07250be789dac77b01d629e7",
+  "fixture": "dmv-exchange-a-ny-state-driver-license-for-a-non-driver-id-card-1-0",
+  "question": "How to Exchange a New York State Driver's License for a Non-Driver Identification Card",
+  "excerpts": [
+   {
+    "start": 66,
+    "end": 236,
+    "text": "You can exchange a New York State driver license or learner permit that is current or that expired within the last 2 years for a New York State non - driver ID card NDID."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8252f061c501ac20e7bf589a07dadd76",
+  "fixture": "dmv-exchange-a-ny-state-driver-license-for-a-non-driver-id-card-1-0",
+  "question": "how Exchange a NY State driver license for a non-driver ID card?",
+  "excerpts": [
+   {
+    "start": 66,
+    "end": 236,
+    "text": "You can exchange a New York State driver license or learner permit that is current or that expired within the last 2 years for a New York State non - driver ID card NDID."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e3b20d8a420739e6edb4affd1efc0ffd",
+  "fixture": "dmv-exchange-a-ny-state-driver-license-for-a-non-driver-id-card-1-0",
+  "question": "how Exchange a NY State driver license for a non-driver ID card?",
+  "excerpts": [
+   {
+    "start": 66,
+    "end": 236,
+    "text": "You can exchange a New York State driver license or learner permit that is current or that expired within the last 2 years for a New York State non - driver ID card NDID."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5df2d91b15c2f2759de75832fde8d48e",
+  "fixture": "dmv-exchange-a-ny-state-driver-license-for-a-non-driver-id-card-1-0",
+  "question": "I need help with exchanging my New York driver license for a non-driver ID card.",
+  "excerpts": [
+   {
+    "start": 66,
+    "end": 236,
+    "text": "You can exchange a New York State driver license or learner permit that is current or that expired within the last 2 years for a New York State non - driver ID card NDID."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-072ed5e3eb9bef4f825ec06e96b64090",
+  "fixture": "dmv-exchange-your-out-of-state-driver-license-1-0",
+  "question": "I want to trade in my license for a New York one",
+  "excerpts": [
+   {
+    "start": 48,
+    "end": 226,
+    "text": "You must exchange your - out - state driver license from another U.S. state or territory, federal district or Canadian province within 30 days of becoming a resident of New York."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8990762bd01472e9dcef99f7a0152b9a",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Hi, I got the news that the New York State DMV started issuing REAL ID licenses, permits, and ID cards on October 30, 2017. How do I get mine?",
+  "excerpts": [
+   {
+    "start": 948,
+    "end": 1084,
+    "text": "You can get a REAL ID at any time , but you will need to go to a DMV Office. You cannot get a REAL ID online, by phone, or through mail."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c115500e0159d5e68ee47400d504cbbe",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Yes I would like info on the cost of augmenting my driver's license.",
+  "excerpts": [
+   {
+    "start": 2870,
+    "end": 2956,
+    "text": "There is no additional cost to get a REAL ID. All normal transaction fees still apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c0e7884ac9c9a33ee06a42c516e4129e",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "how Getting a REAL ID is mandatory but is encouraged?",
+  "excerpts": [
+   {
+    "start": 3241,
+    "end": 3354,
+    "text": "A REAL ID is optional and is not needed for the following : Being licensed to drive Voting or registering to vote"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-87f858b77a9c091d9e2fff489ae2d67d",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "How much does one have to pay for this REAL ID I've been hearing about?",
+  "excerpts": [
+   {
+    "start": 2870,
+    "end": 2956,
+    "text": "There is no additional cost to get a REAL ID. All normal transaction fees still apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f8c1f76e9cbf79b143db7755a0c97fb5",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Please, I need to know the cost for a REAL ID",
+  "excerpts": [
+   {
+    "start": 2870,
+    "end": 2956,
+    "text": "There is no additional cost to get a REAL ID. All normal transaction fees still apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7cc5c5ccbdb8ccd3daf03013c9325a61",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Hello I need information about The New York State DMV began issuing REAL ID licenses, permits and ID cards on October 30, 2017",
+  "excerpts": [
+   {
+    "start": 948,
+    "end": 1084,
+    "text": "You can get a REAL ID at any time , but you will need to go to a DMV Office. You cannot get a REAL ID online, by phone, or through mail."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-523116ebc0473a704f3585c68f675b82",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Hello I need information about whether the New York State DMV began issuing REAL ID licenses, permits and ID cards on October 30, 2017",
+  "excerpts": [
+   {
+    "start": 948,
+    "end": 1084,
+    "text": "You can get a REAL ID at any time , but you will need to go to a DMV Office. You cannot get a REAL ID online, by phone, or through mail."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d540d7e232a7f7ddb29558d353045661",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "I need to get a real ID to travel and want to know if it costs more than a regular ID",
+  "excerpts": [
+   {
+    "start": 2870,
+    "end": 2956,
+    "text": "There is no additional cost to get a REAL ID. All normal transaction fees still apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-50bada9381510985a1c72dc39dc079fb",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "Is it now required by law to have a REAL ID?",
+  "excerpts": [
+   {
+    "start": 3241,
+    "end": 3354,
+    "text": "A REAL ID is optional and is not needed for the following : Being licensed to drive Voting or registering to vote"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8dfbc6bbc436a7c35b02324a0e242f71",
+  "fixture": "dmv-federal-real-id-3-0",
+  "question": "I came here with a few questions a bout getting a REAL ID. It'd be great if you could answer them for me.",
+  "excerpts": [
+   {
+    "start": 3241,
+    "end": 3354,
+    "text": "A REAL ID is optional and is not needed for the following : Being licensed to drive Voting or registering to vote"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e883da1fe2d8dcf4e0767e52927d68c5",
+  "fixture": "dmv-help-finding-enough-proof-of-id-3-0",
+  "question": "I don t have enough proof of name identification to bring to the DMV. What can I do?",
+  "excerpts": [
+   {
+    "start": 445,
+    "end": 578,
+    "text": "You may already have more proof documents than you think , or you may be able to get some proof documents. Here are some suggestions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-80c04f1ba170142df0bd79fafb5f19b3",
+  "fixture": "dmv-help-finding-enough-proof-of-id-3-0",
+  "question": "I don't have the proofs of name identification that I need to bring to DMV.",
+  "excerpts": [
+   {
+    "start": 445,
+    "end": 578,
+    "text": "You may already have more proof documents than you think , or you may be able to get some proof documents. Here are some suggestions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a337340de1b06ef7fb23f6e4b94872b0",
+  "fixture": "dmv-help-finding-enough-proof-of-id-3-0",
+  "question": "What is the procedure if I do not have enough proof of name identification to bring with me to the DMV?",
+  "excerpts": [
+   {
+    "start": 445,
+    "end": 578,
+    "text": "You may already have more proof documents than you think , or you may be able to get some proof documents. Here are some suggestions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4908fcc5e5b619c8b8bbee80d1d2f625",
+  "fixture": "dmv-help-finding-enough-proof-of-id-3-0",
+  "question": "Hello, can you help me? I've been requested some identity proof, but i believe i don't have enough of that, What can i do about it?",
+  "excerpts": [
+   {
+    "start": 445,
+    "end": 578,
+    "text": "You may already have more proof documents than you think , or you may be able to get some proof documents. Here are some suggestions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-52a93ed9da2f743ebae82cefa47f4bf1",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "What items do I need to bring to the DMV office to transfer registration?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a1eb6a57d1d820a04dab10bb2391fc66",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "hi i need i should take to the DMV office",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2fa9c049db523d40661428880d6f2697",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "Hello I need information about how to transfer a vehicle",
+  "excerpts": [
+   {
+    "start": 986,
+    "end": 1035,
+    "text": "See Buy or sell a vehicle transfer ownership [7 ]"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8547e30c1ce7f5038ef1ce1e76434878",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "do I need the title to transfer a registration to another car?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1f3d5cbadac2abe0858a9553ba8ccf1c",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "What should I bring to a DMV office?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-26d98d2bf30b3f6b746073a86e92feca",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "do I need the title to transfer a registration to another car or do you have it on record?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0fc47ca0f574370c5f74fb571101b738",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "What items do I need to bring to the DMV office when transferring a registration to another vehicle?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c0ae559640d1e8fade09eb588def4b9c",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "How can I find out about transferring a vehicle?",
+  "excerpts": [
+   {
+    "start": 986,
+    "end": 1035,
+    "text": "See Buy or sell a vehicle transfer ownership [7 ]"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d24a6382aba217468d9debf80af1fc43",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "What needs to be done when I sell my vehicle?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-09183376ad5319c87d538c0f2481e510",
+  "fixture": "dmv-how-to-transfer-a-registration-to-another-vehicle-3-0",
+  "question": "Do I need to bring the title when I transfer a registration from one car to another car?",
+  "excerpts": [
+   {
+    "start": 163,
+    "end": 207,
+    "text": "original title or other proof of ownership 1"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5d9c00fd94d44e94de97006a347e2b83",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "How do I avoid an insurance lapse?",
+  "excerpts": [
+   {
+    "start": 3084,
+    "end": 3428,
+    "text": "Remember this simple rule: no insurance, no plates! keep the address for your vehicle registration and driver license current with the DMV have liability coverage from a company licensed by the NYS Department of Financial Services and authorized by the NYS DMV out - of - state coverage is never acceptable on any vehicle registered in New York"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-723c0ce5d555d9f7a88c12c98f79c364",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "Hello I need information about What can cause an insurance lapse?",
+  "excerpts": [
+   {
+    "start": 349,
+    "end": 574,
+    "text": "Any amount of time that your vehicle is registered but not insured can cause a lapse in your insurance coverage. An insurance lapse can occur between the date your insurance is cancelled and the date your new insurance begins"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a4c27bfdbf1a9af7104ce1eb0bcbddae",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "What is an insurance lapse in New York State?",
+  "excerpts": [
+   {
+    "start": 49,
+    "end": 184,
+    "text": "An insurance lapse means that there is no liability insurance coverage for a vehicle registered in New York State for a period of time."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9b9ab00f2681da2eb51c5ad2c37e2dc5",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "Good afternoon. Need some information about avoiding an insurance lapse.",
+  "excerpts": [
+   {
+    "start": 3084,
+    "end": 3428,
+    "text": "Remember this simple rule: no insurance, no plates! keep the address for your vehicle registration and driver license current with the DMV have liability coverage from a company licensed by the NYS Department of Financial Services and authorized by the NYS DMV out - of - state coverage is never acceptable on any vehicle registered in New York"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f75bbbdf4ff2013b1966ee84c7afc5de",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "How is it possible to avoid an lapse in insurance?",
+  "excerpts": [
+   {
+    "start": 3084,
+    "end": 3428,
+    "text": "Remember this simple rule: no insurance, no plates! keep the address for your vehicle registration and driver license current with the DMV have liability coverage from a company licensed by the NYS Department of Financial Services and authorized by the NYS DMV out - of - state coverage is never acceptable on any vehicle registered in New York"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3d676824006adf83afc5828240e88daf",
+  "fixture": "dmv-insurance-lapses-3-0",
+  "question": "Hi good morning, I'm having some insurance lapsing, Can you help me on that?",
+  "excerpts": [
+   {
+    "start": 3084,
+    "end": 3428,
+    "text": "Remember this simple rule: no insurance, no plates! keep the address for your vehicle registration and driver license current with the DMV have liability coverage from a company licensed by the NYS Department of Financial Services and authorized by the NYS DMV out - of - state coverage is never acceptable on any vehicle registered in New York"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a59386f175d1e40ac86caadd392dcf73",
+  "fixture": "dmv-know-your-rights-in-auto-repair-3-0",
+  "question": "I have a problem with the repairs made on my vehicle at the auto repair shop.",
+  "excerpts": [
+   {
+    "start": 3870,
+    "end": 4038,
+    "text": "First , attempt to resolve the issue with the management of the business. Keep a written record of all contacts with management in addition to details about the repair."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4b6d3093e00fd5274167ecd9d45c151c",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "Hello. My vehicle license plates are lost, stolen, or destroyed. What I can do?",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f3bb7d91b64372917f9731bdfddff051",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "How can I get new plates?",
+  "excerpts": [
+   {
+    "start": 1367,
+    "end": 1448,
+    "text": "You may request a new set of plates at a DMV office. Bring these items with you :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cc3a0ee1ef95aa5ed63e74f654269e53",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "Hello, I need help. The license plates of my vehicle were stolen. What can I do?",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-16175b635a252b68f4dd552698e9e31a",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "Hello I need information about How can I get new plates?",
+  "excerpts": [
+   {
+    "start": 1367,
+    "end": 1448,
+    "text": "You may request a new set of plates at a DMV office. Bring these items with you :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-414ecc05f580e4828fbacaf9d32a52fd",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "I need info about a problem with my stolen plates",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6e4c4b8e2ef51e5e27ac832f67ec05ea",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "What should I do if the plates from my car were stolen?",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6830602fa57dcf258844c79df8dff7d4",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "Can you walk me through the procedure for requesting new plates?",
+  "excerpts": [
+   {
+    "start": 1367,
+    "end": 1448,
+    "text": "You may request a new set of plates at a DMV office. Bring these items with you :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-881b658df2c763b66fdc76eddd7803ba",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "Can you please tell me how I can get new plates?",
+  "excerpts": [
+   {
+    "start": 1367,
+    "end": 1448,
+    "text": "You may request a new set of plates at a DMV office. Bring these items with you :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-62d721f3440bdf296ea704421b953a0a",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "My plates have been stolen. Can you please tell me what steps to take? I'm very concerned and don't know what to do.",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-50cef3d6f133e8988f1f3b9984f98be1",
+  "fixture": "dmv-lost-stolen-or-destroyed-plates-3-0",
+  "question": "I had an accident in which the plate on my van was completely destroyed. Can you help me figure out what to do?",
+  "excerpts": [
+   {
+    "start": 68,
+    "end": 123,
+    "text": "You must surrender the vehicle registration to the DMV."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1c04ff155c14162cd4bc95a9362de3ac",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "Hello, I would like to know what does \"TEMPORARY VISITOR\" mean?",
+  "excerpts": [
+   {
+    "start": 1033,
+    "end": 1267,
+    "text": "A Temporary Visitor is defined as anyone who is not immigrating to or not residing living in the United States. These visitors have US Department of Homeland Security DHS documentation that supports their legal status in this country."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-af261bab358c4713e8973222e20c1c81",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "If I have a driver license from another country and I have a NY State learner permit, can I drive without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 2503,
+    "end": 2686,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e3425cb157334260b3bd4de94983f887",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "What does 'TEMPORARY VISITOR' mean?",
+  "excerpts": [
+   {
+    "start": 1033,
+    "end": 1267,
+    "text": "A Temporary Visitor is defined as anyone who is not immigrating to or not residing living in the United States. These visitors have US Department of Homeland Security DHS documentation that supports their legal status in this country."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5e581647369af82487b785ae35416a25",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "What is a TEMPORARY VISITOR",
+  "excerpts": [
+   {
+    "start": 1033,
+    "end": 1267,
+    "text": "A Temporary Visitor is defined as anyone who is not immigrating to or not residing living in the United States. These visitors have US Department of Homeland Security DHS documentation that supports their legal status in this country."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8d816b5204a19ae320ad8ecaee124b10",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "If I have a driver license from another country and I have a NY State learner's permit, can I drive without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 2503,
+    "end": 2686,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6ca24debeeed39e9aef5a17d20236efc",
+  "fixture": "dmv-moving-to-ny-3-0",
+  "question": "Please, tell me a bout the meaning of 'TEMPORARY VISITOR'",
+  "excerpts": [
+   {
+    "start": 1033,
+    "end": 1267,
+    "text": "A Temporary Visitor is defined as anyone who is not immigrating to or not residing living in the United States. These visitors have US Department of Homeland Security DHS documentation that supports their legal status in this country."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-34d4d09ee67d541aca5b10e16073f6ea",
+  "fixture": "dmv-mydmv-account-terms-of-service-1-0",
+  "question": "Is there a listing of the TOS for a MyDMV account?",
+  "excerpts": [
+   {
+    "start": 37,
+    "end": 49,
+    "text": "INTRODUCTION"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-060bb53cbcd94060ea4adf313756d335",
+  "fixture": "dmv-ny-state-adventure-license-faqs-3-0",
+  "question": "Is there an additional fee to have icons added to my DMV photo document?",
+  "excerpts": [
+   {
+    "start": 2663,
+    "end": 2769,
+    "text": "There are no additional fees if you request the icons be added at the time of your photo document renewal."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-27792b3995d3965961055a569a5aede1",
+  "fixture": "dmv-new-york-state-insurance-requirements-3-0",
+  "question": "I'm enquiring about out of state insurance docs",
+  "excerpts": [
+   {
+    "start": 3120,
+    "end": 3197,
+    "text": "We will never accept out - of - state vehicle insurance coverage of any type."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-10db331606ecf90e67a808d8fb7e411a",
+  "fixture": "dmv-new-york-state-insurance-requirements-3-0",
+  "question": "Do I need insurance to register my vehicle?",
+  "excerpts": [
+   {
+    "start": 1700,
+    "end": 1781,
+    "text": "Yes. The DMV requires auto liability insurance to register a vehicle in New York."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e5533fd78efdf1ebb666455dc19eb012",
+  "fixture": "dmv-pay-suspension-termination-fee-1-0",
+  "question": "What is a suspension termination fee?",
+  "excerpts": [
+   {
+    "start": 37,
+    "end": 191,
+    "text": "A suspension means your driver license or privilege to drive is taken away for a period of time before it is returned. There are two types of suspensions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9b2d9d43375491f9bb014f0f39673a16",
+  "fixture": "dmv-prepare-for-your-road-test-3-0",
+  "question": "What can I do to prepare for my road test?",
+  "excerpts": [
+   {
+    "start": 1672,
+    "end": 1821,
+    "text": "Your Pre - licensing Course Certificate is valid for one year from the date it is issued. A Student Certificate of Completion is valid for two years."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-93aadf11feb6bb1fc54a55a3eecb5cf2",
+  "fixture": "dmv-prepare-for-your-road-test-3-0",
+  "question": "What do I need to do before my road test",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 171,
+    "text": "Once you have a learner permit , you must obey the learner permit restrictions [1] on where and when you may drive [1 ]"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ce79a72591524ec770ce21f99f92ac7b",
+  "fixture": "dmv-refunds-and-transfer-credits-for-surrendered-plates-3-0",
+  "question": "Hi How are you today? I was wondering how the refund amount is determined?",
+  "excerpts": [
+   {
+    "start": 647,
+    "end": 711,
+    "text": "Here is an example to show how your refund amount is determined."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3bee48d7fc015432db1eebf78dc8bb52",
+  "fixture": "dmv-renew-non-driver-id-card-1-0",
+  "question": "Yeah, um, i'm looking for some help with a non-driver ID renewal.",
+  "excerpts": [
+   {
+    "start": 31,
+    "end": 112,
+    "text": "You can renew 1 year before and up to 2 years after your non - driver ID expires."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3a8b0307c3889e2c51b3ea3a6954bce7",
+  "fixture": "dmv-replace-license-or-permit-1-0",
+  "question": "Dp I need a new eye exam to replace my license?",
+  "excerpts": [
+   {
+    "start": 3449,
+    "end": 3508,
+    "text": "You do not need an eye exam when you replace your document."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-375ce9db7788fbf4b5cd1786c9169fea",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "Hi, I would like to know if I have a driver's license from another country and I have a New York State learner's permit, can I drive without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2fab9d4dfaa92281921287f6e5aeafca",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "If I have a driver license from another country and I have a NY State learner permit, can I drive without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e7e49e6b2fce71d19e286bf86807aee0",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "Hi, I have a question. If I have a driver's license from another country and I have a New York State learner's permit, can I drive without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e68a76105466f5d7c54a88d4427de19d",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "do I need someone else in the car if I have a Mexican license and a NY learners permit?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0d004e0aba548a1fbf0f7620ef608fe5",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "Can I drive without a supervising driver if I have a driver license from another country and have a NY State learner permit?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7998f55ae98200142ab866334148bf8e",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "Hello there. I have a driver license from another country and a learner permit in NY. I wanted to know if I'm allowed to drive in NY, among other questions.",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f3dfc02c84bbadf130a2c2ab006c9344",
+  "fixture": "dmv-resources-for-non-us-citizens-3-0",
+  "question": "Hello there. I happen to own an Chinese driver license. Can you tell me if I can  use it to drive in NY without a supervising driver?",
+  "excerpts": [
+   {
+    "start": 3121,
+    "end": 3304,
+    "text": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f99a36c314571dccd76c64aeb834f7f7",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "Hello, I received a letter stating that my insurance has expired. What I can do?",
+  "excerpts": [
+   {
+    "start": 1259,
+    "end": 1414,
+    "text": "The letter means your insurance company notified the DMV that your insurance coverage ended, and that no other company notified the DMV about new coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1ce115e80931303c840d3e2d4fb470f2",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "Hello I need information about How do I respond to the letter or request?",
+  "excerpts": [
+   {
+    "start": 662,
+    "end": 758,
+    "text": "Your response must either prove that you have insurance coverage prove that you sold the vehicle"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e6b627582fc81a9e6c8312c7f9cd14ef",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "I received a Letter that states my license is suspended. What can I do?",
+  "excerpts": [
+   {
+    "start": 1796,
+    "end": 1951,
+    "text": "The letter means your insurance company notified the DMV that your insurance coverage ended, and that no other company notified the DMV about new coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2f05a8c31b00c1db9cfdfd4b8c05d92a",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "I received a Letter that states my insurance lapsed. What can I do?",
+  "excerpts": [
+   {
+    "start": 1259,
+    "end": 1414,
+    "text": "The letter means your insurance company notified the DMV that your insurance coverage ended, and that no other company notified the DMV about new coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-05a65d539c40a37a9312b36ffa160507",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "How do I respond to the letter or order?",
+  "excerpts": [
+   {
+    "start": 662,
+    "end": 758,
+    "text": "Your response must either prove that you have insurance coverage prove that you sold the vehicle"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e07fd5a1725ffd8d9d9be8c871d8fbed",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "Hello I received a 'letter' or 'order' from DMV insurance. What I can do?",
+  "excerpts": [
+   {
+    "start": 76,
+    "end": 195,
+    "text": "Read the letter or order see a sample [1] carefully, answer it quickly, and contact your insurance company immediately."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7e14421a477a702dc9b7a42414a8fd16",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "Hey, i need some guidance with certain letter i received some days ago about insurance, Could you help me out?",
+  "excerpts": [
+   {
+    "start": 1259,
+    "end": 1414,
+    "text": "The letter means your insurance company notified the DMV that your insurance coverage ended, and that no other company notified the DMV about new coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-003d4710e450b70dd4e679e3949f2671",
+  "fixture": "dmv-respond-to-dmv-insurance-letters-and-orders-3-0",
+  "question": "I got an insurance letter from you guys so I am here for help",
+  "excerpts": [
+   {
+    "start": 76,
+    "end": 195,
+    "text": "Read the letter or order see a sample [1] carefully, answer it quickly, and contact your insurance company immediately."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cd0cfb77675741b68ed4086445228e92",
+  "fixture": "dmv-schedule-and-take-a-road-test-1-0",
+  "question": "What follows after passing the test?",
+  "excerpts": [
+   {
+    "start": 3042,
+    "end": 3250,
+    "text": "our license examiner will give you an interim license that allows you to drive. Keep the interim license with your photo learner permit you will receive your photo driver license in the mail, in about 2 weeks"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-80774a109b7e6e69776d73976c3cffc5",
+  "fixture": "dmv-the-graduated-license-law-and-restrictions-for-drivers-under-18-1-0",
+  "question": "I have questions about the driving restrictions for people under 18.",
+  "excerpts": [
+   {
+    "start": 70,
+    "end": 330,
+    "text": "In addition to the learner permit restrictions that apply to everyone [2], the Graduated License Law places restrictions on drivers under 18 years of age who have a junior learner permit or junior driver license Class DJ, MJ or DJMJ. The restrictions depend on"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dea7174409afbfe0af0ace21e7f318ae",
+  "fixture": "dmv-top-5-dmv-mistakes-and-how-to-avoid-them-3-0",
+  "question": "My insurance ended so what should i do",
+  "excerpts": [
+   {
+    "start": 1802,
+    "end": 2070,
+    "text": "Because we all pay indirectly for crashes involving uninsured motorists , New York State requires every motorist to maintain auto insurance every single day a vehicle is registered. DMV works with insurance companies to electronically monitor your insurance coverage ,"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-83d090a234b905fa4f0cb8ed8f0b5535",
+  "fixture": "dmv-top-5-dmv-mistakes-and-how-to-avoid-them-3-0",
+  "question": "I need to change my address.",
+  "excerpts": [
+   {
+    "start": 334,
+    "end": 567,
+    "text": "By statute , you must report a change of address to DMV within ten days of moving. That is the case for the address associated with your license, as well as all the addresses associated with each registered vehicle, which may differ."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e8e7ac1b799ac6a132bd803307d4b707",
+  "fixture": "ssa-appeal-a-decision-social-security-administration-2-0",
+  "question": "How do you Check the Status of Your Reconsideration",
+  "excerpts": [
+   {
+    "start": 1815,
+    "end": 2078,
+    "text": "Whether you applied online, by phone, or in an office , you can check the status of your disability and SSI Reconsideration using your personal my Social Security account. A my Social Security account is an easy, convenient, and secure way to do business with us."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-386b9ab9d08e5166377f9854763b16f9",
+  "fixture": "ssa-apply-for-a-child-under-age-18-disability-benefits-ssa-2-0",
+  "question": "Hello, I would like to know how to apply for a disability benefits for a minor",
+  "excerpts": [
+   {
+    "start": 489,
+    "end": 715,
+    "text": "REVIEW the Child Disability Starter Kit. This kit answers common questions about applying for Supplemental Security Income SSI benefits for children, and includes a worksheet that will help you gather the information you need."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4a856ad6df4f53edcd00f1aaa7cffdbc",
+  "fixture": "ssa-apply-for-a-child-under-age-18-disability-benefits-ssa-2-0",
+  "question": "I could use some guidance on how to apply for a disabled child.",
+  "excerpts": [
+   {
+    "start": 489,
+    "end": 715,
+    "text": "REVIEW the Child Disability Starter Kit. This kit answers common questions about applying for Supplemental Security Income SSI benefits for children, and includes a worksheet that will help you gather the information you need."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-247f23e580bce66d852b143a622f29d7",
+  "fixture": "ssa-apply-for-retirement-benefits-ssa-1-0",
+  "question": "How to apply for retirement benefits with the local office",
+  "excerpts": [
+   {
+    "start": 7528,
+    "end": 7589,
+    "text": "You can do most of your business with Social Security online."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0f20051cca23859b571386e82fff9ac8",
+  "fixture": "ssa-apply-for-retirement-benefits-ssa-1-0",
+  "question": "I was wondering where I can find information for my application. I want to apply for retirement benefits.",
+  "excerpts": [
+   {
+    "start": 2936,
+    "end": 3007,
+    "text": "be ready to provide your Social Security number and information about :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6f1c78b64bc8afe71b10068619a6f969",
+  "fixture": "ssa-benefits-planner-social-security-administration-2-0",
+  "question": "Could you please give me some information about survivors' benefits?",
+  "excerpts": [
+   {
+    "start": 1872,
+    "end": 1908,
+    "text": "Use our Survivors Planner to learn :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a5e2d6f1c241e327ab1fbcc697dabc15",
+  "fixture": "ssa-benefits-planner-social-security-credits-and-benefit-eligibility-ssa-1-0",
+  "question": "I'm looking for info about social security credits.",
+  "excerpts": [
+   {
+    "start": 27,
+    "end": 195,
+    "text": "You must earn at least 40 Social Security credits to qualify for Social Security benefits. You earn Social Security credits when you work and pay Social Security taxes."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-568f493a22c9366405aa35bf0680b5ca",
+  "fixture": "ssa-benefits-planner-social-security-credits-and-benefit-eligibility-ssa-1-0",
+  "question": "Hello, I would like to obtain information about Social Security Credits",
+  "excerpts": [
+   {
+    "start": 27,
+    "end": 195,
+    "text": "You must earn at least 40 Social Security credits to qualify for Social Security benefits. You earn Social Security credits when you work and pay Social Security taxes."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d3d0da70b19d88ac7215e2ee02909f81",
+  "fixture": "ssa-benefits-planner-social-security-credits-and-benefit-eligibility-ssa-2-0",
+  "question": "it's not my case Social Security Credits",
+  "excerpts": [
+   {
+    "start": 27,
+    "end": 195,
+    "text": "You must earn at least 40 Social Security credits to qualify for Social Security benefits. You earn Social Security credits when you work and pay Social Security taxes."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-699164d3713b52c8403577ff50b7b874",
+  "fixture": "ssa-benefits-planner-social-security-credits-and-benefit-eligibility-ssa-2-0",
+  "question": "Hello, I would like to obtain information about Social Security Credits",
+  "excerpts": [
+   {
+    "start": 27,
+    "end": 195,
+    "text": "You must earn at least 40 Social Security credits to qualify for Social Security benefits. You earn Social Security credits when you work and pay Social Security taxes."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c5916a8bf0f63a41cb5d4ce31644c6c3",
+  "fixture": "ssa-benefits-planner-disability-approval-process-social-security-administration-2-0",
+  "question": "How much will I receive for disablilty",
+  "excerpts": [
+   {
+    "start": 562,
+    "end": 678,
+    "text": "The amount of your monthly disability benefit is based on your lifetime average earnings covered by Social Security."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-db43edca626871c4eda7e6c5b2bae7d6",
+  "fixture": "ssa-benefits-planner-disability-how-you-apply-social-security-administration-1-0",
+  "question": "How do I apply for disability benefits?",
+  "excerpts": [
+   {
+    "start": 48,
+    "end": 120,
+    "text": "You should apply for disability benefits as soon as you become disabled."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2278013a80847dedecfc48d80391fb36",
+  "fixture": "ssa-benefits-planner-disability-how-you-qualify-social-security-administration-2-0",
+  "question": "how do I qualify for social security?",
+  "excerpts": [
+   {
+    "start": 807,
+    "end": 971,
+    "text": "In addition to meeting our definition of disability , you must have worked long enough and recently enough under Social Security to qualify for disability benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9a7a8861df0e41feb34afe074c4ca8a5",
+  "fixture": "ssa-benefits-planner-disability-social-security-administration-1-0",
+  "question": "Hi, good morning. I'm looking to do some benefits planning on disability. Can you help me with that?",
+  "excerpts": [
+   {
+    "start": 32,
+    "end": 234,
+    "text": "Disability is a subject you may read about in the newspaper, but not think of as something that might actually happen to you. But your chances of becoming disabled are probably greater than you realize."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ee2740ae0130da96bb4529ee098e3be9",
+  "fixture": "ssa-benefits-planner-retirement-applying-for-medicare-only-social-security-administration-2-0",
+  "question": "What if I plan to continue working after taking benefits?",
+  "excerpts": [
+   {
+    "start": 1776,
+    "end": 1862,
+    "text": "Even if you plan to continue working , you may still be able to receive some benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e52728bb0ba6b83ce3f7097e8ecce022",
+  "fixture": "ssa-benefits-planner-retirement-applying-for-medicare-only-social-security-administration-2-0",
+  "question": "I want info about what happens to my benefits if I want to keep working",
+  "excerpts": [
+   {
+    "start": 1776,
+    "end": 1862,
+    "text": "Even if you plan to continue working , you may still be able to receive some benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1d26c96e113baf84f7fa410a4d574cd3",
+  "fixture": "ssa-benefits-planner-retirement-applying-for-medicare-only-social-security-administration-2-0",
+  "question": "I need to find out about medicare health insurance coverage",
+  "excerpts": [
+   {
+    "start": 2288,
+    "end": 2494,
+    "text": "Medicare is our country's health insurance program for people age 65 or older. The program helpswith the cost of health care , but it does not cover all medical expenses or the cost of mostlong - term care."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-53014dd719ea72921a9bc31b0eac0ada",
+  "fixture": "ssa-benefits-planner-retirement-applying-for-medicare-only-social-security-administration-2-0",
+  "question": "Is there life time benefits?",
+  "excerpts": [
+   {
+    "start": 519,
+    "end": 704,
+    "text": "You can start your retirement benefit at any point from age 62 up until age 70. Your benefit amountwill be higher the longer you delay starting it. This adjustment is usually permanent."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-70f25b17793b45569060c1099b914d6d",
+  "fixture": "ssa-benefits-planner-retirement-applying-for-medicare-only-social-security-administration-2-0",
+  "question": "Hi, i'm receiving benefits, but i wanted to know if there is a chance i keep them now i'm looking to continue working.",
+  "excerpts": [
+   {
+    "start": 1776,
+    "end": 1862,
+    "text": "Even if you plan to continue working , you may still be able to receive some benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e20d3753acc9a37df1bebedc4abe1982",
+  "fixture": "ssa-benefits-planner-retirement-benefits-by-year-of-birth-social-security-administration-2-0",
+  "question": "what if you retire early?",
+  "excerpts": [
+   {
+    "start": 328,
+    "end": 404,
+    "text": "You can retire at any time between age 62 and full retirement age. However ,"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c783193dc091b36496eb625cc36bd2c0",
+  "fixture": "ssa-benefits-planner-retirement-benefits-for-your-spouse-social-security-administration-1-0",
+  "question": "How do I apply for Social Security Retirement?",
+  "excerpts": [
+   {
+    "start": 2965,
+    "end": 2980,
+    "text": "You can apply :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-034eba5948ab200593cec64f6c6c5e22",
+  "fixture": "ssa-benefits-planner-retirement-benefits-for-your-spouse-social-security-administration-1-0",
+  "question": "Regarding retirement benefits, how do I apply?",
+  "excerpts": [
+   {
+    "start": 2965,
+    "end": 2980,
+    "text": "You can apply :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9efb02b83ed82f2b53252f82b0af1778",
+  "fixture": "ssa-benefits-planner-retirement-benefits-for-your-spouse-social-security-administration-2-0",
+  "question": "What are the next steps if I do not qualify for benefits on someone else's record?",
+  "excerpts": [
+   {
+    "start": 3745,
+    "end": 3880,
+    "text": "Even if you do not qualify for benefits on someone else's record , some members of your family may qualify for benefits on your record."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2d0c786c044cd0120452b1295d3de94f",
+  "fixture": "ssa-benefits-planner-retirement-getting-benefits-while-working-social-security-administration-2-0",
+  "question": "hello I have some questions",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 114,
+    "text": "You can work while you receive Social Security retirement or survivors benefits."
+   },
+   {
+    "start": 129,
+    "end": 182,
+    "text": "it could mean a higher benefit for you in the future."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-edc9f5f53ca26f71f7294535488925f6",
+  "fixture": "ssa-benefits-planner-retirement-getting-benefits-while-working-social-security-administration-2-0",
+  "question": "Can I get benefits while I am working?",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 114,
+    "text": "You can work while you receive Social Security retirement or survivors benefits."
+   },
+   {
+    "start": 129,
+    "end": 182,
+    "text": "it could mean a higher benefit for you in the future."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-40fb5d569295b204cc5fc0016c71aea0",
+  "fixture": "ssa-benefits-planner-retirement-getting-benefits-while-working-social-security-administration-2-0",
+  "question": "Can I get benefits while working?",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 114,
+    "text": "You can work while you receive Social Security retirement or survivors benefits."
+   },
+   {
+    "start": 129,
+    "end": 182,
+    "text": "it could mean a higher benefit for you in the future."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-898658f9ea74e3736171caaf0d9b3770",
+  "fixture": "ssa-benefits-planner-retirement-getting-benefits-while-working-social-security-administration-2-0",
+  "question": "Is it possible to work while receiving benefits?",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 114,
+    "text": "You can work while you receive Social Security retirement or survivors benefits."
+   },
+   {
+    "start": 129,
+    "end": 182,
+    "text": "it could mean a higher benefit for you in the future."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fc30e7cb03c6d669a778e07bbe3c5aca",
+  "fixture": "ssa-benefits-planner-retirement-getting-benefits-while-working-social-security-administration-2-0",
+  "question": "Can I get benefits while working",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 114,
+    "text": "You can work while you receive Social Security retirement or survivors benefits."
+   },
+   {
+    "start": 129,
+    "end": 182,
+    "text": "it could mean a higher benefit for you in the future."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-50b28aeda7cf80e1959ac907127bb5d9",
+  "fixture": "ssa-benefits-planner-retirement-medicare-premiums-ssa-1-0",
+  "question": "what can you tell me about Medicare Premiums: Rules For Higher-Income Beneficiaries",
+  "excerpts": [
+   {
+    "start": 60,
+    "end": 290,
+    "text": "The law requires an adjustment to your monthly Medicare Part B medical insurance and Medicare prescription drug coverage premiums. This affects less than five percent of people with Medicare. Most people don t pay higher premiums."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4d5350dc20418f7f89900dfa1a61b0cd",
+  "fixture": "ssa-benefits-planner-retirement-medicare-premiums-ssa-1-0",
+  "question": "Hello, I have some questions about Medicare premiums.",
+  "excerpts": [
+   {
+    "start": 60,
+    "end": 290,
+    "text": "The law requires an adjustment to your monthly Medicare Part B medical insurance and Medicare prescription drug coverage premiums. This affects less than five percent of people with Medicare. Most people don t pay higher premiums."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fd2aab8d7ff4e0f04ca343879df5df1b",
+  "fixture": "ssa-benefits-planner-retirement-you-can-apply-for-retirement-benefits-or-medicare-social-security-administration-2-0",
+  "question": "how do I apply?",
+  "excerpts": [
+   {
+    "start": 1152,
+    "end": 1329,
+    "text": "Please be ready to supply the information we need to approve your application for these benefits : You Need To Apply For Retirement Benefits Or Medicare - Form SSA-1 Information"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e6e7406882ff44ee12c2c9f5d638af42",
+  "fixture": "ssa-benefits-planner-retirement-you-can-apply-for-retirement-benefits-or-medicare-social-security-administration-2-0",
+  "question": "Where can I apply for it at?",
+  "excerpts": [
+   {
+    "start": 1152,
+    "end": 1329,
+    "text": "Please be ready to supply the information we need to approve your application for these benefits : You Need To Apply For Retirement Benefits Or Medicare - Form SSA-1 Information"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c5100b3600b7edf99222e926f28d83f9",
+  "fixture": "ssa-disability-benefits-social-security-administration-1-0",
+  "question": "Hi there. I would like to get some information related on disability benefits.",
+  "excerpts": [
+   {
+    "start": 23,
+    "end": 54,
+    "text": "Learn about Disability Benefits"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-85dd437aca5f55d7dc2b718f6562fd01",
+  "fixture": "ssa-disability-benefits-social-security-administration-1-0",
+  "question": "I would like to have information on social disability benefits management",
+  "excerpts": [
+   {
+    "start": 23,
+    "end": 54,
+    "text": "Learn about Disability Benefits"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-abf615ab8b65dd9c4a4062ffbc32b26e",
+  "fixture": "ssa-disability-benefits-social-security-administration-2-0",
+  "question": "I need to know if I can apply for adult disability benefits online.",
+  "excerpts": [
+   {
+    "start": 873,
+    "end": 949,
+    "text": "You can use the online application to apply for disability benefits if you :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-def812c3e3bce119493f578f10b61d3d",
+  "fixture": "ssa-explore-the-benefits-you-may-be-due-2-0",
+  "question": "I need to know if my family members are eligible for increased benefits",
+  "excerpts": [
+   {
+    "start": 71,
+    "end": 165,
+    "text": "Our mission is to deliver Social Security services that meet the changing needs of the public."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1ed8686a638b3b04a366613a166c270b",
+  "fixture": "ssa-how-to-apply-for-social-security-disability-benefits-1-0",
+  "question": "Hello, I'm here to learn more about how you determine if a person is disabled.",
+  "excerpts": [
+   {
+    "start": 36,
+    "end": 51,
+    "text": "Disability Home"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a47b6e464742468a75d043ab055a76aa",
+  "fixture": "ssa-learn-about-retirement-benefits-ssa-1-0",
+  "question": "hi can you help me with retirement planning",
+  "excerpts": [
+   {
+    "start": 1778,
+    "end": 1904,
+    "text": "Planning is the key to creating your best retirement. You ll need to plan and save for years to achieve your retirement goals."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0c6d43fcbf5c10e1b005fe741fea7aba",
+  "fixture": "ssa-learn-about-retirement-benefits-ssa-1-0",
+  "question": "What is Retirement Planning like?",
+  "excerpts": [
+   {
+    "start": 1778,
+    "end": 1904,
+    "text": "Planning is the key to creating your best retirement. You ll need to plan and save for years to achieve your retirement goals."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5c56dd3c0b958f0f1cc841a3aa4a8742",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-10-0",
+  "question": "Hello. I understand I need original documents, but which ones?",
+  "excerpts": [
+   {
+    "start": 335,
+    "end": 346,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-73ce49ed6d69e1dd41dcd3c07b1d0c92",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-11-0",
+  "question": "Please tell me the documents needed to get a Social Security card for a foreign-born adopted child.",
+  "excerpts": [
+   {
+    "start": 860,
+    "end": 871,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3b19c763b9f4b391b42b295b346e053d",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-11-0",
+  "question": "hello, hope you are well. How do I get an original card for a foreign Born Us citizen?",
+  "excerpts": [
+   {
+    "start": 63,
+    "end": 74,
+    "text": "Information"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2804a80712ec3a30090d7ffbae4c1d7e",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-12-0",
+  "question": "Good morning. I'm parent of a foreign born U.S citizen child and need to get her a SSN card, could you tell me about it?",
+  "excerpts": [
+   {
+    "start": 351,
+    "end": 362,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8bcf8fec873c888f90a533c496724e9e",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-14-0",
+  "question": "What kind of documents are required to get a card?",
+  "excerpts": [
+   {
+    "start": 1233,
+    "end": 1244,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cb184a79e1bea2b284498801dfa4e32e",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-15-0",
+  "question": "I need a replacement card for a foreign born Us adult",
+  "excerpts": [
+   {
+    "start": 59,
+    "end": 188,
+    "text": "You can replace your Social Security card for free if it is lost or stolen. However , you may not need to get a replacement card."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-406513907fc954697aeaf845870c8f57",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-16-0",
+  "question": "I need help with replacement card for a noncitizen adult.",
+  "excerpts": [
+   {
+    "start": 43,
+    "end": 229,
+    "text": "You can replace your Social Security card for free if it is lost or stolen. However , you may not need to get a replacement card, knowing your Social Security number is what's important."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3fd0a1f72c923cdadbf6a8475d2779a8",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-18-0",
+  "question": "Hello I need information about What original documents do I need to get a Social Security Card?",
+  "excerpts": [
+   {
+    "start": 800,
+    "end": 811,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c995bb41dc21375fc5600e2592412128",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-19-0",
+  "question": "Could you please help me? I need to find out how to get an replacement card for a non citizen child that I have in my care.",
+  "excerpts": [
+   {
+    "start": 43,
+    "end": 279,
+    "text": "You can replace your child's Social Security card for free if it is lost or stolen. You are limited to three replacement cards in a year and 10 during a lifetime. Legal name changes and other exceptions do not count toward these limits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a4b65e193664971f71f416c4bee27035",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-20-0",
+  "question": "Hi, how you doing. Look, i'm looking for information about what original documents do i need related to replacing a SSN card for a child, please?",
+  "excerpts": [
+   {
+    "start": 798,
+    "end": 809,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9cfead4c0da5f664703631ae06fa3520",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-4-0",
+  "question": "What documents do I need to get a corrected Social Security Card?",
+  "excerpts": [
+   {
+    "start": 834,
+    "end": 845,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-06289cf0b8e8aa840e3fead08876c2e0",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-8-0",
+  "question": "Will I need specific documents to get a card?",
+  "excerpts": [
+   {
+    "start": 351,
+    "end": 362,
+    "text": "Citizenship"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a2f8dc19c79a5926e75cc2ce3f8b56ed",
+  "fixture": "ssa-learn-what-documents-you-will-need-to-get-a-social-security-card-social-security-administration-9-0",
+  "question": "It's my first time trying to get a social security card. I'm a noncitizen adult.",
+  "excerpts": [
+   {
+    "start": 644,
+    "end": 662,
+    "text": "Immigration Status"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e00cf70da5905f9cd93ce847fb7dd865",
+  "fixture": "ssa-manage-your-retirement-benefits-ssa-1-0",
+  "question": "how Keep my Information Secure",
+  "excerpts": [
+   {
+    "start": 4080,
+    "end": 4336,
+    "text": "Identity theft affects millions of people each year and can cause serious financial and identity - related problems. Protect yourself by securing your personal information, taking the time to understand the threat of identity theft, and exercising caution."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-68cfebd48e9648cf138535d374e6a5d5",
+  "fixture": "ssa-manage-your-retirement-benefits-ssa-1-0",
+  "question": "I was wondering if you have some resources about retirement benefits. I'm looking for some answers.",
+  "excerpts": [
+   {
+    "start": 3268,
+    "end": 3366,
+    "text": "There are many time - saving options available to you. Here are our most popular online services :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-eb511696ee1f0d3d9e215d917c05c237",
+  "fixture": "ssa-retirement-benefits-social-security-administration-2-0",
+  "question": "Hello I need information about What happens after I apply for retirement benefits?",
+  "excerpts": [
+   {
+    "start": 7363,
+    "end": 7414,
+    "text": "Once we receive your application , we'll review it."
+   },
+   {
+    "start": 7434,
+    "end": 7518,
+    "text": "we will contact you if we need more information or if we need to see your documents."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7d54f555360efc9534c308bcc12d983a",
+  "fixture": "ssa-retirement-estimator-social-security-administration-2-0",
+  "question": "Hello, i want to know which person can use the retirement estimator?",
+  "excerpts": [
+   {
+    "start": 1027,
+    "end": 1163,
+    "text": "You can use the Retirement Estimator if : You have enough Social Security credits at this time to qualify for benefits and You are not :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2daed75b45dfe029af343a697e81c704",
+  "fixture": "ssa-retirement-estimator-social-security-administration-2-0",
+  "question": "Can I use the Retirement Estimator?",
+  "excerpts": [
+   {
+    "start": 1027,
+    "end": 1163,
+    "text": "You can use the Retirement Estimator if : You have enough Social Security credits at this time to qualify for benefits and You are not :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2a5b1332df940f6964113ef327fca024",
+  "fixture": "ssa-retirement-estimator-social-security-administration-2-0",
+  "question": "Am I eligible to use the Retirement Calculator?",
+  "excerpts": [
+   {
+    "start": 1027,
+    "end": 1163,
+    "text": "You can use the Retirement Estimator if : You have enough Social Security credits at this time to qualify for benefits and You are not :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6d0f9ed148ba9c023d5aca3b4fb65762",
+  "fixture": "ssa-retirement-estimator-social-security-administration-2-0",
+  "question": "Hello, who can use the retirement estimator?",
+  "excerpts": [
+   {
+    "start": 1027,
+    "end": 1163,
+    "text": "You can use the Retirement Estimator if : You have enough Social Security credits at this time to qualify for benefits and You are not :"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fe368ee7be3ffbe76605d841431f4a0a",
+  "fixture": "ssa-supplemental-security-income-ssi-benefits-social-security-administration-1-0",
+  "question": "I need SSI benefits information",
+  "excerpts": [
+   {
+    "start": 47,
+    "end": 176,
+    "text": "The Supplemental Security Income SSI program pays benefits to disabled adults and children who have limited income and resources."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-523e24e0ef1db07f62df4ad306859b84",
+  "fixture": "ssa-supplemental-security-income-ssi-benefits-social-security-administration-1-0",
+  "question": "Can you tell me a little bit about Supplemental Security Income benefits?",
+  "excerpts": [
+   {
+    "start": 47,
+    "end": 176,
+    "text": "The Supplemental Security Income SSI program pays benefits to disabled adults and children who have limited income and resources."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5d23e3a8af23adf1ace7338a7e4d0c26",
+  "fixture": "ssa-supplemental-security-income-ssi-benefits-social-security-administration-2-0",
+  "question": "Hey there. I'm looking information related to the benefits that an adult with a disability can receive. if they can receive any from you.",
+  "excerpts": [
+   {
+    "start": 496,
+    "end": 599,
+    "text": "You can now file for Supplemental Security Income SSI online but only if you meet certain requirements."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-887d1e0017d59f4edec18997a3300b8b",
+  "fixture": "ssa-supplemental-security-income-ssi-benefits-social-security-administration-2-0",
+  "question": "Hi there. I would like to know, what happens with an adult with a disability if this one wants to get access to the social security benefits.",
+  "excerpts": [
+   {
+    "start": 496,
+    "end": 599,
+    "text": "You can now file for Supplemental Security Income SSI online but only if you meet certain requirements."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6d8f149cc85c3eef1dfa8a7d6095c672",
+  "fixture": "ssa-my-social-security-create-an-account-social-security-administratio-2-0",
+  "question": "Are other people allowed to access my social security account?",
+  "excerpts": [
+   {
+    "start": 1456,
+    "end": 1597,
+    "text": "Social Security is dedicated to protecting the information and resources entrusted to us, including your personal information and investment."
+   },
+   {
+    "start": 1620,
+    "end": 1805,
+    "text": "you re the only one who can create your personal my Social Security account for your own exclusive use. No one can create or use an account on your behalf, even with written permission."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2e76c6c784ac9e6cfa92c27be5c2500c",
+  "fixture": "ssa-my-social-security-create-an-account-social-security-administratio-2-0",
+  "question": "Hi. Can more than one person use my account?",
+  "excerpts": [
+   {
+    "start": 1456,
+    "end": 1597,
+    "text": "Social Security is dedicated to protecting the information and resources entrusted to us, including your personal information and investment."
+   },
+   {
+    "start": 1620,
+    "end": 1805,
+    "text": "you re the only one who can create your personal my Social Security account for your own exclusive use. No one can create or use an account on your behalf, even with written permission."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-02b1dc41168cffa62150b86e14e59da2",
+  "fixture": "ssa-my-social-security-create-an-account-social-security-administratio-2-0",
+  "question": "Can my husband use my Social Security account?",
+  "excerpts": [
+   {
+    "start": 1456,
+    "end": 1597,
+    "text": "Social Security is dedicated to protecting the information and resources entrusted to us, including your personal information and investment."
+   },
+   {
+    "start": 1620,
+    "end": 1805,
+    "text": "you re the only one who can create your personal my Social Security account for your own exclusive use. No one can create or use an account on your behalf, even with written permission."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-95eb1569c01691ed454fe5a51d485884",
+  "fixture": "studentaid-accepting-aid-federal-student-aid-1-0",
+  "question": "What is the best choice when accepting financial aid from a school?",
+  "excerpts": [
+   {
+    "start": 35,
+    "end": 93,
+    "text": "accept the financial aid funds you don t have to pay back."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ff81921e81d6e595b1b47916a1d2f59a",
+  "fixture": "studentaid-aid-for-military-families-federal-student-aid-1-0",
+  "question": "Can I get help for the military service of a relative or myself?",
+  "excerpts": [
+   {
+    "start": 112,
+    "end": 194,
+    "text": "Scholarships and loan repayment assistance are available from a number of sources."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0847d31eaab4dd943f8e9b0f6de370cb",
+  "fixture": "studentaid-aidan-the-fsa-virtual-assistant-federal-student-aid-1-0",
+  "question": "who is Aidan?",
+  "excerpts": [
+   {
+    "start": 21,
+    "end": 237,
+    "text": "Introducing Aidan, a virtual assistant that can answer questions about federal student aid. Aidan uses advanced technology artificial intelligence and natural language processing to answer your most common questions."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b3f2ae2fd2ddac2fb7a1a898690a6a8c",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "Could forgiveness of my federal student loan be available if the school I attended misled me or engaged in misconduct in violation of certain laws?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5c539f53cdb29706da2eac1fd093fb8a",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "What is the name of the forgiveness if I was misled by a school?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-07d2d3b557c6d5d18ee0e7d37e986f08",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "I have heard that borrowers may be able to avail of forgiveness of their federal student loans if the school was found to have misled the borrower or engaged in misconduct. Is this true?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e96c4558ac2013c8f787498f67652362",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "Is there any option for a borrower to be eligible for debt forgiveness of a federal student loan if the school in question misled the borrower or were engaged in misconduct unbecoming of the school?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-00a4a05f229e5cee83e7b10f2e20873d",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "educate me on loan forgiveness because I think I was done wrong",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b30d73c202844505549d00218083577d",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "I need to know if I am eligible for federal student loan forgiveness.",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e557d33d054041f0aac44defb1a207ef",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "Could you give me more information regarding debt forgiveness of federal student loans as a result of a school misleading a student or being engaged in misconduct?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2be506ef6926fe365c87941f7ef14862",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "I have reason to believe that I could be eligible for loan forgiveness in relation to my school, can you give me more information on this regard?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a7fe7aa38830465e8a73320e9320b305",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "I think I may be eligible for debt forgiveness of my federal student loan due to a law violation carried out by my school. How do I pursue this?",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0f04d497049c31faebfa20487a25c0f1",
+  "fixture": "studentaid-borrower-defense-to-repayment-federal-student-aid-1-0",
+  "question": "Hello there. My school misled me and I came here to find out if I am eligible for loan forgiveness in that context.",
+  "excerpts": [
+   {
+    "start": 186,
+    "end": 364,
+    "text": "This type of loan forgiveness is called borrower defense to repayment, sometimes abbreviated to borrower defense. Learn more in the sections below to see whether you may qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c356ea3d75f3d1d500999bc28b454587",
+  "fixture": "studentaid-closed-school-discharge-federal-student-aid-1-0",
+  "question": "i need help i would like to know if your school closes while you enroll or soon after you retire, you may be eligible for discharge from your federal student loan",
+  "excerpts": [
+   {
+    "start": 139,
+    "end": 216,
+    "text": "Learn about the eligibility requirements for discharge and how you can apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-24dfa8e37e58bafccdb24c6416bc2ac3",
+  "fixture": "studentaid-co-sign-your-spouse-s-income-driven-repayment-plan-application-federal-student-aid-1-0",
+  "question": "I have some questions about what it means to be a co-signer.",
+  "excerpts": [
+   {
+    "start": 24,
+    "end": 124,
+    "text": "A co - signer is the spouse of an applicant who initiated an Income - Driven Repayment Plan Request."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d821922374fadce7285048950e122483",
+  "fixture": "studentaid-contracting-information-federal-student-aid-1-0",
+  "question": "Hello there, hope you're doing well in these times. I was wondering what the FSAA can do for me as a student.",
+  "excerpts": [
+   {
+    "start": 26,
+    "end": 398,
+    "text": "Federal Student Aid Acquisitions plays an integral role supporting Federal Students Aid's needs and program objectives. Federal Student Aid Acquisitions is responsible for ensuring the efficient and economic acquisition of products and services for Federal Student Aid while reducing cost and maintaining compliance with applicable laws, regulations, and Executive Orders."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a3c431165d54989f9c16e377c5cc8280",
+  "fixture": "studentaid-eligibility-requirements-federal-student-aid-1-0",
+  "question": "Hello, can you tell me what requirements are asked to qualify for federal student aid?",
+  "excerpts": [
+   {
+    "start": 106,
+    "end": 151,
+    "text": "Let s go over the basic eligibility criteria."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a212225ac3b3154c3045de33944b2851",
+  "fixture": "studentaid-eligibility-requirements-federal-student-aid-1-0",
+  "question": "Do I need to meet certain requirements to get federal student aid?",
+  "excerpts": [
+   {
+    "start": 106,
+    "end": 151,
+    "text": "Let s go over the basic eligibility criteria."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5897a98d5b8d11ddd4911c8f32b4e94d",
+  "fixture": "studentaid-eligibility-for-non-u-s-citizens-federal-student-aid-1-0",
+  "question": "Hello, a question. Can US students apply for federal aid?",
+  "excerpts": [
+   {
+    "start": 59,
+    "end": 124,
+    "text": "Don t assume you can t get aid just because you re not a citizen."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-caede9b6629bc51e0e8279a06372f8ca",
+  "fixture": "studentaid-eligibility-for-non-u-s-citizens-federal-student-aid-1-0",
+  "question": "I need to know whether I, as a non-citizen, qualify for federal student aid.",
+  "excerpts": [
+   {
+    "start": 59,
+    "end": 124,
+    "text": "Don t assume you can t get aid just because you re not a citizen."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0944bcf5cf495d3087fe9f0e2381c94e",
+  "fixture": "studentaid-fafsa-help-federal-student-aid-1-0",
+  "question": "Hello, I need some help with my application for student aid, please.",
+  "excerpts": [
+   {
+    "start": 104,
+    "end": 205,
+    "text": "Get in - depth information about the FAFSA form and what to expect after you submit your application."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8ca289990f2160c2c439608d1abe34de",
+  "fixture": "studentaid-false-certification-discharge-federal-student-aid-1-0",
+  "question": "Hello, can you inform me if I am eligible for the cancellation of a student loan through a false certification?",
+  "excerpts": [
+   {
+    "start": 101,
+    "end": 181,
+    "text": "Learn more about false certification discharge to see whether you might qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fc15290201c64eb3a69b4cd5560ea37d",
+  "fixture": "studentaid-false-certification-discharge-federal-student-aid-1-0",
+  "question": "Hello, can you tell me if I can be eligible for loan cancellation based on a false certification?",
+  "excerpts": [
+   {
+    "start": 101,
+    "end": 181,
+    "text": "Learn more about false certification discharge to see whether you might qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fa81cc40772677c5cd2d0ae88b52aa83",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "What is the feedback center for?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-eebbfd16b9cd11da9a9639a73a84b40d",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "What is the feedback center ?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9a60c5c52bef5060e140b1108527440d",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "is this where I go to complain?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6a4596e1f644a9709ce612f75c9ce216",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "I have something to submit about false information that I was given.",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-278da9cb1ec6094c2b617c6d296e52ec",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "Did I reach the feedback center?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-86dc1f052fe17a1e01ebb27402339606",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "Hello there. I'm here to ask a few things about submitting feedback.",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dc5c95ab0ca027d5e5703865a550126e",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "Why is their a feedback center for Federal Student Aid?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c95f17409a14a77ec4e667173917acf4",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "Hi there, could you explain to me what exactly the function of the Feedback Centre in relation to Student Aid is?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6310d8ecda2b1f059e596f55286520d0",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "Hello, I'd like to submit some feedback on my experience.",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-73a25da9db7e0cfe302a7a2b706a9707",
+  "fixture": "studentaid-feedback-center-1-0",
+  "question": "What does the feedback center do?",
+  "excerpts": [
+   {
+    "start": 19,
+    "end": 192,
+    "text": "Your feedback is important to us. You can submit a complaint an issue, concern, suspicious activity, or scam, give us positive feedback, or review an already submitted case."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-07c674296f6f6bbd3c1b7f0b17bde78f",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Can you tell me who can qualify for federal student aid?",
+  "excerpts": [
+   {
+    "start": 16,
+    "end": 253,
+    "text": "Most U.S. citizens or eligible noncitizens are eligible for financial aid for college or career school. It s important to understand the criteria of the programs, how to stay eligible, and how to get your eligibility back if you lose it."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-58810e30f3e5a6ff60ec1eccc6c5fa35",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hi, I am not from the United States but I applying to colleges there. Will I be able to get any sort of financial aid to attend college there?",
+  "excerpts": [
+   {
+    "start": 1635,
+    "end": 1645,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b81ff6a7d04bda66e4f8b0a46dd243cf",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hi. I want to go to college but I don't think I can afford it. I only have one parent because my dad died in the military when I was a baby. Do you know of anything that could help me?",
+  "excerpts": [
+   {
+    "start": 1388,
+    "end": 1398,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cd0497fbaa3b69f1ee4ed54daaa7f3a1",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hi, good morning. I'm now looking into your financial aid, and wanted to know if this kind of programs  are available to non-citizens?",
+  "excerpts": [
+   {
+    "start": 1635,
+    "end": 1645,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dcf687b58b14f4ee414b74a4265301dc",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "I have a question that you might be able to help me with, can I apply for financial student aid if I am a non-US citizen?",
+  "excerpts": [
+   {
+    "start": 1635,
+    "end": 1645,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-619b04af790a882658d0d4c3c40ce3df",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hello, I'm a student whose parents were Killed in Iraq, I want to know if I can get \"aid\", and if so: what do I have to do?",
+  "excerpts": [
+   {
+    "start": 1388,
+    "end": 1398,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-31990bb3bf14e2b7ffeaf874b8e76a30",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "How can I regain eligibility for federal student aid?",
+  "excerpts": [
+   {
+    "start": 4033,
+    "end": 4043,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4d6c5b22214f81f1cb89c83b713b3372",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hi, I would like to find out if I am eligible for federal student aid, could you please tell me who is eligible to get aid?",
+  "excerpts": [
+   {
+    "start": 16,
+    "end": 253,
+    "text": "Most U.S. citizens or eligible noncitizens are eligible for financial aid for college or career school. It s important to understand the criteria of the programs, how to stay eligible, and how to get your eligibility back if you lose it."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d07277fd2d5503b69eabfcf334720281",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "where can I get info on regaining my financial aid eligibility?",
+  "excerpts": [
+   {
+    "start": 4033,
+    "end": 4043,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a23a76aa6fb4d8d67daafb969ccca4f9",
+  "fixture": "studentaid-financial-aid-eligibility-federal-student-aid-1-0",
+  "question": "Hi there, I am wondering if I am eligible for financial aid if I am a non-US citizen?",
+  "excerpts": [
+   {
+    "start": 1635,
+    "end": 1645,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-01b0ebda827a389b222f591d4b85169e",
+  "fixture": "studentaid-graduated-plan-federal-student-aid-1-0",
+  "question": "I'm wondering how the Graduated Repayment Plan works?",
+  "excerpts": [
+   {
+    "start": 90,
+    "end": 175,
+    "text": "Payments are made for up to 10 years between 10 and 30 years for consolidation loans."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-46ec03ac80a35c6897417682f13314e2",
+  "fixture": "studentaid-how-aid-is-calculated-federal-student-aid-1-0",
+  "question": "How is the amount of my federal student aid figured out?",
+  "excerpts": [
+   {
+    "start": 71,
+    "end": 232,
+    "text": "The colleges or career schools you list on your Free Application for Federal Student Aid FAFSA form will use several pieces of information to calculate your aid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6c00f80fa975923b3af5df055f965f2b",
+  "fixture": "studentaid-it-standards-library-federal-student-aid-1-0",
+  "question": "Could you please tell me what is included in the Federal Student Aid Specific Resources section of the IT Standards Library?",
+  "excerpts": [
+   {
+    "start": 2032,
+    "end": 2280,
+    "text": "This section of the IT Standards Library includes documents that are specific to the Federal Student Aid IT lifecycle for all projects and lists other pertinent references that an IT project may be required to comply with dependent on the contract."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-67dcb04fb5b737616bdf2712a1dc93a6",
+  "fixture": "studentaid-income-sensitive-plan-federal-student-aid-1-0",
+  "question": "I came here hoping you could explain how the income-sensitive repayment plan works. Can you tell me more about this plan?",
+  "excerpts": [
+   {
+    "start": 137,
+    "end": 215,
+    "text": "The payments under this plan increase or decrease based on your annual income."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1ea61fcaea014934192f96f0c0e4629d",
+  "fixture": "studentaid-loan-simulator-federal-student-aid-1-0",
+  "question": "I want to see what payments will be like for a loan",
+  "excerpts": [
+   {
+    "start": 22,
+    "end": 204,
+    "text": "Loan Simulator is a new tool to help you make decisions about your student loans. Use it to find a repayment plan that meets your needs and goals or to decide whether to consolidate."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0c1e80e2248d3f5897ebeed3ccf81d26",
+  "fixture": "studentaid-loan-simulator-federal-student-aid-1-0",
+  "question": "I need help using the loan simulator.",
+  "excerpts": [
+   {
+    "start": 22,
+    "end": 204,
+    "text": "Loan Simulator is a new tool to help you make decisions about your student loans. Use it to find a repayment plan that meets your needs and goals or to decide whether to consolidate."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-652227b38ce58d2552b71fd993039adc",
+  "fixture": "studentaid-loans-federal-student-aid-1-0",
+  "question": "Hello there. Can you please tell me something about federal student loans? How exactly do they work?",
+  "excerpts": [
+   {
+    "start": 88,
+    "end": 174,
+    "text": "You must repay your loan, so be sure you understand your options and responsibilities."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-95107a4424342963909656f1d9e3e965",
+  "fixture": "studentaid-parent-plus-loans-federal-student-aid-1-0",
+  "question": "I'm here for plus loan info?",
+  "excerpts": [
+   {
+    "start": 138,
+    "end": 220,
+    "text": "PLUS loans can help pay for education expenses not covered by other financial aid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2e11eaf9b58861fafb25eb4846886e04",
+  "fixture": "studentaid-parent-plus-loans-federal-student-aid-1-0",
+  "question": "What are Direct PLUs Loans?",
+  "excerpts": [
+   {
+    "start": 138,
+    "end": 220,
+    "text": "PLUS loans can help pay for education expenses not covered by other financial aid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c7c3ab52747a090b5827eccf1117d9d0",
+  "fixture": "studentaid-perkins-loan-cancellation-and-discharge-federal-student-aid-1-0",
+  "question": "I need to know if I'm eligible to have my Federal Perkins Loan cancelled.",
+  "excerpts": [
+   {
+    "start": 176,
+    "end": 236,
+    "text": "Learn more to see whether you are eligible and how to apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e1be6e5251a2f5f3fe4ab346a9601742",
+  "fixture": "studentaid-perkins-loan-cancellation-and-discharge-federal-student-aid-1-0",
+  "question": "Hi, I was wondering if I can qualify to have the entire federal loan canceled?",
+  "excerpts": [
+   {
+    "start": 176,
+    "end": 236,
+    "text": "Learn more to see whether you are eligible and how to apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-19f79cabaf7b97ad5906c990af54adb6",
+  "fixture": "studentaid-preparing-for-college-federal-student-aid-1-0",
+  "question": "I wanted to know about career options",
+  "excerpts": [
+   {
+    "start": 1725,
+    "end": 1735,
+    "text": "share link"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2abbc401c1878adc0432cd852bff976d",
+  "fixture": "studentaid-questions-and-answers-about-fafsa-completion-data-federal-student-aid-1-0",
+  "question": "I have several questions about FAFSA termination",
+  "excerpts": [
+   {
+    "start": 53,
+    "end": 200,
+    "text": "Below are questions we ve heard about the Completion by High School and Public School District\">data we provide on FAFSA completion by high school."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-73b20dce5568dda77b8c981967ee0016",
+  "fixture": "studentaid-receiving-financial-aid-federal-student-aid-1-0",
+  "question": "how will you give me my financial aid?",
+  "excerpts": [
+   {
+    "start": 2179,
+    "end": 2243,
+    "text": "How you ll get your aid depends on the type of aid you accepted."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3e5f099465dd520e5534a61313364656",
+  "fixture": "studentaid-student-aid-report-federal-student-aid-1-0",
+  "question": "What are the next steps involved after I submit my FAFSA form for federal student aid?",
+  "excerpts": [
+   {
+    "start": 178,
+    "end": 258,
+    "text": "Review your Student Aid Report carefully to make sure it s correct and complete."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b4e526b7fc703da4cabc50213b36fa13",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Hi, I am having difficulty paying my student loans and was wondering if I could consolidate my loans to help with my financial position?",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2c63f0b0d69ce62aac934177f6f73079",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Hi, I have a number of student loans and am wondering if I consolidated them into one loan if that would benefit me.",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a8d2fb53ecefdab35855cdb99af4317c",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "I want to look into consolidating my student loans",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b51d6de087afa7adfedaf5b35bd76139",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Hello there, I have some questions about the fact that I have noticed a reduction on the benefits I have received in the past few days.",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-584e0a12c539f8c3086428907a3b0394",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "tell me about student loan consolidation",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8f82d1d2b030b1688c958a23abedab67",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Does consolidating my federal educational loans help?",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6a1383300ac2a5b87cefa74b07b91d37",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Is there pros and cons with consolidating my federal educational loans?",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cbde84b469fb451753b32086d17b234a",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Are there pros and cons when consolidating my federal education loans?",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5ec0f82d6a832ff99762f180dd0f1a01",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "What does consolidating your federal education help with and not help with?",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c37200b919d64f8e13accd528ea84672",
+  "fixture": "studentaid-student-loan-consolidation-federal-student-aid-1-0",
+  "question": "Hello. I have some questions related to the consolidation of the loan I have.",
+  "excerpts": [
+   {
+    "start": 127,
+    "end": 252,
+    "text": "Learn about consolidation so you can weigh the pros and cons and decide whether a Direct Consolidation Loan is right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d17e10d1d44e53046b773b3b44e697e3",
+  "fixture": "studentaid-student-loan-deferment-federal-student-aid-1-0",
+  "question": "Do student loan deferments allow me to temporarily stop making payments?",
+  "excerpts": [
+   {
+    "start": 74,
+    "end": 136,
+    "text": "Find out if a deferment is the best option for your situation."
+   },
+   {
+    "start": 155,
+    "end": 188,
+    "text": "you won t have to make a payment."
+   },
+   {
+    "start": 199,
+    "end": 285,
+    "text": "you probably won t be making any progress toward forgiveness or paying back your loan."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-68ae50d6b5a86bc836f4226c592a8e56",
+  "fixture": "studentaid-student-loan-deferment-federal-student-aid-1-0",
+  "question": "Will a student loan deferment help me out if i need to stop making payments?",
+  "excerpts": [
+   {
+    "start": 74,
+    "end": 136,
+    "text": "Find out if a deferment is the best option for your situation."
+   },
+   {
+    "start": 155,
+    "end": 188,
+    "text": "you won t have to make a payment."
+   },
+   {
+    "start": 199,
+    "end": 285,
+    "text": "you probably won t be making any progress toward forgiveness or paying back your loan."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-27e50bdd1c70a004b359011e0f1d1c82",
+  "fixture": "studentaid-student-loan-forbearance-federal-student-aid-1-0",
+  "question": "Hi there. I'm looking information about forbearance.",
+  "excerpts": [
+   {
+    "start": 3100,
+    "end": 3163,
+    "text": "There are two main types of forbearance: general and mandatory."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5dff281bfdf925c3a914cea246baeb34",
+  "fixture": "studentaid-student-loan-forbearance-federal-student-aid-1-0",
+  "question": "How can I request an indulgence?",
+  "excerpts": [
+   {
+    "start": 2674,
+    "end": 2797,
+    "text": "Most types of forbearance are not automatic you need to submit a request to your student loan servicer, often using a form."
+   },
+   {
+    "start": 2837,
+    "end": 3053,
+    "text": "you must provide your student loan servicer with documentation to show that you meet the eligibility requirements for the forbearance you are requesting. Learn more about requirements and how to access request forms."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3707d53c9eca56762882b78e0c1ac04e",
+  "fixture": "studentaid-tax-benefits-for-higher-education-federal-student-aid-1-0",
+  "question": "Are there any tax benefits available from the IRS in relation to education costs?",
+  "excerpts": [
+   {
+    "start": 93,
+    "end": 226,
+    "text": "The tax benefits can be used to get back some of the money you spend on tuition or loan interest or to maximize your college savings."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0735a5d6c85ff0bf56b42544121b3d18",
+  "fixture": "studentaid-teacher-loan-forgiveness-federal-student-aid-1-0",
+  "question": "Hello, I need to know what is the forgiveness please?",
+  "excerpts": [
+   {
+    "start": 8793,
+    "end": 8890,
+    "text": "The maximum forgiveness amount is either $17,500 or $5,000, depending on the subject area taught."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-908f6b09ffa978a8d6c4b3caba86b30e",
+  "fixture": "studentaid-teacher-loan-forgiveness-federal-student-aid-1-0",
+  "question": "I would like to know if I can get my federal student loans forgiven for their service as a teacher?",
+  "excerpts": [
+   {
+    "start": 100,
+    "end": 163,
+    "text": "Learn about the forgiveness program to see whether you qualify."
+   },
+   {
+    "start": 372,
+    "end": 534,
+    "text": "you may be eligible for forgiveness of up to $17,500 on your Direct Subsidized and Unsubsidized Loans and your Subsidized and Unsubsidized Federal Stafford Loans."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d345df7f8036008e3c9169a895ddb421",
+  "fixture": "studentaid-total-and-permanent-disability-discharge-federal-student-aid-1-0",
+  "question": "If I am totally and permanently disabled, can I qualify for a discharge of my federal student loans?",
+  "excerpts": [
+   {
+    "start": 212,
+    "end": 486,
+    "text": "A total and permanent disability TPD discharge relieves you from having to repay a William D. Ford Federal Direct Loan Direct Loan Program loan, a Federal Family Education Loan FFEL Program loan, and/or a Federal Perkins Loan or to complete a TEACH Grant service obligation."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a89d55347e93a886fb37836ce2f91d10",
+  "fixture": "studentaid-understand-financial-aid-federal-student-aid-1-0",
+  "question": "I need help with understanding how financial aid works.",
+  "excerpts": [
+   {
+    "start": 333,
+    "end": 343,
+    "text": "Learn More"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6929d97f1d025f727821be208f1a7bdf",
+  "fixture": "studentaid-understanding-college-costs-federal-student-aid-1-0",
+  "question": "Do all schools cost the same or do they differ from school to school?",
+  "excerpts": [
+   {
+    "start": 81,
+    "end": 164,
+    "text": "Learn about college costs and get tips on how to lower costs when you go to school."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2f6926112b7fd447ffef680c5d2b457d",
+  "fixture": "studentaid-understanding-college-costs-federal-student-aid-1-0",
+  "question": "I just wanted to do a little digging to learn more about paying for college",
+  "excerpts": [
+   {
+    "start": 81,
+    "end": 164,
+    "text": "Learn about college costs and get tips on how to lower costs when you go to school."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1744411664461856bea00943f752aa4b",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "Hello, I would like to have more information about the delinquency of student loans and default.",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f6f6c199f8867d229611b0987e4787a3",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "Hello i would like to get information about Student Loan Delinquency and Default",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-31d1782135273bf3c484a7a0742d281e",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "Hello i would like to get information about Student Loan Delinquency and Default",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0bcbdb5bf152a871b5b7b74050451a0a",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "hi i would like to get information about student loan default",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e9a939ad055e0367f16ff1155eb6b4e5",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "I am delinquent on a loan do I really have to pay?",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b55689043b225262fe3cba709ed82bff",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "I might be in loan trouble",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c6b4011883afe4ef6f25e02fba7988da",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "I'm not making payments on my loan",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-71bfd0c3ca45b109cc40263ecc17934e",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "I was wondering what happens if I can't pay my student loan and I'd appreciate some answers.",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f018e8d9c2965e874ae1c7145ba5509e",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "What happens with student loan delinquency and default?",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c17c1dd5db1e969ecada489937604703",
+  "fixture": "studentaid-understanding-delinquency-and-default-federal-student-aid-1-0",
+  "question": "I came here to learn more a bout student loan delinquency. What can you tell me about that?",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 61,
+    "text": "Loans must be repaid."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a99fe32dad1b2f5f618d3dceaa3b40e8",
+  "fixture": "studentaid-unpaid-refund-discharge-federal-student-aid-1-0",
+  "question": "Hello, I would like you to help me with something. I recently left the school and the school did not make the required return of the loan funds to the loan administrator.",
+  "excerpts": [
+   {
+    "start": 181,
+    "end": 259,
+    "text": "Learn more about the unpaid refund discharge to see whether you might qualify."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-13f5099fe2dc8875b44e6b15ad7c2dd1",
+  "fixture": "va-about-va-health-benefits-veterans-affairs-1-0",
+  "question": "Hi. I need more information about your medical benefits package",
+  "excerpts": [
+   {
+    "start": 1652,
+    "end": 1787,
+    "text": "We cover preventive care services, like : Health exams including gender - specific exams Health education including nutrition education"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d2eaa023dd3ba0cee48adb6d3bab5396",
+  "fixture": "va-about-va-insurance-options-and-eligibility-veterans-affairs-1-0",
+  "question": "I need help getting insurance",
+  "excerpts": [
+   {
+    "start": 46,
+    "end": 161,
+    "text": "Find out which VA insurance programs may be right for you as a Veteran, service member, spouse, or dependent child."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-abba59c477b0cf795c20d5b0b83e4634",
+  "fixture": "va-add-dependents-to-your-va-disability-benefits-veterans-affairs-1-0",
+  "question": "I wanted to find out how to add my daughter to my disability benefits",
+  "excerpts": [
+   {
+    "start": 49,
+    "end": 169,
+    "text": "Find out how to add a dependent spouse, child, and/or parent to your VA disability benefits for additional compensation."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-406b5f89f61e55f3a77ff0e41f4f3e66",
+  "fixture": "va-affordable-care-act-aca-and-your-coverage-veterans-affairs-1-0",
+  "question": "What information do you have about the Affordable Care Act and how it affects VA health care coverage?",
+  "excerpts": [
+   {
+    "start": 66,
+    "end": 322,
+    "text": "The Affordable Care Act ACA also known as the health care law was created to expand access to coverage, control health care costs, and improve health care quality and care coordination. Find out what you need to know about the ACA and your health coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-13e5b0e028d5aa4d2523b5ebbfe77977",
+  "fixture": "va-after-you-apply-for-health-care-benefits-veterans-affairs-1-0",
+  "question": "what happens after After you apply for health care benefits",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 233,
+    "text": "After you ve applied for VA health care , we ll send you a letter in the mail to let you know if your application has been approved. Find out when to expect your letter and what to do next."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-df084f0bfd2a11429ec36b331b048c6d",
+  "fixture": "va-agent-orange-exposure-veterans-affairs-1-0",
+  "question": "can you give me details of Agent Orange exposure",
+  "excerpts": [
+   {
+    "start": 25,
+    "end": 110,
+    "text": "The U.S. military used Agent Orange to clear plants and trees during the Vietnam War."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4630990a8988bc91fd954aa6056dbfb1",
+  "fixture": "va-aid-and-attendance-benefits-and-housebound-allowance-va-gov-1-0",
+  "question": "hi i need help about VA Assistance and Home Assistance and Subsidy Benefits",
+  "excerpts": [
+   {
+    "start": 59,
+    "end": 210,
+    "text": "VA Aid and Attendance or Housebound benefits provide monthly payments added to the amount of a monthly VA pension for qualified Veterans and survivors."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-22198e14bb6cd2a93ec1f6540101934b",
+  "fixture": "va-careers-and-employment-veterans-affairs-1-0",
+  "question": "hg",
+  "excerpts": [
+   {
+    "start": 3293,
+    "end": 3526,
+    "text": "Subsistence allowance ratesView the current subsistence allowance rates to find out the amount we'll provide to help you pay for basic needs like food and clothing if you're an eligible Veteran participating in the Voc Rehab program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-15304b1b9720408e22b67338f2f2628e",
+  "fixture": "va-careers-and-employment-veterans-affairs-2-0",
+  "question": "Hello. I'm currently unemployed and would like to ask about possible jobs for me.",
+  "excerpts": [
+   {
+    "start": 26,
+    "end": 124,
+    "text": "We offer the help you need to build your career and find the opportunities that are right for you."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ea559c251050aba66145ed885fc95dc1",
+  "fixture": "va-change-your-gi-bill-school-or-program-veterans-affairs-1-0",
+  "question": "Hello, I just wanted to know what information I need for my request.",
+  "excerpts": [
+   {
+    "start": 1445,
+    "end": 1501,
+    "text": "You ll need your : Social Security number VA file number"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-580b676d443abe322f001e327a7abd47",
+  "fixture": "va-check-your-va-claim-or-appeal-status-veterans-affairs-1-0",
+  "question": "how do you Check your VA claim or appeal status",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 104,
+    "text": "Find out how to check the status of a VA claim or appeal online."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0f3beda70fc64b3736c7239bcebd21e8",
+  "fixture": "va-co-op-training-veterans-affairs-1-0",
+  "question": "Hey good morning, how you doing?. Say, the other day i heard something about co-op training program. Could you tell me about it, please?",
+  "excerpts": [
+   {
+    "start": 18,
+    "end": 326,
+    "text": "A college or university co - op training program lets you get full - time work experience in between periods of going to school full time. You may be able to get help paying for some of your costs like books, tuition, and housing if you re part of a co - op. Find out if you can get these education benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c6e348403831d5480757a8f683187312",
+  "fixture": "va-disability-housing-grants-for-veterans-veterans-affairs-1-0",
+  "question": "I wanted to look into what the housing grant is all about",
+  "excerpts": [
+   {
+    "start": 42,
+    "end": 372,
+    "text": "We offer housing grants for Veterans and service members with certain service - connected disabilities so they can buy or change a home to meet their needs and live more independently. Changing a home might involve installing ramps or widening doorways. Find out if you re eligible for a disability housing grant and how to apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4f0752b0c40a04e3c52485df82b2e935",
+  "fixture": "va-eligibility-for-va-health-care-veterans-affairs-1-0",
+  "question": "Is there anything that will make me more likely to get these benefits?",
+  "excerpts": [
+   {
+    "start": 1529,
+    "end": 1737,
+    "text": "Yes. You may qualify for enhanced eligibility status meaning you ll be placed in a higher priority group, which makes you more likely to get benefits if you meet at least one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e5bb2d25f30c3eb7627b3ca4a69f4196",
+  "fixture": "va-eligibility-for-va-vocational-rehab-and-employment-veterans-affairs-1-0",
+  "question": "Hi, I am trying to learn about VA vocational rehab.",
+  "excerpts": [
+   {
+    "start": 1540,
+    "end": 1677,
+    "text": "You may be eligible for VR&E benefits and services if you re a service member and you meet at least one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6c4e7d28bf1315b50b4755138291e6b7",
+  "fixture": "va-eligibility-requirements-for-va-home-loan-programs-veterans-affairs-1-0",
+  "question": "can you give me details of Eligibility requirements for VA home loan program",
+  "excerpts": [
+   {
+    "start": 54,
+    "end": 427,
+    "text": "Learn about VA home loan eligibility requirements for a VA direct or VA - backed loan. Find out how to apply for a Certificate of Eligibility COE to show your lender that you qualify based on your service history and duty status. Keep in mind that for a VA - backed home loan, you ll also need to meet your lender s credit and income loan requirements to receive financing."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c5120f756003f04db32eff0e6acea104",
+  "fixture": "va-employment-benefits-for-dependent-family-members-veterans-affairs-1-0",
+  "question": "What are employment benefits for dependent family members?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 251,
+    "text": "Find out if you re eligible and how to apply to get career and educational counseling through VR&E as the dependent family member of a service member or Veteran with a service - connected disability."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-4f9a5bf6d76f79a9ebf7303491a76acf",
+  "fixture": "va-exposure-to-hazardous-chemicals-and-materials-veterans-affairs-1-0",
+  "question": "I need to know if I can get information on exposure to hazardous chemicals and materials.",
+  "excerpts": [
+   {
+    "start": 49,
+    "end": 349,
+    "text": "Find out if you can get disability compensation monthly payments and other benefits for illnesses or other conditions, like the ones listed below. These are illnesses and conditions we believe may be caused by contact with harmful chemicals or other hazardous materials while serving in the military."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c17a9f05b035ddc11c46cc33cb799985",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "I would like you to help me obtain information on How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ec489ea81e49c23eda3254fdc44f5f8d",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8e491749cbdbf0dfb902f91299a9e330",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-626ada2cf6acf4ee7dc1b94c70c4a51c",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "Hi, I'd like to know how much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ec376811d6d2e9b7b3c3775f18cbdcd7",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "hi i need to know how much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1aa5fa5d561dff7aece0eb49f312af87",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "Hi, how you doing. Look, i was searching for information about insurance for family members. Could you tell me how much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1333848d61e359b78c9d42740497b4c3",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5d049b102eefd688ae47e32182512988",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-57ad097416ada328974c93a2d80a7994",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "hi i need help about How much will my service member pay for dependent coverage?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-913fc40ef28cd20797d12c65407fe2bd",
+  "fixture": "va-family-group-life-insurance-fsgli-veterans-affairs-1-0",
+  "question": "How much will a service member pay for dependent coverage for a child?",
+  "excerpts": [
+   {
+    "start": 4257,
+    "end": 4416,
+    "text": "Nothing. We provide dependent coverage at no cost until the child is 18 years old, or sometimes longer if the child meets one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e8da22ecdd9d13dd8725e4bd849734cc",
+  "fixture": "va-fully-developed-claim-for-a-va-pension-veterans-affairs-1-0",
+  "question": "What is the benefit of a fully developed claim for a VA pension?",
+  "excerpts": [
+   {
+    "start": 42,
+    "end": 269,
+    "text": "The Fully Developed Claim FDC program is the fastest way to get your VA pension claim processed , and there s no risk to your taking part in it. Just send in all your evidence, or supporting documents, when you file your claim."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2ddc14230a9d6ae347acafd62430d501",
+  "fixture": "va-gi-bill-eligibility-veterans-affairs-1-0",
+  "question": "Good afternoon. I'm looking for some info about schooling opportunities for veterans. Are there any kind of these benefits?.",
+  "excerpts": [
+   {
+    "start": 51,
+    "end": 238,
+    "text": "Learn about GI Bill eligibility requirements and find out if you can get these benefits. VA education benefits can help you pay your tuition, pick out a school, choose a career, and more."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-340fb102dc542d7831b8f66c970a942f",
+  "fixture": "va-get-your-va-medical-records-online-veterans-affairs-1-0",
+  "question": "Good day. How do I get my medical records online?",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 225,
+    "text": "Our online tools can help you view, organize, and share your VA medical records and personal health information. Find out if you re eligible and how to sign in to start using these tools."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-53aa32c2351e5151c22d00a9c77469d2",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "hi i need help about the services they offer for VA with Health Needs and Conditions",
+  "excerpts": [
+   {
+    "start": 31,
+    "end": 278,
+    "text": "At VA , we offer many services and programs for Veterans with specific needs like women Veterans, Veterans with mental health problems, and elderly or disabled Veterans. We cover the cost of many of these services under the VA health care program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-46c56e3a74bfb0970c9bcbee4af6e6d5",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "How do I find out how to get health services for a specific condition or need?",
+  "excerpts": [
+   {
+    "start": 879,
+    "end": 919,
+    "text": "Mental health and trauma - related needs"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-56b228260dbcf57597b3483c00fa6bb0",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "What services are available for health needs and conditions?",
+  "excerpts": [
+   {
+    "start": 31,
+    "end": 278,
+    "text": "At VA , we offer many services and programs for Veterans with specific needs like women Veterans, Veterans with mental health problems, and elderly or disabled Veterans. We cover the cost of many of these services under the VA health care program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-cf19e7f490fc982157685b9da264b6cd",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "I'm a vet and wanted to know what you have for someone like me",
+  "excerpts": [
+   {
+    "start": 31,
+    "end": 278,
+    "text": "At VA , we offer many services and programs for Veterans with specific needs like women Veterans, Veterans with mental health problems, and elderly or disabled Veterans. We cover the cost of many of these services under the VA health care program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ddc0820401fb13cc00acda25afe0e89b",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "are you a real person or a robot? anyways, I need health care for depression",
+  "excerpts": [
+   {
+    "start": 879,
+    "end": 919,
+    "text": "Mental health and trauma - related needs"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-45f045e5dc2dc67c1bbb7b30f2cd3586",
+  "fixture": "va-health-needs-and-conditions-veterans-affairs-1-0",
+  "question": "Hello, I came here to learn in what way your services can cover my health needs.",
+  "excerpts": [
+   {
+    "start": 31,
+    "end": 278,
+    "text": "At VA , we offer many services and programs for Veterans with specific needs like women Veterans, Veterans with mental health problems, and elderly or disabled Veterans. We cover the cost of many of these services under the VA health care program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dd04899dc21804b59f8e06f666bb8b6e",
+  "fixture": "va-how-to-apply-for-a-veteran-id-card-veterans-affairs-1-0",
+  "question": "you can help me apply for a Veteran ID card",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 257,
+    "text": "A Veteran ID Card VIC is a form of photo ID you can use to get discounts offered to Veterans at many restaurants, hotels, stores, and other businesses. Find out if you re eligible for a Veteran ID Card and how to apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ef9301bb47af3141224f4bff157cb09e",
+  "fixture": "va-how-to-apply-for-the-gi-bill-veterans-affairs-1-0",
+  "question": "I need information about what happens after applying for the GI Bill please.",
+  "excerpts": [
+   {
+    "start": 1875,
+    "end": 1912,
+    "text": "Find out what happens after you apply"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0ede5b9f460e0a2cef392da24d2d3a59",
+  "fixture": "va-how-to-apply-for-va-voc-rehab-and-employment-veterans-affairs-1-0",
+  "question": "How to Apply for Rehabilitation and Employment at VA Voc",
+  "excerpts": [
+   {
+    "start": 48,
+    "end": 187,
+    "text": "Find out how to apply for VA Voc Rehab and Employment also known as Vocational Rehabilitation and Employment, VR&E, or Chapter 31 benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-70be3b94a107d37e79060743dc937c51",
+  "fixture": "va-military-sexual-trauma-mst-veterans-affairs-1-0",
+  "question": "what is Military sexual trauma (MST)",
+  "excerpts": [
+   {
+    "start": 4753,
+    "end": 4842,
+    "text": "Download our military sexual trauma brochure for Veterans : In English PDF En espa ol PDF"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dce30c411b5ec38870d0af90066ef09d",
+  "fixture": "va-montgomery-gi-bill-active-duty-mgib-ad-veterans-affairs-1-0",
+  "question": "Is it possible for getting more than one VA education benefit at the same time?",
+  "excerpts": [
+   {
+    "start": 5741,
+    "end": 5798,
+    "text": "Yes. You may qualify for more than one education benefit."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-093e7d2fa4e4109ad6bc03e98d4dece7",
+  "fixture": "va-post-9-11-gi-bill-veterans-affairs-1-0",
+  "question": "hi, show me information about Post-9/11 GI Bill",
+  "excerpts": [
+   {
+    "start": 34,
+    "end": 108,
+    "text": "The Post-9/11 GI Bill Chapter 33 helps you pay for school or job training."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0d83e9cc10a3cc32677d964905990f87",
+  "fixture": "va-print-out-your-va-welcome-kit-veterans-affairs-1-0",
+  "question": "I need help with the VA Welcome Kit",
+  "excerpts": [
+   {
+    "start": 33,
+    "end": 236,
+    "text": "Whether you re just getting out of the service or you ve been a civilian for years now , the VA Welcome Kit can help guide you to the benefits and services you ve earned. Based on where you are in life ,"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-55bb1c9863b05ed9cdb9ffc9eef82020",
+  "fixture": "va-reconstruct-military-records-destroyed-in-nprc-fire-veterans-affairs-1-0",
+  "question": "What if my records were destroyed in fire?",
+  "excerpts": [
+   {
+    "start": 55,
+    "end": 407,
+    "text": "In 1973 , a fire at the National Personnel Records Center NPRC in St. Louis, Missouri, destroyed the records held for Veterans who were discharged from the Army and Air Force during certain periods of time. Find out if your records may have been destroyed in this fire, and how to reconstruct your records to support a VA disability compensation claim."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0fb24a0a0f59e35a7ecfedb93ad9c49e",
+  "fixture": "va-request-a-higher-level-review-veterans-affairs-1-0",
+  "question": "Hello, I was wondering what the next steps are now that I requested a review of a decision.",
+  "excerpts": [
+   {
+    "start": 4508,
+    "end": 4565,
+    "text": "Find out what happens after you request a decision review"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-841263d6b467d282bfb9354a886a85a8",
+  "fixture": "va-schedule-and-view-va-appointments-online-veterans-affairs-1-0",
+  "question": "Hello I need information about the Program and see VA appointments online",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 223,
+    "text": "With our VA Appointments tools , you can schedule some VA health care appointments online. You can also view details about upcoming appointments and organize your health calendar."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-83e8f23a0342b19f5c4462a28f4843b7",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "Hello, I need information about Life Insurance for Veterans with Disabilities in Service (S-DVI)",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8e42ab2a76a0ad57c05a11e3f7b39a09",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "Hello, could you give me information about Life Insurance for disabled veterans in the S-DVI service",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-335acb77840d530efe7569632c702eaa",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "Can you tell me about Service-Disabled Veterans Life Insurance?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d69d59601d08fc2511a10f696adc97d1",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "What does service-disable veterans life insurance provide?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-23e033d4f07625f35489a6f93b96920b",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "What does S-DVI provide?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-2446f21d83f159cb10b0d7447756491b",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "what is Service-Disabled Veterans Life Insurance ?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-fc8ececcfd14e2d784b0d37a701abe25",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "what can you tell me about Service-Disabled Veterans Life Insurance (S-DVI)?",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6b2ff9fd9e17330991f02091b517b697",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "can you give me details of Service-Disabled Veterans Life Insurance (S-DVI)",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-a425eb2e670fdb8dd774b56314243812",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "can you give me details of Service-Disabled Veterans Life Insurance (S-DVI)",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d9e85fe07971622bbd33e1ac64555372",
+  "fixture": "va-service-disabled-veterans-life-insurance-s-dvi-veterans-affairs-1-0",
+  "question": "Service-Disabled Veterans Life Insurance (S-DVI)",
+  "excerpts": [
+   {
+    "start": 52,
+    "end": 160,
+    "text": "Service - Disabled Veterans Life Insurance S - DVI provides low - cost coverage to eligible service members."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f2cc5705bb7993aae03ffe0a59b09e2c",
+  "fixture": "va-substance-use-treatment-for-veterans-veterans-affairs-1-0",
+  "question": "Hello there, I have problems with substance use and need help.",
+  "excerpts": [
+   {
+    "start": 2358,
+    "end": 2433,
+    "text": "The VA health care program covers services to treat substance use problems."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1085067334266d41636126e5b9ee9519",
+  "fixture": "va-survivors-and-dependents-educational-assistance-veterans-affairs-1-0",
+  "question": "I want to know about the survivor and dependent program Educational assistance",
+  "excerpts": [
+   {
+    "start": 51,
+    "end": 127,
+    "text": "Learn about the Survivors and Dependents Educational Assistance DEA program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8613de835a0e7a5a32057670c5704ed4",
+  "fixture": "va-totally-disabled-or-terminally-ill-policyholders-veterans-affairs-1-0",
+  "question": "Can you help me get information for the Premium Waiver for policyholders who are totally disabled?",
+  "excerpts": [
+   {
+    "start": 1092,
+    "end": 1308,
+    "text": "A waiver of premiums means you won t have to pay your life insurance premiums the monthly payments you make to hold your policy. In most cases , premiums can only be waived up to one year prior to receipt of a claim."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3288821bac419ea16ebc35f0d75d922c",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I want to transfer GI Bill benefits",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-299d126dd5c71038fb327511d95c07c7",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I need some info to transfer my Post-9/11 GI Bill benefits.",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-95e4a25554153365579777bbf6666240",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "Am I able to transfer my post-9/11 GI Bill benefits to my husband?",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-799f1d1e060ee6c3aae8a11ef9914885",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I would like information about transferring your GI Bill benefits after 9/11",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f4147bbea6d325bebf4c85f1469d2305",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "please show me information about Transfer your Post-9/11 GI Bill benefits",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f532972ea93af132b4cd4cb26d5081a0",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I need to know how to transfer my GI Bill benefits from before 9/11.",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d2225bce1136a96ba0e1a12840f157dd",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "Will I be able to transfer your Post-9/11 GI Bill benefits?",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b6718fedd4e7b0c1101e8be524fc1d70",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "Can I transfer my Post-9/11 GI Bill benefits?",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d250ebc4528756135a6349e757d0f659",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I need help with transferring my Post-9/11 GI Bill benefits to my son.",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5155dbf98fa77bd511d017a474cee92c",
+  "fixture": "va-transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-0",
+  "question": "I need to know if my husband can use my GI Bill?",
+  "excerpts": [
+   {
+    "start": 44,
+    "end": 156,
+    "text": "Find out if you can transfer any of your unused Post-9/11 GI Bill benefits to your spouse or dependent children."
+   },
+   {
+    "start": 165,
+    "end": 260,
+    "text": "The Department of Defense DoD decides whether you can transfer GI Bill benefits to your family."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-aabc96e4b9096af886c98df7094b84d9",
+  "fixture": "va-types-of-veteran-id-cards-veterans-affairs-1-0",
+  "question": "hi i need help about Types of Veterans Identification Cards",
+  "excerpts": [
+   {
+    "start": 29,
+    "end": 240,
+    "text": "There are many types of identification cards you can use to show you re a Veteran. You only need to have one of them for this purpose. Learn about the different types of VA ID cards and other Veteran ID options."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5d62974923b7ac4022d5221fbac2a53b",
+  "fixture": "va-undergraduate-and-graduate-degrees-veterans-affairs-1-0",
+  "question": "need info on whether or not I can use my GI Bill benefits for more classes after graduating",
+  "excerpts": [
+   {
+    "start": 1510,
+    "end": 1514,
+    "text": "Yes."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-00dfef97ab104f0ca849c389dd571d41",
+  "fixture": "va-va-dental-care-veterans-affairs-1-0",
+  "question": "can I get help buying dental insurance?",
+  "excerpts": [
+   {
+    "start": 4845,
+    "end": 5007,
+    "text": "You may be able to buy dental insurance at a reduced cost through the VA Dental Insurance Program VADIP if you meet at least one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-305295123f983bdb76ec0c2616101c39",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "please show me information about VADIP",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7979ba476857cff77f815b3ccff6ffd3",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "What is the VA dental insurance program?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-bea734fda897eae6dfaea8ff42241c8a",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "What do VA dental insurance programs offer?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-75a9b8f418a9c62dae87fadf57fdb3d1",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "please show me information about VADIP",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-8dc192410835054c796bb042e6918260",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "What does the VA dental insurance program (VADIP) offer?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-58bf79cc3f947cc7cd41d218b77d81ad",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "I would like to learn about the VA Dental Insurance Program.",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-58e4eadc7f41b4fe453d056b36927c31",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "What can you tell me about the VA Dental Insurance Program?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5556eb03ec888b69536e60be737a2660",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "Can you give me more information about what the VADIP is?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e50f3162e69f7a475a23de987a38cd13",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "Does VADIP provide dental insurance to veterans?",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f2ed5464c13398476dc594f02c6f14e0",
+  "fixture": "va-va-dental-insurance-program-vadip-veterans-affairs-1-0",
+  "question": "Hi. I am in the VA, and I need to get dental insurance.",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 273,
+    "text": "The VA Dental Insurance Program VADIP offers discounted private dental insurance for Veterans and family members who meet certain requirements. Find out if you're eligible, and how to enroll in a plan that meets your needs and budget."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-06d488866cc0bd6b94fc8e1fb1db4340",
+  "fixture": "va-va-disability-compensation-for-ptsd-veterans-affairs-1-0",
+  "question": "can you give me details of VA disability compensation for PTSD",
+  "excerpts": [
+   {
+    "start": 39,
+    "end": 288,
+    "text": "Posttraumatic stress can happen after someone goes through a traumatic event such as combat, an assault, or a disaster. Most people have some stress reactions following trauma. But if the reactions don t go away over time or they disrupt your life ,"
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-10b27f38cbca7ca732e7f94d7920e0fd",
+  "fixture": "va-va-disability-compensation-veterans-affairs-2-0",
+  "question": "what is VA disability compensation",
+  "excerpts": [
+   {
+    "start": 30,
+    "end": 499,
+    "text": "VA disability compensation pay offers a monthly tax - free payment to Veterans who got sick or injured while serving in the military and to Veterans whose service made an existing condition worse. You may qualify for VA disability benefits for physical conditions like a chronic illness or injury and mental health conditions like PTSD that developed before, during, or after service. Find out how to apply for and manage the Veterans disability benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0046ea5c786d7e1982064291e7384b49",
+  "fixture": "va-va-education-benefits-for-survivors-and-dependents-veterans-affairs-1-0",
+  "question": "hello i need help on how VA education benefits for survivors and dependents",
+  "excerpts": [
+   {
+    "start": 54,
+    "end": 169,
+    "text": "Find out if you re eligible for VA education benefits for dependents and survivors also called Chapter 35 benefits."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-f2a505c9c6b5ca272ba90c16ffe21c6c",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "hi i need help about VA Education and Training Benefits",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-72d45b0f6cfdeabd7e4e85a63033ea6a",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "can you give me details of Get GI Bill and other education benefits",
+  "excerpts": [
+   {
+    "start": 506,
+    "end": 611,
+    "text": "About GI Bill benefitsLearn how the GI Bill works and explore your options to pay for school or training."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7b770908dd0467b13e35f043a00962f1",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "I need more information and resources about VA Education Benefits",
+  "excerpts": [
+   {
+    "start": 2773,
+    "end": 2878,
+    "text": "GI Bill Comparison ToolLearn about VA education benefits programs and compare GI Bill benefits by school."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-dcb42bd3fc28fb1b4955cd6a1bbeb241",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "hi i need help about VA Education and Training Benefits",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0d830d27e03c64ecc36b17ab90aaa6bd",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "Hello, i've been reading about the benefits that Veterans can get, but i was wondering about education benefits. Could you tell me about it, if possible?",
+  "excerpts": [
+   {
+    "start": 506,
+    "end": 611,
+    "text": "About GI Bill benefitsLearn how the GI Bill works and explore your options to pay for school or training."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-b81700462924e1b582c6069afcf11c1e",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "Hello there. Please, do you have any educational benefits for veterans?",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-bafcf3050a42230f4772da5489349de5",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "I am looking for more information about VA education.",
+  "excerpts": [
+   {
+    "start": 2773,
+    "end": 2878,
+    "text": "GI Bill Comparison ToolLearn about VA education benefits programs and compare GI Bill benefits by school."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-466bb52e66d2ab1c8ee93f879b81b959",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "What are VA education and training benefits for?",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-ef42183ed6d69313025f8e552ab8487b",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "I would like to know more about VA education benefits.",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d8faf255c7c655e4b7317fb41726e9e1",
+  "fixture": "va-va-education-benefits-veterans-affairs-2-0",
+  "question": "Where can I learn more about VA education and training benefits?",
+  "excerpts": [
+   {
+    "start": 38,
+    "end": 328,
+    "text": "VA education benefits help Veterans, service members, and their qualified family members with needs like paying college tuition, finding the right school or training program, and getting career counseling. Learn how to apply for and manage the education and training benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0e6b67ff671e5875acb76e04d42304b8",
+  "fixture": "va-va-health-care-veterans-affairs-1-0",
+  "question": "Hello, I would like to know More information and resources of VA Health Care",
+  "excerpts": [
+   {
+    "start": 3476,
+    "end": 3583,
+    "text": "VA health care copay ratesView our current copay rates for different types of care, tests, and medications."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0c75ec6ad3f2e333b64b40ec8cd3aa95",
+  "fixture": "va-va-life-insurance-veterans-affairs-1-0",
+  "question": "I just wanted to get a little info on life insurance",
+  "excerpts": [
+   {
+    "start": 21,
+    "end": 243,
+    "text": "VA life insurance can offer financial security for Veterans, service members, and their spouses and dependent children. Explore your options, manage your policy, and file claims to get the insurance benefits you've earned."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e8b67b06f57ae86344dcf9f6ff9cac43",
+  "fixture": "va-va-mental-health-services-veterans-affairs-1-0",
+  "question": "Are there Resources and support outside VA",
+  "excerpts": [
+   {
+    "start": 11511,
+    "end": 11633,
+    "text": "You can also get support from resources offered by other government departments and community organizations outside of VA."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-e103a4eb423f789dde1552b2120572f8",
+  "fixture": "va-va-nursing-homes-and-assisted-living-veterans-affairs-1-0",
+  "question": "I am trying to learn about assisted living or nursing homes.",
+  "excerpts": [
+   {
+    "start": 1104,
+    "end": 1206,
+    "text": "You may be able to use one or more of these services if you meet all of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-320475861d5a3abad71d614fcd8b2d7a",
+  "fixture": "va-va-pension-benefits-veterans-affairs-2-0",
+  "question": "I need help with pension benefits",
+  "excerpts": [
+   {
+    "start": 23,
+    "end": 134,
+    "text": "VA pension benefits are available to some wartime Veterans and their survivors see if you're eligible to apply."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-621d16c9b8722744311a5c5f89a8f0c5",
+  "fixture": "va-va-vision-care-veterans-affairs-1-0",
+  "question": "hi i need help about Will VA cover the cost of the glasses?",
+  "excerpts": [
+   {
+    "start": 757,
+    "end": 855,
+    "text": "We ll cover the cost of your eyeglasses if you meet at least one of the requirements listed below."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d964c06d4ee59e71ea149b04c992346e",
+  "fixture": "va-veterans-educational-assistance-program-veap-veterans-affairs-1-0",
+  "question": "Can you explain the Veterans Educational Assistance Program?",
+  "excerpts": [
+   {
+    "start": 50,
+    "end": 317,
+    "text": "You may be able to continue your education by using part of your military pay to help cover the cost of school. Find out if you can get benefits through the Veterans Educational Assistance Program VEAP a $2-to-$1 government - match program for educational assistance."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6d5e17093c9ba00621fb806e3e2fccab",
+  "fixture": "va-veterans-group-life-insurance-vgli-veterans-affairs-1-0",
+  "question": "Veterans Group Life Insurance (VGLI)",
+  "excerpts": [
+   {
+    "start": 40,
+    "end": 278,
+    "text": "With Veterans Group Life Insurance VGLI , you may be able to keep your life insurance coverage after you leave the military for as long as you continue to pay the premiums. Find out if you qualify for VGLI and how to manage your coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d11eca98a8e367fbe2bd367008094786",
+  "fixture": "va-veterans-mortgage-life-insurance-vmli-veterans-affairs-1-0",
+  "question": "hi i need help about Veterans Mortgage Life Insurance (VMLI)",
+  "excerpts": [
+   {
+    "start": 43,
+    "end": 299,
+    "text": "Veterans Mortgage Life Insurance VMLI offers mortgage protection insurance to the families of Veterans with severe service - connected disabilities who ve adapted a home to fit their needs. Find out if you qualify and how to apply and manage your coverage."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-be917c9b2822cbb8d90853004b5e5825",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "there is a program to help veterans study",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5e70ae889fc88d6c52535d83f853f94c",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "what is work study?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-c8690d2a70fa7600687538598add03aa",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "How does the Work study for Veterans work?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7abf614bb3e6da721cd01b5aa3a3be2c",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "Hello, Can I work and study?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-9ff4d611ba5b1a340c149424f1f05c55",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "please show me information about Work study",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-6eb78b883f24b5873c09f297456ba34a",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "Hello. I need information about the work study program please.",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-d5ab683f62bb076c7e5d0fe667249323",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "Can you tell me more about this work-study program of yours?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-0deb32aed775eb896a1b5bded181dd54",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "What is the work study program?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-1a73de2d1797b405eee4eeb223f87c05",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "How does work study work for me as a Veteran?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-637b525e6dc177e9eb58932ff5df3b29",
+  "fixture": "va-work-study-veterans-affairs-1-0",
+  "question": "Good morning. Please, I'm a veteran and have some projects to do but need to pass through school. Do you have some kind of work study program?",
+  "excerpts": [
+   {
+    "start": 14,
+    "end": 175,
+    "text": "Find out how our Veterans work - study program can help you earn money while you re enrolled in a college, a vocational school, or professional training program."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-3031352d8fd5954f88459c455d57a1b2",
+  "fixture": "va-yellow-ribbon-program-veterans-affairs-1-0",
+  "question": "Can you explain to me how my benefits could change from year to year?",
+  "excerpts": [
+   {
+    "start": 6597,
+    "end": 6668,
+    "text": "Not always. We require a new Yellow Ribbon Program agreement each year."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-5899911400e0d2472aff3e4e11142a7c",
+  "fixture": "va-your-health-care-costs-veterans-affairs-1-0",
+  "question": "I would like information related to the costs of medical care.",
+  "excerpts": [
+   {
+    "start": 26,
+    "end": 343,
+    "text": "We're committed to providing free health care for conditions related to military service and for Veterans with catastrophic disabilities and disability ratings of at least 50%, as well as for those who can't afford to pay for care. Learn more about how we'll determine if you'll need to pay for any part of your care."
+   }
+  ]
+ },
+ {
+  "id": "doc2dial-7c51db0698fd5e89b493724a36c86f1e",
+  "fixture": "va-your-va-primary-care-provider-veterans-affairs-1-0",
+  "question": "Please, talk me about my VA care team.",
+  "excerpts": [
+   {
+    "start": 1432,
+    "end": 1541,
+    "text": "Your team s goal is to plan for all the care you need to help you stay healthy and well throughout your life."
+   }
+  ]
+ }
+]

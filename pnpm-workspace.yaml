@@ -3,3 +3,5 @@ packages:
   - 'www'
 allowBuilds:
   esbuild: true
+  onnxruntime-node: false
+  protobufjs: false
