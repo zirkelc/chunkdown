@@ -81,6 +81,14 @@ export type SplitterOptions = {
    */
   maxRawSize?: number;
   /**
+   * Whether every section is kept in chunks of its own.
+   * - false = a section that fits is one chunk with all of its sub-sections, and small sibling sections share a chunk
+   * - true = every chunk holds the content of one section only, so its breadcrumbs are the complete heading path of that content. A heading without content of its own makes no chunk, it is in the breadcrumbs of its sub-sections.
+   * A section that is too large is split into chunks in both modes.
+   * If undefined, defaults to false.
+   */
+  separateSections?: boolean;
+  /**
    * Optional rules for nodes.
    * Can be configured for specific node types.
    */

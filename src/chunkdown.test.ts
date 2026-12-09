@@ -189,6 +189,58 @@ Second paragraph that also exceeds the limit.`;
     });
   });
 
+  describe('Separate Sections', () => {
+    const text = `# Guide
+
+Intro.
+
+## Install
+
+Run the installer.
+
+## Usage
+
+Call the function.
+
+### Options
+
+Pass a size.`;
+
+    it('should make one chunk per section with its full heading path', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 1_000, separateSections: true });
+
+      // Act
+      const { chunks } = splitter.split(text);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual([
+        '# Guide\n\nIntro.',
+        '## Install\n\nRun the installer.',
+        '## Usage\n\nCall the function.',
+        '### Options\n\nPass a size.',
+      ]);
+      expect(chunks.map((chunk) => chunk.breadcrumbs.map((crumb) => crumb.text))).toEqual([
+        [],
+        ['Guide'],
+        ['Guide'],
+        ['Guide', 'Usage'],
+      ]);
+    });
+
+    it('should not make a chunk of a heading without content', () => {
+      // Arrange
+      const splitter = chunkdown({ chunkSize: 1_000, separateSections: true });
+
+      // Act
+      const { chunks } = splitter.split(`# Guide\n\n## Install\n\nRun the installer.`);
+
+      // Assert
+      expect(chunks.map((chunk) => chunk.text)).toEqual(['## Install\n\nRun the installer.']);
+      expect(chunks[0].breadcrumbs.map((crumb) => crumb.text)).toEqual(['Guide']);
+    });
+  });
+
   describe('Whitespaces', () => {
     it('should handle empty input', () => {
       const splitter = chunkdown({

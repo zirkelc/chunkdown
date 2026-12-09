@@ -23,9 +23,11 @@ import { TextSplitter } from './text';
 export class TreeSplitter extends AbstractNodeSplitter<Root> {
   private nodeSplitters: Map<string, NodeSplitter>;
   private textSplitter: TextSplitter;
+  private separateSections: boolean;
 
   constructor(options: SplitterOptions) {
     super(options);
+    this.separateSections = options.separateSections ?? false;
 
     /**
      * Initialize node splitters
@@ -96,7 +98,7 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
        * If the section fits within the allowed size, yield it and continue to the next section
        * Breadcrumbs only contain ancestors (not the section's own heading, since it's in the chunk text)
        */
-      if (sectionSize <= this.maxAllowedSize) {
+      if (sectionSize <= this.maxAllowedSize && (!this.separateSections || !hasNestedSections(section))) {
         section.data = { ...section.data, breadcrumbs };
         yield section;
         continue;
@@ -152,6 +154,21 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
     if (nestedSections.length === 0) {
       if (parentSection) {
         yield* this.splitSection(parentSection, breadcrumbs);
+      }
+      return;
+    }
+
+    /**
+     * With separate sections, the immediate content is split on its own, and
+     * every child section is handled as a section of its own. A heading without
+     * content makes no chunk: it is in the breadcrumbs of its children.
+     */
+    if (this.separateSections) {
+      if (parentSection && immediateContent.length > 0) {
+        yield* this.splitSection(parentSection, breadcrumbs);
+      }
+      for (const childSection of nestedSections) {
+        yield* this.splitHierarchicalSection(childSection, currentBreadcrumbs);
       }
       return;
     }
@@ -430,3 +447,5 @@ export class TreeSplitter extends AbstractNodeSplitter<Root> {
     }
   }
 }
+
+const hasNestedSections = (section: Section): boolean => section.children.some((child) => isSection(child));

@@ -183,6 +183,8 @@ const { chunks } = splitter.split(text);
 // ]  // ancestors only (H3 is in chunk)
 ```
 
+Small neighbouring sections are packed into one chunk by default. The breadcrumbs of such a chunk are the ancestors of its first heading, and the headings of the other sections are in the chunk text. If you embed the breadcrumbs together with the chunk, or store them as the heading path of a chunk, set [`separateSections: true`](#separatesections-boolean-optional): then every chunk holds the content of one section only, and its breadcrumbs are the complete heading path of that content.
+
 #### Source Position
 
 Each chunk includes a `source` with a `position`: the region of the text passed to `split()` that the chunk came from. You can store it with the chunk, so that an agent can later read the document from that line. Do not search for the chunk text in the source to find it: the chunk text is written out again from the syntax tree, so it often differs from the source (added escapes, `*` instead of `-` as list marker, bare links written as inline links, the repeated header row of a split table).
@@ -509,6 +511,15 @@ The maximum overflow ratio for preserving semantic units:
 
 - `1.0`: strict chunk size, no overflow allowed (default)
 - `>1.0`: allow overflow of up to `chunkSize * maxOverflowRatio`
+
+##### `separateSections?: boolean` (optional)
+
+Whether every section is kept in chunks of its own:
+
+- `false`: a section that fits is one chunk together with its sub-sections, and small sibling sections share a chunk (default)
+- `true`: every chunk holds the content of one section only, so its breadcrumbs are the complete heading path of that content. A heading without content of its own makes no chunk; it is in the breadcrumbs of its sub-sections.
+
+A section that is too large is split into several chunks in both modes. With `true` you get more and smaller chunks, each about one topic. Use it when you add the breadcrumbs to the text that you embed.
 
 ##### `rules?: Partial<NodeRules>` (optional)
 
