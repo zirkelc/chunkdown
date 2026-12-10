@@ -64,9 +64,49 @@ const toMarkdownOptions = {
   ],
 };
 
+/**
+ * Maximum number of nested containers (block quotes, lists, list items,
+ * footnote definitions). Real documents stay far below it. Input that is
+ * built to be deep goes past it, and the parts of chunkdown and of its
+ * dependencies that walk the tree with recursion would overflow the call
+ * stack.
+ */
+const MAX_CONTAINER_DEPTH = 100;
+
+const CONTAINER_TYPES = new Set(['blockquote', 'list', 'listItem', 'footnoteDefinition']);
+
+/**
+ * Replaces every container below `MAX_CONTAINER_DEPTH` nested containers by
+ * its children. The text and its source positions stay; only the extra levels
+ * of nesting go away. Walks the tree with a stack, so the walk itself cannot
+ * overflow.
+ */
+const limitContainerDepth = (root: Root): Root => {
+  const stack: Array<{ node: Parent; depth: number }> = [{ node: root, depth: 0 }];
+  while (stack.length > 0) {
+    const { node, depth } = stack.pop() as { node: Parent; depth: number };
+    let index = 0;
+    while (index < node.children.length) {
+      const child = node.children[index] as Nodes;
+      const isContainer = CONTAINER_TYPES.has(child.type);
+      if (isContainer && depth >= MAX_CONTAINER_DEPTH && 'children' in child) {
+        // The children take the place of the container and are checked again at this index.
+        node.children.splice(index, 1, ...(child.children as Parent['children']));
+        continue;
+      }
+      if ('children' in child) {
+        stack.push({ node: child, depth: isContainer ? depth + 1 : depth });
+      }
+      index++;
+    }
+  }
+  return root;
+};
+
 export const fromMarkdown = (value: Value): Root => {
-  if (typeof value !== 'string') return mdastFromMarkdown(value, fromMarkdownOptions);
-  return frontmatter.parse({ value, parse: (text) => mdastFromMarkdown(text, fromMarkdownOptions) });
+  const parse = (text: Value) => limitContainerDepth(mdastFromMarkdown(text, fromMarkdownOptions));
+  if (typeof value !== 'string') return parse(value);
+  return frontmatter.parse({ value, parse });
 };
 
 export const toMarkdown = (tree: Nodes): string => {
