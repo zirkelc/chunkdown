@@ -325,10 +325,10 @@ describe('chunk positions', () => {
     // Assert
     expect(chunks.map((chunk) => chunk.text)).toEqual([
       '```r\n> mean(x)\n```',
-      '```r\n> sd(x)\n```',
-      '```r\n>\n> median(x)\n```',
+      '```r\n> sd(x)\n>\n```',
+      '```r\n> median(x)\n```',
     ]);
-    expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual(['```r\n> mean(x)', '> sd(x)', '>\n> median(x)\n```']);
+    expect(chunks.map((chunk) => sourceOf(text, chunk))).toEqual(['```r\n> mean(x)', '> sd(x)\n>', '> median(x)\n```']);
   });
 
   it('should give the source region of the parts of a table cut by maxRawSize', () => {
